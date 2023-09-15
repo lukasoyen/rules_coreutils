@@ -25,7 +25,7 @@ def implementation(ctx):
         executable = toolchain.data.target.files.to_list()[0],
         arguments = [args],
         outputs = [output],
-        toolchain = "//dd/toolchain",
+        toolchain = "//coreutils/toolchain/dd:type",
     )
 
     default = DefaultInfo(
