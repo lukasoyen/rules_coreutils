@@ -1,0 +1,15 @@
+module(
+    name = "rules_coreutils",
+)
+
+bazel_dep(name = "rules_toolchain", version = "0.0.0")
+local_path_override(
+    module_name = "rules_toolchain",
+    path = "../rules_toolchain",
+)
+
+local = use_extension("@rules_toolchain//toolchain:extensions.bzl", "local")
+local.which(name = "dd")
+use_repo(local, "dd")
+
+register_toolchains("//coreutils/toolchain:dd")
