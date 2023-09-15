@@ -1,0 +1,4 @@
+alias(
+    name = "dd",
+    actual = "//coreutils/toolchain/dd",
+)

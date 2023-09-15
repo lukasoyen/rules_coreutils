@@ -1,0 +1,17 @@
+load(":rule.bzl", "dd")
+
+dd(
+    name = "fixture",
+    src = "fixture.txt",
+)
+
+sh_test(
+    name = "sh",
+    size = "small",
+    srcs = ["content.sh"],
+    args = [
+        "fixture",
+        "'Hello, world!'",
+    ],
+    data = [":fixture"],
+)
