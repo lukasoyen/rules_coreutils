@@ -1,0 +1,41 @@
+load(":variable.bzl", "variable")
+
+package(default_visibility = ["//visibility:public"])
+
+toolchain_type(
+    name = "type",
+)
+
+toolchain(
+    name = "local",
+    toolchain = "//coreutils/toolchain/truncate/info:local",
+    toolchain_type = ":type",
+)
+
+alias(
+    name = "truncate",
+    actual = "local",
+)
+
+variable(
+    name = "variable",
+    toolchain = ":type",
+)
+
+genrule(
+    name = "version",
+    testonly = True,
+    outs = ["version.txt"],
+    cmd = "$(TRUNCATE) --version > $@",
+    toolchains = [":variable"],
+    visibility = ["//visibility:private"],
+)
+
+sh_test(
+    name = "sh",
+    size = "small",
+    srcs = ["non-empty.sh"],
+    args = ["version.txt"],
+    data = [":version"],
+    visibility = ["//visibility:private"],
+)
