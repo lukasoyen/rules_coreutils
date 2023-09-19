@@ -22,7 +22,7 @@ def implementation(ctx):
         mnemonic = "Dd",
         inputs = inputs,
         input_manifests = input_manifests,
-        executable = toolchain.data.target.files.to_list()[0],
+        executable = toolchain.data.executable,
         arguments = [args],
         outputs = [output],
         toolchain = "//coreutils/toolchain/dd:type",
