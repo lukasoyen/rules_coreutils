@@ -1,9 +1,0 @@
-alias(
-    name = "dd",
-    actual = "//coreutils/toolchain/dd",
-)
-
-alias(
-    name = "truncate",
-    actual = "//coreutils/toolchain/truncate",
-)
