@@ -10,10 +10,17 @@ local_path_override(
 
 local = use_extension("@rules_toolchain//toolchain:extensions.bzl", "local")
 local.which(name = "dd")
-use_repo(local, "dd")
 local.which(name = "truncate")
-use_repo(local, "truncate")
+local.which(name = "du")
+use_repo(
+    local,
+    "dd",
+    "du",
+    "truncate",
+)
 
-register_toolchains("//coreutils/toolchain/dd")
-
-register_toolchains("//coreutils/toolchain/truncate")
+register_toolchains(
+    "//coreutils/toolchain/dd",
+    "//coreutils/toolchain/truncate",
+    "//coreutils/toolchain/du",
+)
