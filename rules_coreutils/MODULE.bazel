@@ -13,8 +13,10 @@ local.which(name = "dd")
 local.which(name = "truncate")
 local.which(name = "du")
 local.which(name = "mkdir")
+local.which(name = "cp")
 use_repo(
     local,
+    "cp",
     "dd",
     "du",
     "mkdir",
@@ -26,4 +28,5 @@ register_toolchains(
     "//coreutils/toolchain/truncate",
     "//coreutils/toolchain/du",
     "//coreutils/toolchain/mkdir",
+    "//coreutils/toolchain/cp",
 )
