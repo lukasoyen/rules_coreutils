@@ -12,10 +12,12 @@ local = use_extension("@rules_toolchain//toolchain:extensions.bzl", "local")
 local.which(name = "dd")
 local.which(name = "truncate")
 local.which(name = "du")
+local.which(name = "mkdir")
 use_repo(
     local,
     "dd",
     "du",
+    "mkdir",
     "truncate",
 )
 
@@ -23,4 +25,5 @@ register_toolchains(
     "//coreutils/toolchain/dd",
     "//coreutils/toolchain/truncate",
     "//coreutils/toolchain/du",
+    "//coreutils/toolchain/mkdir",
 )
