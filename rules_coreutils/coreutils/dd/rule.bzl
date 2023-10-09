@@ -11,18 +11,15 @@ def implementation(ctx):
 
     output = ctx.actions.declare_file(ctx.label.name)
 
-    inputs, input_manifests = ctx.resolve_tools(tools = [toolchain.data.target])
-    inputs = depset([ctx.file.src], transitive = [inputs])
-
     args = ctx.actions.args()
     args.add(ctx.file.src, format = "if=%s")
     args.add(output, format = "of=%s")
 
     ctx.actions.run(
         mnemonic = "Dd",
-        inputs = inputs,
-        input_manifests = input_manifests,
-        executable = toolchain.data.executable,
+        inputs = [ctx.file.src],
+        tools = [toolchain.executable],
+        executable = toolchain.executable,
         arguments = [args],
         outputs = [output],
         toolchain = "//coreutils/toolchain/dd:type",

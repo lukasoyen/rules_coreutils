@@ -1,4 +1,4 @@
-load(":variable.bzl", "variable")
+load(":resolved.bzl", "resolved")
 
 package(default_visibility = ["//visibility:public"])
 
@@ -8,7 +8,7 @@ toolchain_type(
 
 toolchain(
     name = "local",
-    toolchain = "//coreutils/toolchain/dd/info:local",
+    toolchain = "@dd//:dd",
     toolchain_type = ":type",
 )
 
@@ -17,8 +17,8 @@ alias(
     actual = "local",
 )
 
-variable(
-    name = "variable",
+resolved(
+    name = "resolved",
     toolchain = ":type",
 )
 
@@ -27,7 +27,7 @@ genrule(
     testonly = True,
     outs = ["version.txt"],
     cmd = "$(DD) --version > $@",
-    toolchains = [":variable"],
+    toolchains = [":resolved"],
     visibility = ["//visibility:private"],
 )
 
