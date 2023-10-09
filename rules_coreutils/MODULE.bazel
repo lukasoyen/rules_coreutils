@@ -8,6 +8,30 @@ local_path_override(
     path = "../rules_toolchain",
 )
 
+bazel_dep(name = "rules_download", version = "0.0.0")
+local_path_override(
+    module_name = "rules_download",
+    path = "../rules_download",
+)
+
+download = use_extension("@rules_download//download:extensions.bzl", "download")
+download.archive(
+    name = "coreutils-arm64-linux-gnu",
+    srcs = ["coreutils"],
+    integrity = "sha256-mlmkbeabyu4+5+cFiUSL6Ki4KFNqWu48gTjFc3NS43g=",
+    strip_prefix = "coreutils-0.0.21-aarch64-unknown-linux-gnu",
+    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.21/coreutils-0.0.21-aarch64-unknown-linux-gnu.tar.gz"],
+)
+use_repo(download, "coreutils-arm64-linux-gnu")
+download.archive(
+    name = "coreutils-amd64-linux-gnu",
+    srcs = ["coreutils"],
+    integrity = "sha256-8zd3E3oh4kLUVnIl2grQyY+RekwvlQVlmZP5ftclnkg=",
+    strip_prefix = "coreutils-0.0.21-x86_64-unknown-linux-gnu",
+    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.21/coreutils-0.0.21-x86_64-unknown-linux-gnu.tar.gz"],
+)
+use_repo(download, "coreutils-amd64-linux-gnu")
+
 local = use_extension("@rules_toolchain//toolchain:extensions.bzl", "local")
 local.which(name = "dd")
 local.which(name = "truncate")
