@@ -1,0 +1,64 @@
+load("@rules_toolchain//toolchain:defs.bzl", "toolchain_symlink_target")
+load("//coreutils:tools.bzl", "TOOLS")
+load(":download.bzl", "TRIPLETS")
+load(":resolved.bzl", "resolved")
+
+package(default_visibility = ["//visibility:public"])
+
+toolchain_type(
+    name = "type",
+)
+
+toolchain(
+    name = "local",
+    toolchain = "@coreutils",
+    toolchain_type = ":type",
+)
+
+[
+    (
+        toolchain_symlink_target(
+            name = "coreutils-{}".format(triplet.value),
+            target = "@coreutils-{}//:coreutils".format(triplet.value),
+            variable = "COREUTILS",
+        ),
+        toolchain(
+            name = triplet.value,
+            exec_compatible_with = triplet.constraints,
+            toolchain = ":coreutils-{}".format(triplet.value),
+            toolchain_type = ":type",
+        ),
+    )
+    for triplet in TRIPLETS
+]
+
+resolved(
+    name = "resolved",
+    toolchain = ":type",
+)
+
+[
+    toolchain_symlink_target(
+        name = tool,
+        target = ":resolved",
+    )
+    for tool in TOOLS
+]
+
+genrule(
+    name = "version",
+    testonly = True,
+    outs = ["version.txt"],
+    cmd = "$(COREUTILS) --help > $@",
+    toolchains = [":resolved"],
+    visibility = ["//visibility:private"],
+)
+
+sh_test(
+    name = "sh",
+    size = "small",
+    srcs = ["non-empty.sh"],
+    args = ["version.txt"],
+    data = [":version"],
+    visibility = ["//visibility:private"],
+)
