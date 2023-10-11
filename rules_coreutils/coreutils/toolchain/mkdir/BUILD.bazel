@@ -12,13 +12,15 @@ toolchain(
     toolchain_type = ":type",
 )
 
-alias(
-    name = "mkdir",
-    actual = "local",
+toolchain(
+    name = "coreutils",
+    toolchain = "//coreutils/toolchain/coreutils:mkdir",
+    toolchain_type = ":type",
 )
 
 resolved(
     name = "resolved",
+    basename = "mkdir",
     toolchain = ":type",
 )
 

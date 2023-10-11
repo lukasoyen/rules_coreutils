@@ -12,13 +12,15 @@ toolchain(
     toolchain_type = ":type",
 )
 
-alias(
-    name = "du",
-    actual = "local",
+toolchain(
+    name = "coreutils",
+    toolchain = "//coreutils/toolchain/coreutils:du",
+    toolchain_type = ":type",
 )
 
 resolved(
     name = "resolved",
+    basename = "du",
     toolchain = ":type",
 )
 
