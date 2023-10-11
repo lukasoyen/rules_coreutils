@@ -1,18 +1,9 @@
-load("@rules_toolchain//toolchain:resolved.bzl", _ATTRS = "ATTRS", _implementation = "implementation")
+load("@rules_toolchain//toolchain:resolved.bzl", _ATTRS = "ATTRS", _implementation = "implementation", _rule = "macro")
 
 ATTRS = _ATTRS
 
 implementation = _implementation
 
-resolved = rule(
-    doc = "Resolved toolchain information for a `mkdir` toolchain.",
-    attrs = ATTRS,
-    implementation = implementation,
-    incompatible_use_toolchain_transition = True,
-    provides = [
-        platform_common.TemplateVariableInfo,
-        platform_common.ToolchainInfo,
-        DefaultInfo,
-    ],
-    toolchains = ["//coreutils/toolchain/mkdir:type"],
+resolved = _rule(
+    toolchain = Label("//coreutils/toolchain/mkdir:type"),
 )
