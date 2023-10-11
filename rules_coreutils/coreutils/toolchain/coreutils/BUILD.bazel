@@ -1,4 +1,4 @@
-load("@rules_toolchain//toolchain:defs.bzl", "toolchain_symlink_target")
+load("@rules_toolchain//toolchain:defs.bzl", "toolchain_symlink_target", "toolchain_test")
 load("//coreutils:tools.bzl", "TOOLS")
 load(":download.bzl", "TRIPLETS")
 load(":resolved.bzl", "resolved")
@@ -44,6 +44,13 @@ resolved(
     )
     for tool in TOOLS
 ]
+
+toolchain_test(
+    name = "test",
+    args = ["--help"],
+    toolchains = [":resolved"],
+    visibility = ["//visibility:private"],
+)
 
 genrule(
     name = "version",
