@@ -36,6 +36,7 @@ toolchain(
 
 resolved(
     name = "resolved",
+    basename = "busybox",
     toolchain = ":type",
 )
 
