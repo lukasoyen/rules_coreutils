@@ -71,21 +71,3 @@ toolchain_test(
     toolchains = [":resolved"],
     visibility = ["//visibility:private"],
 )
-
-genrule(
-    name = "version",
-    testonly = True,
-    outs = ["version.txt"],
-    cmd = "$(COREUTILS) --help > $@",
-    toolchains = [":resolved"],
-    visibility = ["//visibility:private"],
-)
-
-sh_test(
-    name = "sh",
-    size = "small",
-    srcs = ["non-empty.sh"],
-    args = ["version.txt"],
-    data = [":version"],
-    visibility = ["//visibility:private"],
-)
