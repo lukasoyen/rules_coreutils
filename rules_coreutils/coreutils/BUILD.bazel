@@ -1,0 +1,25 @@
+load(":tools.bzl", "SUBCOMMANDS")
+load(":symlinks.bzl", "symlinks")
+
+symlinks(
+    name = "symlinks",
+)
+
+alias(
+    name = "bin",
+    actual = "symlinks",
+    visibility = ["//visibility:public"],
+)
+
+alias(
+    name = "coreutils",
+    actual = "bin",
+    visibility = ["//visibility:public"],
+)
+
+sh_test(
+    name = "sh",
+    srcs = ["test.sh"],
+    args = SUBCOMMANDS,
+    data = [":symlinks"],
+)
