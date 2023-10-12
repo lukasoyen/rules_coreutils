@@ -1,4 +1,5 @@
 load("@rules_toolchain//toolchain:defs.bzl", "toolchain_test")
+load("//coreutils:tools.bzl", "MULTICALLS")
 load(":resolved.bzl", "resolved")
 
 package(default_visibility = ["//visibility:public"])
@@ -13,11 +14,14 @@ toolchain(
     toolchain_type = ":type",
 )
 
-toolchain(
-    name = "coreutils",
-    toolchain = "//coreutils/toolchain/coreutils:mkdir",
-    toolchain_type = ":type",
-)
+[
+    toolchain(
+        name = multicall,
+        toolchain = "//coreutils/toolchain/{}:mkdir".format(multicall),
+        toolchain_type = ":type",
+    )
+    for multicall in MULTICALLS
+]
 
 resolved(
     name = "resolved",
@@ -27,7 +31,9 @@ resolved(
 
 toolchain_test(
     name = "test",
-    args = ["--version"],
+    args = ["--help"],
+    stderr = "@rules_toolchain//toolchain/test:any",
+    stdout = "@rules_toolchain//toolchain/test:any",
     toolchains = [":resolved"],
     visibility = ["//visibility:private"],
 )

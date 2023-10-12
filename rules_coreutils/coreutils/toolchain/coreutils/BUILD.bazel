@@ -1,5 +1,5 @@
 load("@rules_toolchain//toolchain:defs.bzl", "toolchain_symlink_target", "toolchain_test")
-load("//coreutils:tools.bzl", "TOOLS")
+load("//coreutils:tools.bzl", "SUBCOMMANDS")
 load(":download.bzl", "TRIPLETS")
 load(":resolved.bzl", "resolved")
 
@@ -49,7 +49,7 @@ toolchain(
             toolchain_type = ":type",
         ),
     )
-    for cpu in ("amd64", "arm64")
+    for cpu in ("arm64", "amd64")
 ]
 
 resolved(
@@ -59,10 +59,10 @@ resolved(
 
 [
     toolchain_symlink_target(
-        name = tool,
+        name = subcommand,
         target = ":resolved",
     )
-    for tool in TOOLS
+    for subcommand in SUBCOMMANDS
 ]
 
 toolchain_test(

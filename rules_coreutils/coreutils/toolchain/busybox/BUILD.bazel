@@ -1,0 +1,55 @@
+load("@rules_toolchain//toolchain:defs.bzl", "toolchain_symlink_target", "toolchain_test")
+load("//coreutils:tools.bzl", "SUBCOMMANDS")
+load(":resolved.bzl", "resolved")
+
+package(default_visibility = ["//visibility:public"])
+
+toolchain_type(
+    name = "type",
+)
+
+toolchain(
+    name = "local",
+    toolchain = "@busybox",
+    toolchain_type = ":type",
+)
+
+[
+    (
+        toolchain_symlink_target(
+            name = "busybox-{}-linux".format(cpu),
+            target = "@busybox-{}-linux//:busybox".format(cpu),
+            variable = "BUSYBOX",
+        ),
+        toolchain(
+            name = "{}-linux".format(cpu),
+            exec_compatible_with = [
+                "@rules_toolchain//toolchain/constraint/cpu:{}".format(cpu),
+                "@rules_toolchain//toolchain/constraint/os:linux",
+            ],
+            toolchain = ":busybox-{}-linux".format(cpu),
+            toolchain_type = ":type",
+        ),
+    )
+    for cpu in ("amd64", "arm64")
+]
+
+resolved(
+    name = "resolved",
+    toolchain = ":type",
+)
+
+[
+    toolchain_symlink_target(
+        name = tool,
+        target = ":resolved",
+    )
+    for tool in SUBCOMMANDS
+]
+
+toolchain_test(
+    name = "test",
+    args = ["--help"],
+    toolchains = [":resolved"],
+    visibility = ["//visibility:private"],
+)
