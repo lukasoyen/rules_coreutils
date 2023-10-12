@@ -10,7 +10,7 @@ toolchain_type(
 
 toolchain(
     name = "local",
-    toolchain = "@mkdir//:mkdir",
+    toolchain = "@mkdir",
     toolchain_type = ":type",
 )
 

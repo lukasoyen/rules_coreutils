@@ -10,7 +10,7 @@ toolchain_type(
 
 toolchain(
     name = "local",
-    toolchain = "@truncate//:truncate",
+    toolchain = "@truncate",
     toolchain_type = ":type",
 )
 

@@ -10,7 +10,7 @@ toolchain_type(
 
 toolchain(
     name = "local",
-    toolchain = "@dd//:dd",
+    toolchain = "@dd",
     toolchain_type = ":type",
 )
 
