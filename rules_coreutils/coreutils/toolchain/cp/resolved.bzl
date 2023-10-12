@@ -1,9 +1,11 @@
-load("@rules_toolchain//toolchain:resolved.bzl", _ATTRS = "ATTRS", _implementation = "implementation", _rule = "macro")
+load("@rules_toolchain//toolchain:resolved.bzl", _resolved = "export")
 
-ATTRS = _ATTRS
+DOC = _resolved.doc.format(toolchain = "cp")
 
-implementation = _implementation
+ATTRS = _resolved.attrs
 
-resolved = _rule(
-    toolchain = Label("//coreutils/toolchain/cp:type"),
+implementation = _resolved.implementation
+
+resolved = _resolved.rule(
+    toolchain_type = Label("//coreutils/toolchain/cp:type"),
 )
