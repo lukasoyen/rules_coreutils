@@ -1,0 +1,17 @@
+include:
+  - component: "${CI_SERVER_HOST}/ci/component/bazelisk@016de670d2db1297c14478a61ef1efa3531619f5"
+    inputs:
+      tag: "016de670d2db1297c14478a61ef1efa3531619f5"
+
+default:
+  tags:
+    - arm64
+
+test:
+  extends: .bazelisk
+  parallel:
+    matrix:
+      - ROOT:
+          - .
+          - e2e
+
