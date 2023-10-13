@@ -64,5 +64,6 @@ local = use_extension("@rules_toolchain//toolchain:extensions.bzl", "local")
         "du",
         "mkdir",
         "cp",
+        "tr",
     )
 ]

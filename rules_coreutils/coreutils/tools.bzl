@@ -17,5 +17,6 @@ SUBCOMMANDS = (
     "dd",
     "du",
     "mkdir",
+    "tr",
     "truncate",
 )

@@ -1,0 +1,39 @@
+load("@rules_toolchain//toolchain:defs.bzl", "toolchain_test")
+load("//coreutils:tools.bzl", "MULTICALLS")
+load(":resolved.bzl", "resolved")
+
+package(default_visibility = ["//visibility:public"])
+
+toolchain_type(
+    name = "type",
+)
+
+toolchain(
+    name = "local",
+    toolchain = "@tr",
+    toolchain_type = ":type",
+)
+
+[
+    toolchain(
+        name = multicall,
+        toolchain = "//coreutils/toolchain/{}:tr".format(multicall),
+        toolchain_type = ":type",
+    )
+    for multicall in MULTICALLS
+]
+
+resolved(
+    name = "resolved",
+    basename = "tr",
+    toolchain = ":type",
+)
+
+toolchain_test(
+    name = "test",
+    args = ["--help"],
+    stderr = "@rules_toolchain//toolchain/test:any",
+    stdout = "@rules_toolchain//toolchain/test:any",
+    toolchains = [":resolved"],
+    visibility = ["//visibility:private"],
+)
