@@ -1,3 +1,4 @@
+load("@bazel_skylib//rules:diff_test.bzl", "diff_test")
 load(":rule.bzl", "dd")
 
 dd(
@@ -5,13 +6,9 @@ dd(
     src = "fixture.txt",
 )
 
-sh_test(
-    name = "sh",
+diff_test(
+    name = "diff",
     size = "small",
-    srcs = ["content.sh"],
-    args = [
-        "fixture",
-        "'Hello, world!'",
-    ],
-    data = [":fixture"],
+    file1 = ":fixture",
+    file2 = ":fixture.txt",
 )

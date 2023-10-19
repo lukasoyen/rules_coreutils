@@ -1,5 +1,7 @@
 load("@rules_toolchain//toolchain:resolved.bzl", _resolved = "export")
 
+visibility("//coreutils/toolchain/dd/...")
+
 DOC = _resolved.doc.format(toolchain = "dd")
 
 ATTRS = _resolved.attrs

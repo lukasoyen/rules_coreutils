@@ -1,5 +1,7 @@
 load(":tools.bzl", "SUBCOMMANDS")
 
+visibility("//coreutils/...")
+
 DOC = """Provides core utilities symlinked at the `coreutils` directory in the sandbox.
 
 ```py

@@ -1,5 +1,7 @@
 load("@rules_toolchain//toolchain:resolved.bzl", _resolved = "export")
 
+visibility("//coreutils/toolchain/busybox/...")
+
 DOC = _resolved.doc.format(toolchain = "coreutils")
 
 ATTRS = _resolved.attrs

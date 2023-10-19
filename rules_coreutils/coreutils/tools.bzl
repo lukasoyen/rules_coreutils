@@ -1,3 +1,5 @@
+visibility("//coreutils/...")
+
 MULTICALLS = (
     "busybox",
     "coreutils",

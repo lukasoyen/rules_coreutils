@@ -1,5 +1,8 @@
 module(
     name = "rules_coreutils",
+    bazel_compatibility = [
+        ">=6.4.0",
+    ],
 )
 
 bazel_dep(name = "rules_toolchain", version = "0.0.0")
@@ -14,46 +17,47 @@ local_path_override(
     path = "../rules_download",
 )
 
-download = use_extension("@rules_download//download:extensions.bzl", "download")
-download.archive(
+archive = use_repo_rule("@rules_download//download:defs.bzl", "download_archive")
+
+archive(
     name = "coreutils-arm64-linux-gnu",
     srcs = ["coreutils"],
     integrity = "sha256-mlmkbeabyu4+5+cFiUSL6Ki4KFNqWu48gTjFc3NS43g=",
     strip_prefix = "coreutils-0.0.21-aarch64-unknown-linux-gnu",
     urls = ["https://github.com/uutils/coreutils/releases/download/0.0.21/coreutils-0.0.21-aarch64-unknown-linux-gnu.tar.gz"],
 )
-use_repo(download, "coreutils-arm64-linux-gnu")
-download.archive(
+
+archive(
     name = "coreutils-amd64-linux-gnu",
     srcs = ["coreutils"],
     integrity = "sha256-8zd3E3oh4kLUVnIl2grQyY+RekwvlQVlmZP5ftclnkg=",
     strip_prefix = "coreutils-0.0.21-x86_64-unknown-linux-gnu",
     urls = ["https://github.com/uutils/coreutils/releases/download/0.0.21/coreutils-0.0.21-x86_64-unknown-linux-gnu.tar.gz"],
 )
-use_repo(download, "coreutils-amd64-linux-gnu")
-download.deb(
+
+deb = use_repo_rule("@rules_download//download:defs.bzl", "download_deb")
+
+deb(
     name = "busybox-arm64-linux",
     srcs = ["busybox"],
     integrity = "sha256-C0+0zi0/0Woc11BTX5d1ugxC2GOeE9ZjUka6g6DUvc8=",
     strip_prefix = "bin",
     urls = ["http://ftp.uk.debian.org/debian/pool/main/b/busybox/busybox-static_1.35.0-4+b3_arm64.deb"],
 )
-use_repo(download, "busybox-arm64-linux")
-download.deb(
+
+deb(
     name = "busybox-amd64-linux",
     srcs = ["busybox"],
     integrity = "sha256-rMRMIHKVuGEU2kiV71Ouvxhr8839wmmloaCer6xqYNs=",
     strip_prefix = "bin",
     urls = ["http://ftp.uk.debian.org/debian/pool/main/b/busybox/busybox-static_1.35.0-4+b3_amd64.deb"],
 )
-use_repo(download, "busybox-amd64-linux")
 
-local = use_extension("@rules_toolchain//toolchain:extensions.bzl", "local")
+which = use_repo_rule("@rules_toolchain//toolchain:defs.bzl", "toolchain_local_which")
 
 [
     (
-        local.which(name = tool),
-        use_repo(local, tool),
+        which(name = tool),
         register_toolchains("//coreutils/toolchain/{}:all".format(tool)),
     )
     for tool in (

@@ -19,7 +19,9 @@ alias(
 
 sh_test(
     name = "sh",
-    srcs = ["test.sh"],
+    srcs = ["symlinks.sh"],
     args = SUBCOMMANDS,
     data = [":symlinks"],
+    # TODO: re-enable this when `sh_test` does not require a C/C++ toolchain
+    tags = ["manual"],
 )

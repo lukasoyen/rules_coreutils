@@ -1,3 +1,5 @@
+visibility("//coreutils/...")
+
 ATTRS = {
     "src": attr.label(
         doc = "The file to copy into the output file.",
