@@ -1,6 +1,5 @@
 load("@rules_toolchain//toolchain:defs.bzl", "toolchain_test")
 load("//coreutils:tools.bzl", "MULTICALLS")
-load(":resolved.bzl", "resolved")
 
 package(default_visibility = ["//visibility:public"])
 
@@ -23,10 +22,9 @@ toolchain(
     for multicall in MULTICALLS
 ]
 
-resolved(
+alias(
     name = "resolved",
-    basename = "truncate",
-    toolchain = ":type",
+    actual = "@truncate//:resolved",
 )
 
 toolchain_test(

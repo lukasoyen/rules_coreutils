@@ -1,7 +1,6 @@
 load("@rules_toolchain//toolchain:defs.bzl", "toolchain_symlink_target", "toolchain_test")
 load("//coreutils:tools.bzl", "SUBCOMMANDS")
 load(":download.bzl", "TRIPLETS")
-load(":resolved.bzl", "resolved")
 
 package(default_visibility = ["//visibility:public"])
 
@@ -52,9 +51,9 @@ toolchain(
     for cpu in ("arm64", "amd64")
 ]
 
-resolved(
+alias(
     name = "resolved",
-    toolchain = ":type",
+    actual = "@coreutils//:resolved",
 )
 
 [

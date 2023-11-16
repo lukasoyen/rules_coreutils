@@ -1,6 +1,5 @@
 load("@rules_toolchain//toolchain:defs.bzl", "toolchain_symlink_target", "toolchain_test")
 load("//coreutils:tools.bzl", "SUBCOMMANDS")
-load(":resolved.bzl", "resolved")
 
 package(default_visibility = ["//visibility:public"])
 
@@ -34,10 +33,9 @@ toolchain(
     for cpu in ("amd64", "arm64")
 ]
 
-resolved(
+alias(
     name = "resolved",
-    basename = "busybox",
-    toolchain = ":type",
+    actual = "@busybox//:resolved",
 )
 
 [

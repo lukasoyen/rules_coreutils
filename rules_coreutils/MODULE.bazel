@@ -57,7 +57,11 @@ which = use_repo_rule("@rules_toolchain//toolchain:defs.bzl", "toolchain_local_w
 
 [
     (
-        which(name = tool),
+        which(
+            name = tool,
+            basename = tool,
+            toolchain_type = "//coreutils/toolchain/{}:type".format(tool),
+        ),
         register_toolchains("//coreutils/toolchain/{}:all".format(tool)),
     )
     for tool in (
