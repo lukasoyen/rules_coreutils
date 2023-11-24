@@ -1,5 +1,0 @@
-# Enable `bzlmod`
-common --enable_bzlmod
-
-# User-specific .bazelrc
-try-import user.bazelrc
