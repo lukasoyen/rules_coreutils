@@ -5,17 +5,8 @@ module(
     ],
 )
 
-bazel_dep(name = "rules_toolchain", version = "0.0.0")
-local_path_override(
-    module_name = "rules_toolchain",
-    path = "../rules_toolchain",
-)
-
-bazel_dep(name = "rules_download", version = "0.0.0")
-local_path_override(
-    module_name = "rules_download",
-    path = "../rules_download",
-)
+bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.5")
+bazel_dep(name = "rules_download", version = "1.0.0-alpha.1")
 
 archive = use_repo_rule("@rules_download//download:defs.bzl", "download_archive")
 
