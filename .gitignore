@@ -4,3 +4,4 @@
 /bazel-rules_coreutils
 /bazel-out
 /.bazelrc.user
+/node_modules
