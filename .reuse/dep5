@@ -43,5 +43,6 @@ Files:
   *.xml
   *.tar
   *.deb
+  .npmrc
 Copyright: 2023 Arm Ltd.
 License: CC0-1.0
