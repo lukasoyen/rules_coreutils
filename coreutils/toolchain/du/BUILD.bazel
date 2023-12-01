@@ -29,6 +29,7 @@ alias(
 
 toolchain_test(
     name = "test",
+    size = "small",
     args = ["--help"],
     stderr = "@rules_toolchain//toolchain/test:any",
     stdout = "@rules_toolchain//toolchain/test:any",

@@ -66,6 +66,7 @@ alias(
 
 toolchain_test(
     name = "test",
+    size = "small",
     args = ["--help"],
     toolchains = [":resolved"],
     visibility = ["//visibility:private"],
