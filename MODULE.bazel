@@ -13,17 +13,17 @@ archive = use_repo_rule("@rules_download//download/archive:defs.bzl", "download_
 archive(
     name = "coreutils-arm64-linux-gnu",
     srcs = ["coreutils"],
-    integrity = "sha256-mlmkbeabyu4+5+cFiUSL6Ki4KFNqWu48gTjFc3NS43g=",
-    strip_prefix = "coreutils-0.0.21-aarch64-unknown-linux-gnu",
-    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.21/coreutils-0.0.21-aarch64-unknown-linux-gnu.tar.gz"],
+    integrity = "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk=",
+    strip_prefix = "coreutils-0.0.23-aarch64-unknown-linux-gnu",
+    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-unknown-linux-gnu.tar.gz"],
 )
 
 archive(
     name = "coreutils-amd64-linux-gnu",
     srcs = ["coreutils"],
-    integrity = "sha256-8zd3E3oh4kLUVnIl2grQyY+RekwvlQVlmZP5ftclnkg=",
-    strip_prefix = "coreutils-0.0.21-x86_64-unknown-linux-gnu",
-    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.21/coreutils-0.0.21-x86_64-unknown-linux-gnu.tar.gz"],
+    integrity = "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g=",
+    strip_prefix = "coreutils-0.0.23-x86_64-unknown-linux-gnu",
+    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"],
 )
 
 deb = use_repo_rule("@rules_download//download/deb:defs.bzl", "download_deb")
