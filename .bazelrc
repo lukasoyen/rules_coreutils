@@ -1,6 +1,3 @@
-# Authentication
-common --credential_helper=gitlab.arm.com=%workspace%/.credentials.sh
-
 # Enable `bzlmod`
 common --enable_bzlmod
 common --registry https://bcr.bazel.build
