@@ -5,10 +5,10 @@ module(
     ],
 )
 
-bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.6")
-bazel_dep(name = "rules_download", version = "1.0.0-alpha.1")
+bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.8")
+bazel_dep(name = "rules_download", version = "1.0.0-alpha.2")
 
-archive = use_repo_rule("@rules_download//download:defs.bzl", "download_archive")
+archive = use_repo_rule("@rules_download//download/archive:defs.bzl", "download_archive")
 
 archive(
     name = "coreutils-arm64-linux-gnu",
@@ -26,7 +26,7 @@ archive(
     urls = ["https://github.com/uutils/coreutils/releases/download/0.0.21/coreutils-0.0.21-x86_64-unknown-linux-gnu.tar.gz"],
 )
 
-deb = use_repo_rule("@rules_download//download:defs.bzl", "download_deb")
+deb = use_repo_rule("@rules_download//download/deb:defs.bzl", "download_deb")
 
 deb(
     name = "busybox-arm64-linux",
@@ -44,7 +44,7 @@ deb(
     urls = ["http://ftp.uk.debian.org/debian/pool/main/b/busybox/busybox-static_1.35.0-4+b3_amd64.deb"],
 )
 
-which = use_repo_rule("@rules_toolchain//toolchain:defs.bzl", "toolchain_local_which")
+which = use_repo_rule("@rules_toolchain//toolchain/local/which:defs.bzl", "toolchain_local_which")
 
 [
     (
