@@ -7,6 +7,11 @@ default:
 
 test:
   extends: .bazelisk
+  parallel:
+    matrix:
+      - ROOT:
+          - .
+          - e2e
 
 # TODO: switch this out for `rules_semantic_release`
 semantic-release:

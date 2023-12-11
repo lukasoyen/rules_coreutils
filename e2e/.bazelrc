@@ -1,0 +1,17 @@
+# Enable `bzlmod`
+common --enable_bzlmod
+common --registry https://bcr.bazel.build
+common --registry=https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.8/downloads
+common --registry=https://gitlab.arm.com/bazel/rules_download/-/releases/v1.0.0-alpha.2/downloads
+
+# Build cache
+build --experimental_guard_against_concurrent_changes
+
+# Prevent `PATH` and `LD_LIBRARY_PATH` leaking into action enviroment
+build --incompatible_strict_action_env
+
+# Prevent symlink forest under `.runfiles/wsname/external/repo`
+build --nolegacy_external_runfiles
+
+# User-specific .bazelrc
+try-import %workspace%/.bazelrc.user
