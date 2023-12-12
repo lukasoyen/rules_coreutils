@@ -26,6 +26,14 @@ archive(
     urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"],
 )
 
+archive(
+    name = "coreutils-amd64-windows-msvc",
+    srcs = ["coreutils"],
+    integrity = "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
+    strip_prefix = "coreutils-0.0.23-x86_64-pc-windows-msvc",
+    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"],
+)
+
 deb = use_repo_rule("@rules_download//download/deb:defs.bzl", "download_deb")
 
 deb(

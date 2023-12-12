@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 3,
-  "moduleFileHash": "4e11fee69a70766e35221eb571bf6375be9cf4c50ebd7dca35efeaea0f8985eb",
+  "moduleFileHash": "6aebb8b34d86e11b5ef3cc5ec1d824a2cc739eb92e7fc7787448ca9b34a76bc4",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build",
@@ -47,6 +47,7 @@
           "imports": {
             "coreutils-arm64-linux-gnu": "coreutils-arm64-linux-gnu",
             "coreutils-amd64-linux-gnu": "coreutils-amd64-linux-gnu",
+            "coreutils-amd64-windows-msvc": "coreutils-amd64-windows-msvc",
             "busybox-arm64-linux": "busybox-arm64-linux",
             "busybox-amd64-linux": "busybox-amd64-linux",
             "coreutils": "coreutils",
@@ -66,10 +67,10 @@
                 "srcs": [
                   "coreutils"
                 ],
-                "integrity": "sha256-mlmkbeabyu4+5+cFiUSL6Ki4KFNqWu48gTjFc3NS43g=",
-                "strip_prefix": "coreutils-0.0.21-aarch64-unknown-linux-gnu",
+                "integrity": "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk=",
+                "strip_prefix": "coreutils-0.0.23-aarch64-unknown-linux-gnu",
                 "urls": [
-                  "https://github.com/uutils/coreutils/releases/download/0.0.21/coreutils-0.0.21-aarch64-unknown-linux-gnu.tar.gz"
+                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.21-aarch64-unknown-linux-gnu.tar.gz"
                 ],
                 "name": "coreutils-arm64-linux-gnu"
               },
@@ -86,10 +87,10 @@
                 "srcs": [
                   "coreutils"
                 ],
-                "integrity": "sha256-8zd3E3oh4kLUVnIl2grQyY+RekwvlQVlmZP5ftclnkg=",
-                "strip_prefix": "coreutils-0.0.21-x86_64-unknown-linux-gnu",
+                "integrity": "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g=",
+                "strip_prefix": "coreutils-0.0.23-x86_64-unknown-linux-gnu",
                 "urls": [
-                  "https://github.com/uutils/coreutils/releases/download/0.0.21/coreutils-0.0.21-x86_64-unknown-linux-gnu.tar.gz"
+                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.21-x86_64-unknown-linux-gnu.tar.gz"
                 ],
                 "name": "coreutils-amd64-linux-gnu"
               },
@@ -97,6 +98,26 @@
               "location": {
                 "file": "@@//:MODULE.bazel",
                 "line": 21,
+                "column": 8
+              }
+            },
+            {
+              "tagName": "@rules_download//download/archive:defs.bzl%download_archive",
+              "attributeValues": {
+                "srcs": [
+                  "coreutils"
+                ],
+                "integrity": "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
+                "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
+                "urls": [
+                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
+                ],
+                "name": "coreutils-amd64-windows-msvc"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 30,
                 "column": 8
               }
             },
@@ -116,7 +137,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 31,
+                "line": 40,
                 "column": 4
               }
             },
@@ -136,7 +157,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 39,
+                "line": 48,
                 "column": 4
               }
             },
@@ -150,7 +171,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 51,
+                "line": 60,
                 "column": 14
               }
             },
@@ -164,7 +185,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 51,
+                "line": 60,
                 "column": 14
               }
             },
@@ -178,7 +199,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 51,
+                "line": 60,
                 "column": 14
               }
             },
@@ -192,7 +213,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 51,
+                "line": 60,
                 "column": 14
               }
             },
@@ -206,7 +227,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 51,
+                "line": 60,
                 "column": 14
               }
             },
@@ -220,7 +241,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 51,
+                "line": 60,
                 "column": 14
               }
             },
@@ -234,7 +255,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 51,
+                "line": 60,
                 "column": 14
               }
             },
@@ -248,7 +269,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 51,
+                "line": 60,
                 "column": 14
               }
             }
@@ -969,10 +990,10 @@
               "srcs": [
                 "coreutils"
               ],
-              "integrity": "sha256-mlmkbeabyu4+5+cFiUSL6Ki4KFNqWu48gTjFc3NS43g=",
-              "strip_prefix": "coreutils-0.0.21-aarch64-unknown-linux-gnu",
+              "integrity": "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk=",
+              "strip_prefix": "coreutils-0.0.23-aarch64-unknown-linux-gnu",
               "urls": [
-                "https://github.com/uutils/coreutils/releases/download/0.0.21/coreutils-0.0.21-aarch64-unknown-linux-gnu.tar.gz"
+                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.21-aarch64-unknown-linux-gnu.tar.gz"
               ],
               "name": "_main~_repo_rules~coreutils-arm64-linux-gnu"
             }
@@ -984,12 +1005,27 @@
               "srcs": [
                 "coreutils"
               ],
-              "integrity": "sha256-8zd3E3oh4kLUVnIl2grQyY+RekwvlQVlmZP5ftclnkg=",
-              "strip_prefix": "coreutils-0.0.21-x86_64-unknown-linux-gnu",
+              "integrity": "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g=",
+              "strip_prefix": "coreutils-0.0.23-x86_64-unknown-linux-gnu",
               "urls": [
-                "https://github.com/uutils/coreutils/releases/download/0.0.21/coreutils-0.0.21-x86_64-unknown-linux-gnu.tar.gz"
+                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.21-x86_64-unknown-linux-gnu.tar.gz"
               ],
               "name": "_main~_repo_rules~coreutils-amd64-linux-gnu"
+            }
+          },
+          "coreutils-amd64-windows-msvc": {
+            "bzlFile": "@@rules_download~1.0.0-alpha.2//download/archive:repository.bzl",
+            "ruleClassName": "archive",
+            "attributes": {
+              "srcs": [
+                "coreutils"
+              ],
+              "integrity": "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
+              "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
+              "urls": [
+                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
+              ],
+              "name": "_main~_repo_rules~coreutils-amd64-windows-msvc"
             }
           },
           "busybox-arm64-linux": {
