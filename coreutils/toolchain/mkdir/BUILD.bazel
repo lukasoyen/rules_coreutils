@@ -9,7 +9,7 @@ toolchain_type(
 
 toolchain(
     name = "local",
-    toolchain = "@mkdir",
+    toolchain = "@which-mkdir",
     toolchain_type = ":type",
 )
 
@@ -25,7 +25,7 @@ busybox(
 
 alias(
     name = "resolved",
-    actual = "@mkdir//:resolved",
+    actual = "@resolved-mkdir",
 )
 
 toolchain_test(

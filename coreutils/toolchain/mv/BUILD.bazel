@@ -1,0 +1,38 @@
+load("@rules_toolchain//toolchain/test:defs.bzl", "toolchain_test")
+load("//coreutils/toolchain/busybox:toolchains.bzl", busybox = "toolchains")
+load("//coreutils/toolchain/coreutils:toolchains.bzl", coreutils = "toolchains")
+
+toolchain_type(
+    name = "type",
+    visibility = ["//visibility:public"],
+)
+
+toolchain(
+    name = "local",
+    toolchain = "@which-mv",
+    toolchain_type = ":type",
+)
+
+coreutils(
+    basename = "mv",
+    toolchain_type = ":type",
+)
+
+busybox(
+    basename = "mv",
+    toolchain_type = ":type",
+)
+
+alias(
+    name = "resolved",
+    actual = "@resolved-mv",
+)
+
+toolchain_test(
+    name = "test",
+    size = "small",
+    args = ["--help"],
+    stderr = "@rules_toolchain//toolchain/test:any",
+    stdout = "@rules_toolchain//toolchain/test:any",
+    toolchains = [":resolved"],
+)

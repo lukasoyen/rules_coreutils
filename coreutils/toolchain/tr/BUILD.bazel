@@ -9,7 +9,7 @@ toolchain_type(
 
 toolchain(
     name = "local",
-    toolchain = "@tr",
+    toolchain = "@which-tr",
     toolchain_type = ":type",
 )
 
@@ -25,7 +25,7 @@ busybox(
 
 alias(
     name = "resolved",
-    actual = "@tr//:resolved",
+    actual = "@resolved-tr",
 )
 
 toolchain_test(

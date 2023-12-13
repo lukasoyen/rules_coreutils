@@ -29,21 +29,20 @@ something = rule(
 )
 ```
 
-### Symlinks
+### Entrypoint
 
-The preference is for declaring each toolchain needed in a rule.
+The `coreutils` multi-call binary is exported for use in hermetic repository rules.
 
-A convenience target is provided that symlinks all core utilites under the `coreutils/bin` directory in the sandbox:
+Use the repository from the export extension in `MODULE.bazel`:
 
-```
-some = rule(
-    data = [
-        "@rules_coreutils//coreutils:bin",
-    ],
+```py
+export = use_extension("@rules_toolchain//toolchain/export:defs.bzl", "toolchain_export")
+use_repo(export, "coreutils")
+
+some_repo_rule(
+    coreutils = "@coreutils",
 )
 ```
-
-If the rule implementation adds `coreutils/bin` to the `PATH` it will have access to hermetically resolved `coreutils`.
 
 ## Implementations
 
@@ -54,11 +53,5 @@ Some implementation only implement the POSIX specified arguments and behaviours.
 Toolchains _may_ resolve to particular implementations such as GNU on certain platforms.
 
 It is recommended to stick to the [POSIX specified usage][posix] of the core utilities.
-
-Individual toolchains can be overridden on the command line to different implementations:
-
-```sh
-bazelisk --extra_toolchains=@rules_coreutils//coreutils/toolchain/cp:coreutils
-```
 
 [posix]: https://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap04.html#tag_20
