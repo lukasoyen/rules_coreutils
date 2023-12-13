@@ -1,1 +1,0 @@
-@mklink /h coreutils coreutils.exe

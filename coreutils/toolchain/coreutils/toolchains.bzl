@@ -8,21 +8,21 @@ def toolchains(*, basename, toolchain_type, variable = None):
 
     toolchain_symlink_target(
         name = "coreutils-amd64-linux-gnu",
-        target = "@coreutils-amd64-linux-gnu//:coreutils",
+        target = "@coreutils-amd64-linux-gnu//:entrypoint",
         basename = basename,
         variable = variable,
     )
 
     toolchain_symlink_target(
         name = "coreutils-arm64-linux-gnu",
-        target = "@coreutils-arm64-linux-gnu//:coreutils",
+        target = "@coreutils-arm64-linux-gnu//:entrypoint",
         basename = basename,
         variable = variable,
     )
 
     toolchain_symlink_target(
         name = "coreutils-amd64-windows-msvc",
-        target = "@coreutils-amd64-windows-msvc//:coreutils",
+        target = "@coreutils-amd64-windows-msvc//:entrypoint",
         basename = basename,
         variable = variable,
     )

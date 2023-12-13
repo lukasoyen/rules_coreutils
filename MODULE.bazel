@@ -6,38 +6,58 @@ module(
 )
 
 bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.10")
-bazel_dep(name = "rules_download", version = "1.0.0-alpha.4")
+bazel_dep(name = "rules_download", version = "1.0.0-alpha.5")
 
 archive = use_repo_rule("@rules_download//download/archive:defs.bzl", "download_archive")
 
 archive(
     name = "coreutils-arm64-linux-gnu",
-    srcs = ["coreutils"],
+    srcs = ["entrypoint"],
     integrity = "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk=",
     strip_prefix = "coreutils-0.0.23-aarch64-unknown-linux-gnu",
+    symlinks = {
+        "coreutils": "entrypoint",
+    },
     urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-unknown-linux-gnu.tar.gz"],
 )
 
 archive(
     name = "coreutils-amd64-linux-gnu",
-    srcs = ["coreutils"],
+    srcs = ["entrypoint"],
     integrity = "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g=",
     strip_prefix = "coreutils-0.0.23-x86_64-unknown-linux-gnu",
+    symlinks = {
+        "coreutils": "entrypoint",
+    },
     urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"],
 )
 
 archive(
     name = "coreutils-amd64-windows-msvc",
-    srcs = ["coreutils"],
-    commands = {
-        "hardlink": ["$(location //coreutils:hardlink.bat)"],
-    },
+    srcs = ["entrypoint"],
     integrity = "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
     strip_prefix = "coreutils-0.0.23-x86_64-pc-windows-msvc",
-    tools = [
-        "//coreutils:hardlink.bat",
-    ],
+    symlinks = {
+        "coreutils.exe": "entrypoint",
+    },
     urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"],
+)
+
+select = use_repo_rule("@rules_toolchain//toolchain/local/select:defs.bzl", "toolchain_local_select")
+
+select(
+    name = "coreutils",
+    map = {
+        "amd64-linux-gnu": "@coreutils-amd64-linux-gnu",
+        "arm64-linux-gnu": "@coreutils-arm64-linux-gnu",
+        "amd64-windows": "@coreutils-amd64-windows-msvc",
+    },
+)
+
+export = use_extension("@rules_toolchain//toolchain/export:defs.bzl", "toolchain_export")
+export.symlink(
+    name = "coreutils",
+    target = "@coreutils",
 )
 
 deb = use_repo_rule("@rules_download//download/deb:defs.bzl", "download_deb")

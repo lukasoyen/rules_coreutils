@@ -35,7 +35,7 @@ The preference is for declaring each toolchain needed in a rule.
 
 A convenience target is provided that symlinks all core utilites under the `coreutils/bin` directory in the sandbox:
 
-```
+```py
 some = rule(
     data = [
         "@rules_coreutils//coreutils:bin",
@@ -44,6 +44,22 @@ some = rule(
 ```
 
 If the rule implementation adds `coreutils/bin` to the `PATH` it will have access to hermetically resolved `coreutils`.
+
+
+### Entrypoint
+
+The `coreutils` multi-call binary is exported for use in hermetic repository rules.
+
+Use the repository from the export extension in `MODULE.bazel`:
+
+```py
+export = use_extension("@rules_toolchain//toolchain/export:defs.bzl", "toolchain_export")
+use_repo(export, "coreutils")
+
+some_repo_rule(
+    coreutils = "@coreutils",
+)
+```
 
 ## Implementations
 
