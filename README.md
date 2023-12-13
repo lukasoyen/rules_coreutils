@@ -54,10 +54,4 @@ Toolchains _may_ resolve to particular implementations such as GNU on certain pl
 
 It is recommended to stick to the [POSIX specified usage][posix] of the core utilities.
 
-Individual toolchains can be overridden on the command line to different implementations:
-
-```sh
-bazelisk --extra_toolchains=@rules_coreutils//coreutils/toolchain/cp:coreutils
-```
-
 [posix]: https://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap04.html#tag_20
