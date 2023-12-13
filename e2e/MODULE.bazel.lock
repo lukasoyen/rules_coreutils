@@ -1,11 +1,11 @@
 {
   "lockFileVersion": 3,
-  "moduleFileHash": "1e89d86aeaef859514651f3a9badf758da4f11b93734510f732f545b793e9ab2",
+  "moduleFileHash": "59bf99be3ce6e1f2c2d6994a0ae5d586caf3cedade46108079b2b05d8c5cbcd4",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build",
-      "https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.8/downloads",
-      "https://gitlab.arm.com/bazel/rules_download/-/releases/v1.0.0-alpha.2/downloads"
+      "https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.9/downloads",
+      "https://gitlab.arm.com/bazel/rules_download/-/releases/v1.0.0-alpha.4/downloads"
     ],
     "cmdModuleOverrides": {},
     "allowedYankedVersions": [],
@@ -15,10 +15,8 @@
     "compatibilityMode": "ERROR"
   },
   "localOverrideHashes": {
-    "rules_toolchain": "be778edf1604e0f4a9925fd1fb8d515fb55f428494d747491133e957d04e48ea",
     "bazel_tools": "922ea6752dc9105de5af957f7a99a6933c0a6a712d23df6aad16a9c399f7e787",
-    "rules_coreutils": "72e43b55b23d46e6567567b47360e858461e906d84b5c99524d775a842962d79",
-    "rules_download": "79409fd39ea7316ea70ac1d6a33cff0be760d0c4e38ee9db8aa9c13aea6bb53a"
+    "rules_coreutils": "cb8911f227e91bd2cda5b76d6256e7a2ba265a33d9dae5a524e153f838383eb0"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -32,8 +30,6 @@
       "deps": {
         "bazel_skylib": "bazel_skylib@1.5.0",
         "rules_coreutils": "rules_coreutils@_",
-        "rules_toolchain": "rules_toolchain@_",
-        "rules_download": "rules_download@_",
         "bazel_tools": "bazel_tools@_",
         "local_config_platform": "local_config_platform@_"
       }
@@ -336,80 +332,8 @@
         }
       ],
       "deps": {
-        "rules_toolchain": "rules_toolchain@_",
-        "rules_download": "rules_download@_",
-        "bazel_tools": "bazel_tools@_",
-        "local_config_platform": "local_config_platform@_"
-      }
-    },
-    "rules_toolchain@_": {
-      "name": "rules_toolchain",
-      "version": "1.0.0-alpha.8",
-      "key": "rules_toolchain@_",
-      "repoName": "rules_toolchain",
-      "executionPlatformsToRegister": [],
-      "toolchainsToRegister": [],
-      "extensionUsages": [
-        {
-          "extensionBzlFile": "//:MODULE.bazel",
-          "extensionName": "_repo_rules",
-          "usingModule": "rules_toolchain@_",
-          "location": {
-            "file": "@@rules_toolchain~override//:MODULE.bazel",
-            "line": 0,
-            "column": 0
-          },
-          "imports": {
-            "local": "local",
-            "launcher": "launcher"
-          },
-          "devImports": [],
-          "tags": [
-            {
-              "tagName": "//toolchain/local/triplet:defs.bzl%toolchain_local_triplet",
-              "attributeValues": {
-                "name": "local"
-              },
-              "devDependency": false,
-              "location": {
-                "file": "@@rules_toolchain~override//:MODULE.bazel",
-                "line": 15,
-                "column": 8
-              }
-            },
-            {
-              "tagName": "//toolchain/launcher:repository.bzl%launcher",
-              "attributeValues": {
-                "name": "launcher"
-              },
-              "devDependency": false,
-              "location": {
-                "file": "@@rules_toolchain~override//:MODULE.bazel",
-                "line": 21,
-                "column": 9
-              }
-            }
-          ],
-          "hasDevUseExtension": false,
-          "hasNonDevUseExtension": true
-        }
-      ],
-      "deps": {
-        "bazel_skylib": "bazel_skylib@1.5.0",
-        "platforms": "platforms@0.0.7",
-        "bazel_tools": "bazel_tools@_",
-        "local_config_platform": "local_config_platform@_"
-      }
-    },
-    "rules_download@_": {
-      "name": "rules_download",
-      "version": "",
-      "key": "rules_download@_",
-      "repoName": "rules_download",
-      "executionPlatformsToRegister": [],
-      "toolchainsToRegister": [],
-      "extensionUsages": [],
-      "deps": {
+        "rules_toolchain": "rules_toolchain@1.0.0-alpha.9",
+        "rules_download": "rules_download@1.0.0-alpha.4",
         "bazel_tools": "bazel_tools@_",
         "local_config_platform": "local_config_platform@_"
       }
@@ -584,6 +508,106 @@
           ],
           "integrity": "sha256-OlYcmee9vpFzqmU/1Xn+hJ8djWc5V4CrR3Cx84FDHVE=",
           "strip_prefix": "",
+          "remote_patches": {},
+          "remote_patch_strip": 0
+        }
+      }
+    },
+    "rules_toolchain@1.0.0-alpha.9": {
+      "name": "rules_toolchain",
+      "version": "1.0.0-alpha.9",
+      "key": "rules_toolchain@1.0.0-alpha.9",
+      "repoName": "rules_toolchain",
+      "executionPlatformsToRegister": [],
+      "toolchainsToRegister": [],
+      "extensionUsages": [
+        {
+          "extensionBzlFile": "//:MODULE.bazel",
+          "extensionName": "_repo_rules",
+          "usingModule": "rules_toolchain@1.0.0-alpha.9",
+          "location": {
+            "file": "https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.9/downloads/modules/rules_toolchain/1.0.0-alpha.9/MODULE.bazel",
+            "line": 0,
+            "column": 0
+          },
+          "imports": {
+            "local": "local",
+            "launcher": "launcher"
+          },
+          "devImports": [],
+          "tags": [
+            {
+              "tagName": "//toolchain/local/triplet:defs.bzl%toolchain_local_triplet",
+              "attributeValues": {
+                "name": "local"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.9/downloads/modules/rules_toolchain/1.0.0-alpha.9/MODULE.bazel",
+                "line": 15,
+                "column": 8
+              }
+            },
+            {
+              "tagName": "//toolchain/launcher:repository.bzl%launcher",
+              "attributeValues": {
+                "name": "launcher"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.9/downloads/modules/rules_toolchain/1.0.0-alpha.9/MODULE.bazel",
+                "line": 21,
+                "column": 9
+              }
+            }
+          ],
+          "hasDevUseExtension": false,
+          "hasNonDevUseExtension": true
+        }
+      ],
+      "deps": {
+        "bazel_skylib": "bazel_skylib@1.5.0",
+        "platforms": "platforms@0.0.7",
+        "bazel_tools": "bazel_tools@_",
+        "local_config_platform": "local_config_platform@_"
+      },
+      "repoSpec": {
+        "bzlFile": "@bazel_tools//tools/build_defs/repo:http.bzl",
+        "ruleClassName": "http_archive",
+        "attributes": {
+          "name": "rules_toolchain~1.0.0-alpha.9",
+          "urls": [
+            "https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.9/downloads/src.tar.gz"
+          ],
+          "integrity": "sha512-F+7mKuMxUDg1XkxIWsEbBMSwYMwmo38AX+zMlTaTjKwNJk6PX0AcVqMn/TRjUaXl0L3K6aoC9Xkx1bM03ykikQ==",
+          "strip_prefix": "rules_toolchain-v1.0.0-alpha.9",
+          "remote_patches": {},
+          "remote_patch_strip": 0
+        }
+      }
+    },
+    "rules_download@1.0.0-alpha.4": {
+      "name": "rules_download",
+      "version": "1.0.0-alpha.4",
+      "key": "rules_download@1.0.0-alpha.4",
+      "repoName": "rules_download",
+      "executionPlatformsToRegister": [],
+      "toolchainsToRegister": [],
+      "extensionUsages": [],
+      "deps": {
+        "bazel_tools": "bazel_tools@_",
+        "local_config_platform": "local_config_platform@_"
+      },
+      "repoSpec": {
+        "bzlFile": "@bazel_tools//tools/build_defs/repo:http.bzl",
+        "ruleClassName": "http_archive",
+        "attributes": {
+          "name": "rules_download~1.0.0-alpha.4",
+          "urls": [
+            "https://gitlab.arm.com/bazel/rules_download/-/releases/v1.0.0-alpha.4/downloads/src.tar.gz"
+          ],
+          "integrity": "sha512-OPsPiiqsC8IlbFD3bX8JgHSJnw6LRGSVfssYTmRri0CVS1Z6qjd78dp1RHzSf+eu72gmMER2+Mnb3x0GCsAlAw==",
+          "strip_prefix": "rules_download-v1.0.0-alpha.4",
           "remote_patches": {},
           "remote_patch_strip": 0
         }
@@ -1039,12 +1063,12 @@
     },
     "@@rules_coreutils~override//:MODULE.bazel%_repo_rules": {
       "general": {
-        "bzlTransitiveDigest": "eCLXiDsG12/ly4d/pKpi6YNg6Aq3ClDAwKlju2V5Hf4=",
+        "bzlTransitiveDigest": "NrXaPYB8b44pfiTLKEjrzQ5s+k4CZVW33tzelk7ojeo=",
         "accumulatedFileDigests": {},
         "envVariables": {},
         "generatedRepoSpecs": {
           "coreutils-arm64-linux-gnu": {
-            "bzlFile": "@@rules_download~override//download/archive:repository.bzl",
+            "bzlFile": "@@rules_download~1.0.0-alpha.4//download/archive:repository.bzl",
             "ruleClassName": "archive",
             "attributes": {
               "srcs": [
@@ -1059,7 +1083,7 @@
             }
           },
           "coreutils-amd64-linux-gnu": {
-            "bzlFile": "@@rules_download~override//download/archive:repository.bzl",
+            "bzlFile": "@@rules_download~1.0.0-alpha.4//download/archive:repository.bzl",
             "ruleClassName": "archive",
             "attributes": {
               "srcs": [
@@ -1074,7 +1098,7 @@
             }
           },
           "coreutils-amd64-windows-msvc": {
-            "bzlFile": "@@rules_download~override//download/archive:repository.bzl",
+            "bzlFile": "@@rules_download~1.0.0-alpha.4//download/archive:repository.bzl",
             "ruleClassName": "archive",
             "attributes": {
               "srcs": [
@@ -1097,7 +1121,7 @@
             }
           },
           "busybox-arm64-linux": {
-            "bzlFile": "@@rules_download~override//download/deb:repository.bzl",
+            "bzlFile": "@@rules_download~1.0.0-alpha.4//download/deb:repository.bzl",
             "ruleClassName": "deb",
             "attributes": {
               "srcs": [
@@ -1112,7 +1136,7 @@
             }
           },
           "busybox-amd64-linux": {
-            "bzlFile": "@@rules_download~override//download/deb:repository.bzl",
+            "bzlFile": "@@rules_download~1.0.0-alpha.4//download/deb:repository.bzl",
             "ruleClassName": "deb",
             "attributes": {
               "srcs": [
@@ -1127,7 +1151,7 @@
             }
           },
           "busybox": {
-            "bzlFile": "@@rules_toolchain~override//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.9//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "toolchain_type": "@@rules_coreutils~override//coreutils/toolchain/busybox:type",
@@ -1135,7 +1159,7 @@
             }
           },
           "coreutils": {
-            "bzlFile": "@@rules_toolchain~override//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.9//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "toolchain_type": "@@rules_coreutils~override//coreutils/toolchain/coreutils:type",
@@ -1143,7 +1167,7 @@
             }
           },
           "dd": {
-            "bzlFile": "@@rules_toolchain~override//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.9//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "dd",
@@ -1152,7 +1176,7 @@
             }
           },
           "truncate": {
-            "bzlFile": "@@rules_toolchain~override//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.9//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "truncate",
@@ -1161,7 +1185,7 @@
             }
           },
           "du": {
-            "bzlFile": "@@rules_toolchain~override//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.9//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "du",
@@ -1170,7 +1194,7 @@
             }
           },
           "mkdir": {
-            "bzlFile": "@@rules_toolchain~override//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.9//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "mkdir",
@@ -1179,7 +1203,7 @@
             }
           },
           "cp": {
-            "bzlFile": "@@rules_toolchain~override//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.9//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "cp",
@@ -1188,7 +1212,7 @@
             }
           },
           "tr": {
-            "bzlFile": "@@rules_toolchain~override//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.9//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "tr",
@@ -1739,24 +1763,24 @@
         }
       }
     },
-    "@@rules_toolchain~override//:MODULE.bazel%_repo_rules": {
+    "@@rules_toolchain~1.0.0-alpha.9//:MODULE.bazel%_repo_rules": {
       "general": {
         "bzlTransitiveDigest": "CSJxsw5u8tv972NPHJazAfB/a3Rb8wU8pXWhqZJv+Wk=",
         "accumulatedFileDigests": {},
         "envVariables": {},
         "generatedRepoSpecs": {
           "local": {
-            "bzlFile": "@@rules_toolchain~override//toolchain/local/triplet:repository.bzl",
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.9//toolchain/local/triplet:repository.bzl",
             "ruleClassName": "triplet",
             "attributes": {
-              "name": "rules_toolchain~override~_repo_rules~local"
+              "name": "rules_toolchain~1.0.0-alpha.9~_repo_rules~local"
             }
           },
           "launcher": {
-            "bzlFile": "@@rules_toolchain~override//toolchain/launcher:repository.bzl",
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.9//toolchain/launcher:repository.bzl",
             "ruleClassName": "launcher",
             "attributes": {
-              "name": "rules_toolchain~override~_repo_rules~launcher"
+              "name": "rules_toolchain~1.0.0-alpha.9~_repo_rules~launcher"
             }
           }
         }

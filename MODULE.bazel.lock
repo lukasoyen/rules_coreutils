@@ -1,11 +1,11 @@
 {
   "lockFileVersion": 3,
-  "moduleFileHash": "72e43b55b23d46e6567567b47360e858461e906d84b5c99524d775a842962d79",
+  "moduleFileHash": "cb8911f227e91bd2cda5b76d6256e7a2ba265a33d9dae5a524e153f838383eb0",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build",
-      "https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.8/downloads",
-      "https://gitlab.arm.com/bazel/rules_download/-/releases/v1.0.0-alpha.2/downloads"
+      "https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.9/downloads",
+      "https://gitlab.arm.com/bazel/rules_download/-/releases/v1.0.0-alpha.4/downloads"
     ],
     "cmdModuleOverrides": {},
     "allowedYankedVersions": [],
@@ -15,7 +15,7 @@
     "compatibilityMode": "ERROR"
   },
   "localOverrideHashes": {
-    "rules_toolchain": "be778edf1604e0f4a9925fd1fb8d515fb55f428494d747491133e957d04e48ea",
+    "rules_toolchain": "903e61c59d8500c0616898a6fa8efbf2fd6c9b8936db0d502880b5ead514bb02",
     "bazel_tools": "922ea6752dc9105de5af957f7a99a6933c0a6a712d23df6aad16a9c399f7e787",
     "rules_download": "79409fd39ea7316ea70ac1d6a33cff0be760d0c4e38ee9db8aa9c13aea6bb53a"
   },
@@ -295,7 +295,7 @@
     },
     "rules_toolchain@_": {
       "name": "rules_toolchain",
-      "version": "1.0.0-alpha.8",
+      "version": "0.0.0",
       "key": "rules_toolchain@_",
       "repoName": "rules_toolchain",
       "executionPlatformsToRegister": [],
@@ -324,7 +324,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_toolchain~override//:MODULE.bazel",
-                "line": 15,
+                "line": 14,
                 "column": 8
               }
             },
@@ -336,7 +336,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_toolchain~override//:MODULE.bazel",
-                "line": 21,
+                "line": 20,
                 "column": 9
               }
             }
@@ -959,7 +959,7 @@
   "moduleExtensions": {
     "//:MODULE.bazel%_repo_rules": {
       "general": {
-        "bzlTransitiveDigest": "eCLXiDsG12/ly4d/pKpi6YNg6Aq3ClDAwKlju2V5Hf4=",
+        "bzlTransitiveDigest": "NrXaPYB8b44pfiTLKEjrzQ5s+k4CZVW33tzelk7ojeo=",
         "accumulatedFileDigests": {},
         "envVariables": {},
         "generatedRepoSpecs": {
