@@ -1,0 +1,27 @@
+load("@rules_toolchain//toolchain/test:defs.bzl", "toolchain_test")
+load(":toolchains.bzl", "toolchains")
+
+toolchain_type(
+    name = "type",
+    visibility = ["//visibility:public"],
+)
+
+toolchains(
+    basename = "busybox",
+    toolchain_type = ":type",
+)
+
+alias(
+    name = "resolved",
+    actual = "@busybox//:resolved",
+)
+
+toolchain_test(
+    name = "test",
+    size = "small",
+    args = ["--help"],
+    target_compatible_with = [
+        "@rules_toolchain//toolchain/constraint/os:linux",
+    ],
+    toolchains = [":resolved"],
+)

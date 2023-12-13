@@ -1,7 +1,96 @@
 module(
-    name = "rules_placeholder",
-    version = "0.0.0",
+    name = "rules_coreutils",
     bazel_compatibility = [
-        ">=6.4.0",
+        ">=7.0.0",
     ],
 )
+
+bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.9")
+bazel_dep(name = "rules_download", version = "1.0.0-alpha.4")
+
+archive = use_repo_rule("@rules_download//download/archive:defs.bzl", "download_archive")
+
+archive(
+    name = "coreutils-arm64-linux-gnu",
+    srcs = ["coreutils"],
+    integrity = "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk=",
+    strip_prefix = "coreutils-0.0.23-aarch64-unknown-linux-gnu",
+    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-unknown-linux-gnu.tar.gz"],
+)
+
+archive(
+    name = "coreutils-amd64-linux-gnu",
+    srcs = ["coreutils"],
+    integrity = "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g=",
+    strip_prefix = "coreutils-0.0.23-x86_64-unknown-linux-gnu",
+    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"],
+)
+
+archive(
+    name = "coreutils-amd64-windows-msvc",
+    srcs = ["coreutils"],
+    commands = {
+        "hardlink": ["$(location //coreutils:hardlink.bat)"],
+    },
+    integrity = "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
+    strip_prefix = "coreutils-0.0.23-x86_64-pc-windows-msvc",
+    tools = [
+        "//coreutils:hardlink.bat",
+    ],
+    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"],
+)
+
+deb = use_repo_rule("@rules_download//download/deb:defs.bzl", "download_deb")
+
+deb(
+    name = "busybox-arm64-linux",
+    srcs = ["busybox"],
+    integrity = "sha256-C0+0zi0/0Woc11BTX5d1ugxC2GOeE9ZjUka6g6DUvc8=",
+    strip_prefix = "bin",
+    urls = ["http://ftp.uk.debian.org/debian/pool/main/b/busybox/busybox-static_1.35.0-4+b3_arm64.deb"],
+)
+
+deb(
+    name = "busybox-amd64-linux",
+    srcs = ["busybox"],
+    integrity = "sha256-rMRMIHKVuGEU2kiV71Ouvxhr8839wmmloaCer6xqYNs=",
+    strip_prefix = "bin",
+    urls = ["http://ftp.uk.debian.org/debian/pool/main/b/busybox/busybox-static_1.35.0-4+b3_amd64.deb"],
+)
+
+resolved = use_repo_rule("@rules_toolchain//toolchain/resolved:defs.bzl", "toolchain_resolved")
+
+[
+    (
+        resolved(
+            name = tool,
+            toolchain_type = "//coreutils/toolchain/{}:type".format(tool),
+        ),
+        register_toolchains("//coreutils/toolchain/{}:all".format(tool)),
+    )
+    for tool in (
+        "busybox",
+        "coreutils",
+    )
+]
+
+which = use_repo_rule("@rules_toolchain//toolchain/local/which:defs.bzl", "toolchain_local_which")
+
+[
+    (
+        which(
+            name = tool,
+            basename = tool,
+            toolchain_type = "//coreutils/toolchain/{}:type".format(tool),
+        ),
+        register_toolchains("//coreutils/toolchain/{}:all".format(tool)),
+    )
+    for tool in (
+        "dd",
+        "truncate",
+        "du",
+        "mkdir",
+        "cp",
+        "tr",
+    )
+]
