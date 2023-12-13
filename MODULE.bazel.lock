@@ -2818,7 +2818,7 @@
   "moduleExtensions": {
     "//:MODULE.bazel%_repo_rules": {
       "general": {
-        "bzlTransitiveDigest": "1y6o7q0FN+y7uq1uqhfIL6ljT19yjeDygNnGhHOhE7A=",
+        "bzlTransitiveDigest": "9gctynbFQJYKAlKn6sgBKHW0begUNYwOTjo/Rcpz9YU=",
         "accumulatedFileDigests": {},
         "envVariables": {},
         "generatedRepoSpecs": {

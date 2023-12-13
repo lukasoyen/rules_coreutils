@@ -67,9 +67,9 @@ def toolchains(*, basename, toolchain_type, variable = None):
     native.toolchain(
         name = "coreutils-arm64-macos",
         exec_compatible_with = [
-            "@rules_toolchain//toolchain/constraint/cpu:amd64",
+            "@rules_toolchain//toolchain/constraint/cpu:arm64",
             "@rules_toolchain//toolchain/constraint/os:macos",
         ],
-        toolchain = ":coreutils-amd64-macos-darwin-tool",
+        toolchain = ":coreutils-arm64-macos-darwin-tool",
         toolchain_type = toolchain_type,
     )
