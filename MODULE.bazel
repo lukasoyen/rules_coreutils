@@ -5,7 +5,7 @@ module(
     ],
 )
 
-bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.9")
+bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.10")
 bazel_dep(name = "rules_download", version = "1.0.0-alpha.4")
 
 archive = use_repo_rule("@rules_download//download/archive:defs.bzl", "download_archive")
@@ -60,32 +60,22 @@ deb(
 
 resolved = use_repo_rule("@rules_toolchain//toolchain/resolved:defs.bzl", "toolchain_resolved")
 
-[
-    (
-        resolved(
-            name = tool,
-            toolchain_type = "//coreutils/toolchain/{}:type".format(tool),
-        ),
-        register_toolchains("//coreutils/toolchain/{}:all".format(tool)),
-    )
-    for tool in (
-        "busybox",
-        "coreutils",
-    )
-]
-
 which = use_repo_rule("@rules_toolchain//toolchain/local/which:defs.bzl", "toolchain_local_which")
 
 [
     (
-        which(
-            name = tool,
-            basename = tool,
+        resolved(
+            name = "resolved-{}".format(tool),
             toolchain_type = "//coreutils/toolchain/{}:type".format(tool),
         ),
-        register_toolchains("//coreutils/toolchain/{}:all".format(tool)),
+        which(
+            name = "which-{}".format(tool),
+            basename = tool,
+        ),
     )
     for tool in (
+        "busybox",
+        "coreutils",
         "dd",
         "truncate",
         "du",
@@ -94,3 +84,5 @@ which = use_repo_rule("@rules_toolchain//toolchain/local/which:defs.bzl", "toolc
         "tr",
     )
 ]
+
+register_toolchains("//coreutils/toolchain/...")

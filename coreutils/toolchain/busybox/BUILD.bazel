@@ -6,6 +6,12 @@ toolchain_type(
     visibility = ["//visibility:public"],
 )
 
+toolchain(
+    name = "local",
+    toolchain = "@which-coreutils",
+    toolchain_type = ":type",
+)
+
 toolchains(
     basename = "busybox",
     toolchain_type = ":type",
@@ -13,7 +19,7 @@ toolchains(
 
 alias(
     name = "resolved",
-    actual = "@busybox//:resolved",
+    actual = "@resolved-busybox",
 )
 
 toolchain_test(
