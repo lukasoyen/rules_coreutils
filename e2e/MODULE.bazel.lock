@@ -16,7 +16,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "922ea6752dc9105de5af957f7a99a6933c0a6a712d23df6aad16a9c399f7e787",
-    "rules_coreutils": "b2b30846d4ebcfbf06640ee966aaa80bde218aaddd5b65e7e246cc88ca0c6c01"
+    "rules_coreutils": "d9fca217f468986a6b93f163fb2b36945fb19b3b2fd49877769ef2b9932856f7"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -88,6 +88,7 @@
             "coreutils-arm64-linux-gnu": "coreutils-arm64-linux-gnu",
             "coreutils-amd64-linux-gnu": "coreutils-amd64-linux-gnu",
             "coreutils-amd64-windows-msvc": "coreutils-amd64-windows-msvc",
+            "coreutils": "coreutils",
             "busybox-arm64-linux": "busybox-arm64-linux",
             "busybox-amd64-linux": "busybox-amd64-linux",
             "resolved-busybox": "resolved-busybox",
@@ -117,12 +118,12 @@
                 ],
                 "integrity": "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk=",
                 "strip_prefix": "coreutils-0.0.23-aarch64-unknown-linux-gnu",
-                "urls": [
-                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-unknown-linux-gnu.tar.gz"
-                ],
                 "symlinks": {
                   "coreutils": "entrypoint"
                 },
+                "urls": [
+                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-unknown-linux-gnu.tar.gz"
+                ],
                 "name": "coreutils-arm64-linux-gnu"
               },
               "devDependency": false,
@@ -140,12 +141,12 @@
                 ],
                 "integrity": "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g=",
                 "strip_prefix": "coreutils-0.0.23-x86_64-unknown-linux-gnu",
-                "urls": [
-                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"
-                ],
                 "symlinks": {
                   "coreutils": "entrypoint"
                 },
+                "urls": [
+                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"
+                ],
                 "name": "coreutils-amd64-linux-gnu"
               },
               "devDependency": false,
@@ -163,12 +164,12 @@
                 ],
                 "integrity": "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
                 "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
-                "urls": [
-                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
-                ],
                 "symlinks": {
                   "coreutils.exe": "entrypoint"
                 },
+                "urls": [
+                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
+                ],
                 "name": "coreutils-amd64-windows-msvc"
               },
               "devDependency": false,
@@ -176,6 +177,23 @@
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
                 "line": 35,
                 "column": 8
+              }
+            },
+            {
+              "tagName": "@rules_toolchain//toolchain/local/select:defs.bzl%toolchain_local_select",
+              "attributeValues": {
+                "map": {
+                  "amd64-linux-gnu": "@coreutils-amd64-linux-gnu",
+                  "arm64-linux-gnu": "@coreutils-arm64-linux-gnu",
+                  "amd64-windows": "@coreutils-amd64-windows-msvc"
+                },
+                "name": "coreutils"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~override//:MODULE.bazel",
+                "line": 48,
+                "column": 7
               }
             },
             {
@@ -194,7 +212,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 48,
+                "line": 65,
                 "column": 4
               }
             },
@@ -214,7 +232,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 56,
+                "line": 73,
                 "column": 4
               }
             },
@@ -227,7 +245,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 70,
+                "line": 87,
                 "column": 17
               }
             },
@@ -240,7 +258,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 74,
+                "line": 91,
                 "column": 14
               }
             },
@@ -253,7 +271,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 70,
+                "line": 87,
                 "column": 17
               }
             },
@@ -266,7 +284,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 74,
+                "line": 91,
                 "column": 14
               }
             },
@@ -279,7 +297,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 70,
+                "line": 87,
                 "column": 17
               }
             },
@@ -292,7 +310,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 74,
+                "line": 91,
                 "column": 14
               }
             },
@@ -305,7 +323,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 70,
+                "line": 87,
                 "column": 17
               }
             },
@@ -318,7 +336,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 74,
+                "line": 91,
                 "column": 14
               }
             },
@@ -331,7 +349,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 70,
+                "line": 87,
                 "column": 17
               }
             },
@@ -344,7 +362,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 74,
+                "line": 91,
                 "column": 14
               }
             },
@@ -357,7 +375,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 70,
+                "line": 87,
                 "column": 17
               }
             },
@@ -370,7 +388,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 74,
+                "line": 91,
                 "column": 14
               }
             },
@@ -383,7 +401,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 70,
+                "line": 87,
                 "column": 17
               }
             },
@@ -396,7 +414,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 74,
+                "line": 91,
                 "column": 14
               }
             },
@@ -409,7 +427,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 70,
+                "line": 87,
                 "column": 17
               }
             },
@@ -422,8 +440,37 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 74,
+                "line": 91,
                 "column": 14
+              }
+            }
+          ],
+          "hasDevUseExtension": false,
+          "hasNonDevUseExtension": true
+        },
+        {
+          "extensionBzlFile": "@rules_toolchain//toolchain/export:defs.bzl",
+          "extensionName": "toolchain_export",
+          "usingModule": "rules_coreutils@_",
+          "location": {
+            "file": "@@rules_coreutils~override//:MODULE.bazel",
+            "line": 57,
+            "column": 23
+          },
+          "imports": {},
+          "devImports": [],
+          "tags": [
+            {
+              "tagName": "symlink",
+              "attributeValues": {
+                "name": "coreutils",
+                "target": "@coreutils"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~override//:MODULE.bazel",
+                "line": 58,
+                "column": 15
               }
             }
           ],
@@ -1163,7 +1210,7 @@
     },
     "@@rules_coreutils~override//:MODULE.bazel%_repo_rules": {
       "general": {
-        "bzlTransitiveDigest": "2VhzDCykjc5gG5JYGp90JMlJfk6Lc+bSIXUYo/2cVP4=",
+        "bzlTransitiveDigest": "1y6o7q0FN+y7uq1uqhfIL6ljT19yjeDygNnGhHOhE7A=",
         "accumulatedFileDigests": {},
         "envVariables": {},
         "generatedRepoSpecs": {
@@ -1176,12 +1223,12 @@
               ],
               "integrity": "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk=",
               "strip_prefix": "coreutils-0.0.23-aarch64-unknown-linux-gnu",
-              "urls": [
-                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-unknown-linux-gnu.tar.gz"
-              ],
               "symlinks": {
                 "coreutils": "entrypoint"
               },
+              "urls": [
+                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-unknown-linux-gnu.tar.gz"
+              ],
               "name": "rules_coreutils~override~_repo_rules~coreutils-arm64-linux-gnu"
             }
           },
@@ -1194,12 +1241,12 @@
               ],
               "integrity": "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g=",
               "strip_prefix": "coreutils-0.0.23-x86_64-unknown-linux-gnu",
-              "urls": [
-                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"
-              ],
               "symlinks": {
                 "coreutils": "entrypoint"
               },
+              "urls": [
+                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"
+              ],
               "name": "rules_coreutils~override~_repo_rules~coreutils-amd64-linux-gnu"
             }
           },
@@ -1212,13 +1259,25 @@
               ],
               "integrity": "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
               "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
-              "urls": [
-                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
-              ],
               "symlinks": {
                 "coreutils.exe": "entrypoint"
               },
+              "urls": [
+                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
+              ],
               "name": "rules_coreutils~override~_repo_rules~coreutils-amd64-windows-msvc"
+            }
+          },
+          "coreutils": {
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.10//toolchain/local/select:repository.bzl",
+            "ruleClassName": "select",
+            "attributes": {
+              "map": {
+                "amd64-linux-gnu": "@coreutils-amd64-linux-gnu",
+                "arm64-linux-gnu": "@coreutils-arm64-linux-gnu",
+                "amd64-windows": "@coreutils-amd64-windows-msvc"
+              },
+              "name": "rules_coreutils~override~_repo_rules~coreutils"
             }
           },
           "busybox-arm64-linux": {

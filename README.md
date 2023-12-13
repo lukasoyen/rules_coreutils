@@ -29,23 +29,6 @@ something = rule(
 )
 ```
 
-### Symlinks
-
-The preference is for declaring each toolchain needed in a rule.
-
-A convenience target is provided that symlinks all core utilites under the `coreutils/bin` directory in the sandbox:
-
-```py
-some = rule(
-    data = [
-        "@rules_coreutils//coreutils:bin",
-    ],
-)
-```
-
-If the rule implementation adds `coreutils/bin` to the `PATH` it will have access to hermetically resolved `coreutils`.
-
-
 ### Entrypoint
 
 The `coreutils` multi-call binary is exported for use in hermetic repository rules.
