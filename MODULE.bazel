@@ -86,6 +86,7 @@ which = use_repo_rule("@rules_toolchain//toolchain/local/which:defs.bzl", "toolc
     (
         resolved(
             name = "resolved-{}".format(tool),
+            basename = tool,
             toolchain_type = "//coreutils/toolchain/{}:type".format(tool),
         ),
         which(

@@ -16,7 +16,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "922ea6752dc9105de5af957f7a99a6933c0a6a712d23df6aad16a9c399f7e787",
-    "rules_coreutils": "d9fca217f468986a6b93f163fb2b36945fb19b3b2fd49877769ef2b9932856f7"
+    "rules_coreutils": "a304bfffcba08431acce8914bacf4adbef714cff65a11075e610cefb4acde9c6"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -239,6 +239,7 @@
             {
               "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
+                "basename": "busybox",
                 "toolchain_type": "//coreutils/toolchain/busybox:type",
                 "name": "resolved-busybox"
               },
@@ -258,13 +259,14 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 91,
+                "line": 92,
                 "column": 14
               }
             },
             {
               "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
+                "basename": "coreutils",
                 "toolchain_type": "//coreutils/toolchain/coreutils:type",
                 "name": "resolved-coreutils"
               },
@@ -284,13 +286,14 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 91,
+                "line": 92,
                 "column": 14
               }
             },
             {
               "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
+                "basename": "dd",
                 "toolchain_type": "//coreutils/toolchain/dd:type",
                 "name": "resolved-dd"
               },
@@ -310,13 +313,14 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 91,
+                "line": 92,
                 "column": 14
               }
             },
             {
               "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
+                "basename": "truncate",
                 "toolchain_type": "//coreutils/toolchain/truncate:type",
                 "name": "resolved-truncate"
               },
@@ -336,13 +340,14 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 91,
+                "line": 92,
                 "column": 14
               }
             },
             {
               "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
+                "basename": "du",
                 "toolchain_type": "//coreutils/toolchain/du:type",
                 "name": "resolved-du"
               },
@@ -362,13 +367,14 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 91,
+                "line": 92,
                 "column": 14
               }
             },
             {
               "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
+                "basename": "mkdir",
                 "toolchain_type": "//coreutils/toolchain/mkdir:type",
                 "name": "resolved-mkdir"
               },
@@ -388,13 +394,14 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 91,
+                "line": 92,
                 "column": 14
               }
             },
             {
               "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
+                "basename": "cp",
                 "toolchain_type": "//coreutils/toolchain/cp:type",
                 "name": "resolved-cp"
               },
@@ -414,13 +421,14 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 91,
+                "line": 92,
                 "column": 14
               }
             },
             {
               "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
+                "basename": "tr",
                 "toolchain_type": "//coreutils/toolchain/tr:type",
                 "name": "resolved-tr"
               },
@@ -440,7 +448,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 91,
+                "line": 92,
                 "column": 14
               }
             }
@@ -1314,6 +1322,7 @@
             "bzlFile": "@@rules_toolchain~1.0.0-alpha.10//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
+              "basename": "busybox",
               "toolchain_type": "@@rules_coreutils~override//coreutils/toolchain/busybox:type",
               "name": "rules_coreutils~override~_repo_rules~resolved-busybox"
             }
@@ -1330,6 +1339,7 @@
             "bzlFile": "@@rules_toolchain~1.0.0-alpha.10//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
+              "basename": "coreutils",
               "toolchain_type": "@@rules_coreutils~override//coreutils/toolchain/coreutils:type",
               "name": "rules_coreutils~override~_repo_rules~resolved-coreutils"
             }
@@ -1346,6 +1356,7 @@
             "bzlFile": "@@rules_toolchain~1.0.0-alpha.10//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
+              "basename": "dd",
               "toolchain_type": "@@rules_coreutils~override//coreutils/toolchain/dd:type",
               "name": "rules_coreutils~override~_repo_rules~resolved-dd"
             }
@@ -1362,6 +1373,7 @@
             "bzlFile": "@@rules_toolchain~1.0.0-alpha.10//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
+              "basename": "truncate",
               "toolchain_type": "@@rules_coreutils~override//coreutils/toolchain/truncate:type",
               "name": "rules_coreutils~override~_repo_rules~resolved-truncate"
             }
@@ -1378,6 +1390,7 @@
             "bzlFile": "@@rules_toolchain~1.0.0-alpha.10//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
+              "basename": "du",
               "toolchain_type": "@@rules_coreutils~override//coreutils/toolchain/du:type",
               "name": "rules_coreutils~override~_repo_rules~resolved-du"
             }
@@ -1394,6 +1407,7 @@
             "bzlFile": "@@rules_toolchain~1.0.0-alpha.10//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
+              "basename": "mkdir",
               "toolchain_type": "@@rules_coreutils~override//coreutils/toolchain/mkdir:type",
               "name": "rules_coreutils~override~_repo_rules~resolved-mkdir"
             }
@@ -1410,6 +1424,7 @@
             "bzlFile": "@@rules_toolchain~1.0.0-alpha.10//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
+              "basename": "cp",
               "toolchain_type": "@@rules_coreutils~override//coreutils/toolchain/cp:type",
               "name": "rules_coreutils~override~_repo_rules~resolved-cp"
             }
@@ -1426,6 +1441,7 @@
             "bzlFile": "@@rules_toolchain~1.0.0-alpha.10//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
+              "basename": "tr",
               "toolchain_type": "@@rules_coreutils~override//coreutils/toolchain/tr:type",
               "name": "rules_coreutils~override~_repo_rules~resolved-tr"
             }
