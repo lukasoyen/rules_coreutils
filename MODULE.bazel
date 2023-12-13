@@ -1,7 +1,7 @@
 module(
     name = "rules_coreutils",
     bazel_compatibility = [
-        ">=6.4.0",
+        ">=7.0.0",
     ],
 )
 

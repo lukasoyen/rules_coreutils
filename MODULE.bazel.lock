@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 3,
-  "moduleFileHash": "6aebb8b34d86e11b5ef3cc5ec1d824a2cc739eb92e7fc7787448ca9b34a76bc4",
+  "moduleFileHash": "2892cff77d261abb0788032f8331fa8aa4a46dbbf9640724720e3de2464c64e1",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build",
@@ -70,7 +70,7 @@
                 "integrity": "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk=",
                 "strip_prefix": "coreutils-0.0.23-aarch64-unknown-linux-gnu",
                 "urls": [
-                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.21-aarch64-unknown-linux-gnu.tar.gz"
+                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-unknown-linux-gnu.tar.gz"
                 ],
                 "name": "coreutils-arm64-linux-gnu"
               },
@@ -90,7 +90,7 @@
                 "integrity": "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g=",
                 "strip_prefix": "coreutils-0.0.23-x86_64-unknown-linux-gnu",
                 "urls": [
-                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.21-x86_64-unknown-linux-gnu.tar.gz"
+                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"
                 ],
                 "name": "coreutils-amd64-linux-gnu"
               },
@@ -117,7 +117,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 30,
+                "line": 29,
                 "column": 8
               }
             },
@@ -137,7 +137,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 40,
+                "line": 39,
                 "column": 4
               }
             },
@@ -157,7 +157,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 48,
+                "line": 47,
                 "column": 4
               }
             },
@@ -171,7 +171,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 60,
+                "line": 59,
                 "column": 14
               }
             },
@@ -185,7 +185,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 60,
+                "line": 59,
                 "column": 14
               }
             },
@@ -199,7 +199,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 60,
+                "line": 59,
                 "column": 14
               }
             },
@@ -213,7 +213,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 60,
+                "line": 59,
                 "column": 14
               }
             },
@@ -227,7 +227,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 60,
+                "line": 59,
                 "column": 14
               }
             },
@@ -241,7 +241,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 60,
+                "line": 59,
                 "column": 14
               }
             },
@@ -255,7 +255,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 60,
+                "line": 59,
                 "column": 14
               }
             },
@@ -269,7 +269,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 60,
+                "line": 59,
                 "column": 14
               }
             }
@@ -993,7 +993,7 @@
               "integrity": "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk=",
               "strip_prefix": "coreutils-0.0.23-aarch64-unknown-linux-gnu",
               "urls": [
-                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.21-aarch64-unknown-linux-gnu.tar.gz"
+                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-unknown-linux-gnu.tar.gz"
               ],
               "name": "_main~_repo_rules~coreutils-arm64-linux-gnu"
             }
@@ -1008,7 +1008,7 @@
               "integrity": "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g=",
               "strip_prefix": "coreutils-0.0.23-x86_64-unknown-linux-gnu",
               "urls": [
-                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.21-x86_64-unknown-linux-gnu.tar.gz"
+                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"
               ],
               "name": "_main~_repo_rules~coreutils-amd64-linux-gnu"
             }
