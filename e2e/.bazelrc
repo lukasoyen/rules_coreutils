@@ -1,6 +1,6 @@
 # `bzlmod` pre-release registries
 common --registry https://bcr.bazel.build
-common --registry=https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.12/downloads
+common --registry=https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.13/downloads
 common --registry=https://gitlab.arm.com/bazel/rules_download/-/releases/v1.0.0-alpha.5/downloads
 
 # Build cache
