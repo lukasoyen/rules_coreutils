@@ -1,10 +1,5 @@
 visibility("//coreutils/...")
 
-MULTICALLS = (
-    "busybox",
-    "coreutils",
-)
-
 # Possible tools can be generated as a subset between `coreutils` and `busybox`:
 # bazelisk run --host_platform=@rules_toolchain//toolchain/platform:local -- \
 #    coreutils/toolchain/coreutils:resolved --help |

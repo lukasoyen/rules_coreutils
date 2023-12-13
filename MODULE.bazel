@@ -8,6 +8,16 @@ module(
 bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.8")
 bazel_dep(name = "rules_download", version = "1.0.0-alpha.2")
 
+local_path_override(
+    module_name = "rules_toolchain",
+    path = "../rules_toolchain",
+)
+
+local_path_override(
+    module_name = "rules_download",
+    path = "../rules_download",
+)
+
 archive = use_repo_rule("@rules_download//download/archive:defs.bzl", "download_archive")
 
 archive(
@@ -29,8 +39,14 @@ archive(
 archive(
     name = "coreutils-amd64-windows-msvc",
     srcs = ["coreutils"],
+    commands = {
+        "hardlink": ["$(location //coreutils:hardlink.bat)"],
+    },
     integrity = "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
     strip_prefix = "coreutils-0.0.23-x86_64-pc-windows-msvc",
+    tools = [
+        "//coreutils:hardlink.bat",
+    ],
     urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"],
 )
 
@@ -52,6 +68,22 @@ deb(
     urls = ["http://ftp.uk.debian.org/debian/pool/main/b/busybox/busybox-static_1.35.0-4+b3_amd64.deb"],
 )
 
+resolved = use_repo_rule("@rules_toolchain//toolchain/resolved:defs.bzl", "toolchain_resolved")
+
+[
+    (
+        resolved(
+            name = tool,
+            toolchain_type = "//coreutils/toolchain/{}:type".format(tool),
+        ),
+        register_toolchains("//coreutils/toolchain/{}:all".format(tool)),
+    )
+    for tool in (
+        "busybox",
+        "coreutils",
+    )
+]
+
 which = use_repo_rule("@rules_toolchain//toolchain/local/which:defs.bzl", "toolchain_local_which")
 
 [
@@ -64,8 +96,6 @@ which = use_repo_rule("@rules_toolchain//toolchain/local/which:defs.bzl", "toolc
         register_toolchains("//coreutils/toolchain/{}:all".format(tool)),
     )
     for tool in (
-        "coreutils",
-        "busybox",
         "dd",
         "truncate",
         "du",

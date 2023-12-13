@@ -1,74 +1,24 @@
-load("@rules_toolchain//toolchain/symlink/target:defs.bzl", "toolchain_symlink_target")
 load("@rules_toolchain//toolchain/test:defs.bzl", "toolchain_test")
-load("//coreutils:tools.bzl", "SUBCOMMANDS")
-load(":download.bzl", "TRIPLETS")
-
-package(default_visibility = ["//visibility:public"])
+load(":toolchains.bzl", "toolchains")
 
 toolchain_type(
     name = "type",
+    visibility = ["//visibility:public"],
 )
 
-toolchain(
-    name = "local",
-    toolchain = "@coreutils",
+toolchains(
+    basename = "coreutils",
     toolchain_type = ":type",
 )
-
-[
-    (
-        toolchain_symlink_target(
-            name = "coreutils-{}".format(triplet.value),
-            target = "@coreutils-{}//:coreutils".format(triplet.value),
-            variable = "COREUTILS",
-        ),
-        toolchain(
-            name = triplet.value,
-            exec_compatible_with = triplet.constraints,
-            toolchain = ":coreutils-{}".format(triplet.value),
-            toolchain_type = ":type",
-        ),
-    )
-    for triplet in TRIPLETS
-]
-
-[
-    (
-        toolchain_symlink_target(
-            name = "coreutils-{}-linux".format(cpu),
-            target = "@coreutils-{}-linux-gnu//:coreutils".format(cpu),
-            variable = "COREUTILS",
-        ),
-        toolchain(
-            name = "{}-linux".format(cpu),
-            exec_compatible_with = [
-                "@rules_toolchain//toolchain/constraint/cpu:{}".format(cpu),
-                "@rules_toolchain//toolchain/constraint/os:linux",
-            ],
-            toolchain = ":coreutils-{}-linux".format(cpu),
-            toolchain_type = ":type",
-        ),
-    )
-    for cpu in ("arm64", "amd64")
-]
 
 alias(
     name = "resolved",
     actual = "@coreutils//:resolved",
 )
 
-[
-    toolchain_symlink_target(
-        name = subcommand,
-        target = ":resolved",
-    )
-    for subcommand in SUBCOMMANDS
-]
-
 toolchain_test(
     name = "test",
     size = "small",
     args = ["--help"],
     toolchains = [":resolved"],
-    visibility = ["//visibility:private"],
 )

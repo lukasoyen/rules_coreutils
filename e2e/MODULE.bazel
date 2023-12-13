@@ -12,3 +12,15 @@ local_path_override(
     module_name = "rules_coreutils",
     path = "..",
 )
+
+bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.8")
+local_path_override(
+    module_name = "rules_toolchain",
+    path = "../../rules_toolchain",
+)
+
+bazel_dep(name = "rules_download", version = "1.0.0-alpha.8")
+local_path_override(
+    module_name = "rules_download",
+    path = "../../rules_download",
+)
