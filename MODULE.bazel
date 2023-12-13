@@ -1,8 +1,10 @@
 module(
     name = "rules_coreutils",
+    version = "1.0.0-alpha.1",
     bazel_compatibility = [
         ">=7.0.0",
     ],
+    compatibility_level = 1,
 )
 
 bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.9")
