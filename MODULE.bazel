@@ -7,7 +7,7 @@ module(
     compatibility_level = 1,
 )
 
-bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.11")
+bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.14")
 bazel_dep(name = "rules_download", version = "1.0.0-alpha.5")
 
 archive = use_repo_rule("@rules_download//download/archive:defs.bzl", "download_archive")
@@ -45,6 +45,17 @@ archive(
     urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"],
 )
 
+archive(
+    name = "coreutils-arm64-macos-darwin",
+    srcs = ["entrypoint"],
+    integrity = "sha256-KP90sjKxtXDbLC+o5f4+gQnvP3Tr7O0RopME4g9QF5E=",
+    strip_prefix = "coreutils-0.0.23-aarch64-apple-darwin",
+    symlinks = {
+        "coreutils": "entrypoint",
+    },
+    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-apple-darwin.tar.gz"],
+)
+
 select = use_repo_rule("@rules_toolchain//toolchain/local/select:defs.bzl", "toolchain_local_select")
 
 select(
@@ -53,6 +64,7 @@ select(
         "amd64-linux-gnu": "@coreutils-amd64-linux-gnu",
         "arm64-linux-gnu": "@coreutils-arm64-linux-gnu",
         "amd64-windows": "@coreutils-amd64-windows-msvc",
+        "arm64-macos-darwin": "@coreutils-arm64-macos-darwin",
     },
 )
 
