@@ -1,3 +1,9 @@
+# [1.0.0-alpha.4](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-alpha.3...v1.0.0-alpha.4) (2024-01-10)
+
+### Bug Fixes
+
+- make toolchains `resolve` target public ([c534658](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/c534658118d4c90403bf659cf5d1fcb8144e7914))
+
 # [1.0.0-alpha.3](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-alpha.2...v1.0.0-alpha.3) (2024-01-09)
 
 ### Bug Fixes
