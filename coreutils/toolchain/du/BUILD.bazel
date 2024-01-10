@@ -26,6 +26,7 @@ busybox(
 alias(
     name = "resolved",
     actual = "@resolved-du",
+    visibility = ["//visibility:public"],
 )
 
 toolchain_test(
