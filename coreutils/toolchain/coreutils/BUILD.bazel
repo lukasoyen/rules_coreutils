@@ -20,6 +20,7 @@ toolchains(
 alias(
     name = "resolved",
     actual = "@resolved-coreutils",
+    visibility = ["//visibility:public"],
 )
 
 toolchain_test(
