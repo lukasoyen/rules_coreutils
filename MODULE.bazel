@@ -7,7 +7,7 @@ module(
     compatibility_level = 1,
 )
 
-bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.14")
+bazel_dep(name = "rules_toolchain", version = "1.0.0-alpha.16")
 bazel_dep(name = "rules_download", version = "1.0.0-alpha.5")
 
 archive = use_repo_rule("@rules_download//download/archive:defs.bzl", "download_archive")
