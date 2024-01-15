@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 3,
-  "moduleFileHash": "c5a5458d8e79c44128d401c2758cf52b288c2205889654d855a4cff6ac149f01",
+  "moduleFileHash": "569c1ed7ca851dccc55cc4e21af7e4193d2b2a864eababc74eb25c157ff236cd",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build",
@@ -57,6 +57,8 @@
             "which-basename": "which-basename",
             "resolved-cat": "resolved-cat",
             "which-cat": "which-cat",
+            "resolved-chmod": "resolved-chmod",
+            "which-chmod": "which-chmod",
             "resolved-cp": "resolved-cp",
             "which-cp": "which-cp",
             "resolved-cut": "resolved-cut",
@@ -482,6 +484,33 @@
               "attributeValues": {
                 "basename": "cat",
                 "name": "which-cat"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 104,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "chmod",
+                "toolchain_type": "//coreutils/toolchain/chmod:type",
+                "name": "resolved-chmod"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 99,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "chmod",
+                "name": "which-chmod"
               },
               "devDependency": false,
               "location": {
@@ -3037,6 +3066,23 @@
             "attributes": {
               "basename": "cat",
               "name": "_main~_repo_rules~which-cat"
+            }
+          },
+          "resolved-chmod": {
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "ruleClassName": "resolved",
+            "attributes": {
+              "basename": "chmod",
+              "toolchain_type": "@@//coreutils/toolchain/chmod:type",
+              "name": "_main~_repo_rules~resolved-chmod"
+            }
+          },
+          "which-chmod": {
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "ruleClassName": "which",
+            "attributes": {
+              "basename": "chmod",
+              "name": "_main~_repo_rules~which-chmod"
             }
           },
           "resolved-cp": {
