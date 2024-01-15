@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 3,
-  "moduleFileHash": "569c1ed7ca851dccc55cc4e21af7e4193d2b2a864eababc74eb25c157ff236cd",
+  "moduleFileHash": "7eda2762e652bdb2c7beb00d22b87981b8785d53e83e6b2b70947a1df84223c4",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build",
@@ -59,6 +59,8 @@
             "which-cat": "which-cat",
             "resolved-chmod": "resolved-chmod",
             "which-chmod": "which-chmod",
+            "resolved-chown": "resolved-chown",
+            "which-chown": "which-chown",
             "resolved-cp": "resolved-cp",
             "which-cp": "which-cp",
             "resolved-cut": "resolved-cut",
@@ -511,6 +513,33 @@
               "attributeValues": {
                 "basename": "chmod",
                 "name": "which-chmod"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 104,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "chown",
+                "toolchain_type": "//coreutils/toolchain/chown:type",
+                "name": "resolved-chown"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 99,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "chown",
+                "name": "which-chown"
               },
               "devDependency": false,
               "location": {
@@ -3083,6 +3112,23 @@
             "attributes": {
               "basename": "chmod",
               "name": "_main~_repo_rules~which-chmod"
+            }
+          },
+          "resolved-chown": {
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "ruleClassName": "resolved",
+            "attributes": {
+              "basename": "chown",
+              "toolchain_type": "@@//coreutils/toolchain/chown:type",
+              "name": "_main~_repo_rules~resolved-chown"
+            }
+          },
+          "which-chown": {
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "ruleClassName": "which",
+            "attributes": {
+              "basename": "chown",
+              "name": "_main~_repo_rules~which-chown"
             }
           },
           "resolved-cp": {
