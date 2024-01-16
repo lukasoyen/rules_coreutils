@@ -16,7 +16,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "922ea6752dc9105de5af957f7a99a6933c0a6a712d23df6aad16a9c399f7e787",
-    "rules_coreutils": "7eda2762e652bdb2c7beb00d22b87981b8785d53e83e6b2b70947a1df84223c4"
+    "rules_coreutils": "c7e46774ee660d377b3b67120e7e94dac45482fdb9765806644e4ce7d8b013cb"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -140,6 +140,8 @@
             "which-head": "which-head",
             "resolved-hostname": "resolved-hostname",
             "which-hostname": "which-hostname",
+            "resolved-install": "resolved-install",
+            "which-install": "which-install",
             "resolved-link": "resolved-link",
             "which-link": "which-link",
             "resolved-ln": "resolved-ln",
@@ -1019,6 +1021,33 @@
               "attributeValues": {
                 "basename": "hostname",
                 "name": "which-hostname"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~override//:MODULE.bazel",
+                "line": 104,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "install",
+                "toolchain_type": "//coreutils/toolchain/install:type",
+                "name": "resolved-install"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~override//:MODULE.bazel",
+                "line": 99,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "install",
+                "name": "which-install"
               },
               "devDependency": false,
               "location": {
@@ -3479,6 +3508,23 @@
             "attributes": {
               "basename": "hostname",
               "name": "rules_coreutils~override~_repo_rules~which-hostname"
+            }
+          },
+          "resolved-install": {
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "ruleClassName": "resolved",
+            "attributes": {
+              "basename": "install",
+              "toolchain_type": "@@rules_coreutils~override//coreutils/toolchain/install:type",
+              "name": "rules_coreutils~override~_repo_rules~resolved-install"
+            }
+          },
+          "which-install": {
+            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "ruleClassName": "which",
+            "attributes": {
+              "basename": "install",
+              "name": "rules_coreutils~override~_repo_rules~which-install"
             }
           },
           "resolved-link": {
