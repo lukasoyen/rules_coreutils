@@ -1,4 +1,4 @@
-load("@rules_toolchain//toolchain/symlink/target:defs.bzl", "toolchain_symlink_target")
+load("@toolchain_utils//toolchain/symlink/target:defs.bzl", "toolchain_symlink_target")
 
 visibility("//coreutils/...")
 
@@ -37,8 +37,8 @@ def toolchains(*, basename, toolchain_type, variable = None):
     native.toolchain(
         name = "coreutils-amd64-linux",
         exec_compatible_with = [
-            "@rules_toolchain//toolchain/constraint/cpu:amd64",
-            "@rules_toolchain//toolchain/constraint/os:linux",
+            "@toolchain_utils//toolchain/constraint/cpu:amd64",
+            "@toolchain_utils//toolchain/constraint/os:linux",
         ],
         toolchain = ":coreutils-amd64-linux-gnu-tool",
         toolchain_type = toolchain_type,
@@ -47,8 +47,8 @@ def toolchains(*, basename, toolchain_type, variable = None):
     native.toolchain(
         name = "coreutils-arm64-linux",
         exec_compatible_with = [
-            "@rules_toolchain//toolchain/constraint/cpu:arm64",
-            "@rules_toolchain//toolchain/constraint/os:linux",
+            "@toolchain_utils//toolchain/constraint/cpu:arm64",
+            "@toolchain_utils//toolchain/constraint/os:linux",
         ],
         toolchain = ":coreutils-arm64-linux-gnu-tool",
         toolchain_type = toolchain_type,
@@ -57,8 +57,8 @@ def toolchains(*, basename, toolchain_type, variable = None):
     native.toolchain(
         name = "coreutils-amd64-windows",
         exec_compatible_with = [
-            "@rules_toolchain//toolchain/constraint/cpu:amd64",
-            "@rules_toolchain//toolchain/constraint/os:windows",
+            "@toolchain_utils//toolchain/constraint/cpu:amd64",
+            "@toolchain_utils//toolchain/constraint/os:windows",
         ],
         toolchain = ":coreutils-amd64-windows-msvc-tool",
         toolchain_type = toolchain_type,
@@ -67,8 +67,8 @@ def toolchains(*, basename, toolchain_type, variable = None):
     native.toolchain(
         name = "coreutils-arm64-macos",
         exec_compatible_with = [
-            "@rules_toolchain//toolchain/constraint/cpu:arm64",
-            "@rules_toolchain//toolchain/constraint/os:macos",
+            "@toolchain_utils//toolchain/constraint/cpu:arm64",
+            "@toolchain_utils//toolchain/constraint/os:macos",
         ],
         toolchain = ":coreutils-arm64-macos-darwin-tool",
         toolchain_type = toolchain_type,

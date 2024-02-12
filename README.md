@@ -36,7 +36,7 @@ The `coreutils` multi-call binary is exported for use in hermetic repository rul
 Use the repository from the export extension in `MODULE.bazel`:
 
 ```py
-export = use_extension("@rules_toolchain//toolchain/export:defs.bzl", "toolchain_export")
+export = use_extension("@toolchain_utils//toolchain/export:defs.bzl", "toolchain_export")
 use_repo(export, "coreutils")
 
 some_repo_rule(

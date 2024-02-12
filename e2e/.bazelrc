@@ -1,7 +1,6 @@
 # `bzlmod` pre-release registries
 common --registry https://bcr.bazel.build
-common --registry=https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.16/downloads
-common --registry=https://gitlab.arm.com/bazel/rules_download/-/releases/v1.0.0-alpha.5/downloads
+common --registry=https://gitlab.arm.com/bazel/rules_download/-/releases/v1.0.0-alpha.8/downloads
 
 # Build cache
 build --experimental_guard_against_concurrent_changes
@@ -14,6 +13,9 @@ build --nolegacy_external_runfiles
 
 # Avoid building all targets when testing
 test --build_tests_only
+
+# Print relative paths where possible to reduce noise
+common --attempt_to_print_relative_paths
 
 # User-specific .bazelrc
 try-import %workspace%/.bazelrc.user
