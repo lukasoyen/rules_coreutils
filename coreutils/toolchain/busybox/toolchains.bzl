@@ -1,4 +1,4 @@
-load("@rules_toolchain//toolchain/symlink/target:defs.bzl", "toolchain_symlink_target")
+load("@toolchain_utils//toolchain/symlink/target:defs.bzl", "toolchain_symlink_target")
 
 visibility("//coreutils/...")
 
@@ -23,8 +23,8 @@ def toolchains(*, basename, toolchain_type, variable = None):
     native.toolchain(
         name = "busybox-amd64-linux",
         exec_compatible_with = [
-            "@rules_toolchain//toolchain/constraint/cpu:amd64",
-            "@rules_toolchain//toolchain/constraint/os:linux",
+            "@toolchain_utils//toolchain/constraint/cpu:amd64",
+            "@toolchain_utils//toolchain/constraint/os:linux",
         ],
         toolchain = ":busybox-amd64-linux-tool",
         toolchain_type = toolchain_type,
@@ -33,8 +33,8 @@ def toolchains(*, basename, toolchain_type, variable = None):
     native.toolchain(
         name = "busybox-arm64-linux",
         exec_compatible_with = [
-            "@rules_toolchain//toolchain/constraint/cpu:arm64",
-            "@rules_toolchain//toolchain/constraint/os:linux",
+            "@toolchain_utils//toolchain/constraint/cpu:arm64",
+            "@toolchain_utils//toolchain/constraint/os:linux",
         ],
         toolchain = ":busybox-arm64-linux-tool",
         toolchain_type = toolchain_type,

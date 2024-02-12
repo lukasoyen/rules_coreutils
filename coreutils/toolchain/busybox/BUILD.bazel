@@ -1,4 +1,4 @@
-load("@rules_toolchain//toolchain/test:defs.bzl", "toolchain_test")
+load("@toolchain_utils//toolchain/test:defs.bzl", "toolchain_test")
 load(":toolchains.bzl", "toolchains")
 
 toolchain_type(
@@ -28,7 +28,7 @@ toolchain_test(
     size = "small",
     args = ["--help"],
     target_compatible_with = [
-        "@rules_toolchain//toolchain/constraint/os:linux",
+        "@toolchain_utils//toolchain/constraint/os:linux",
     ],
     toolchains = [":resolved"],
 )

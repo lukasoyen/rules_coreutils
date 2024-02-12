@@ -4,7 +4,6 @@
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build",
-      "https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.16/downloads",
       "https://gitlab.arm.com/bazel/rules_download/-/releases/v1.0.0-alpha.5/downloads"
     ],
     "cmdModuleOverrides": {},
@@ -16,7 +15,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "922ea6752dc9105de5af957f7a99a6933c0a6a712d23df6aad16a9c399f7e787",
-    "rules_coreutils": "c7e46774ee660d377b3b67120e7e94dac45482fdb9765806644e4ce7d8b013cb"
+    "rules_coreutils": "3b5f05c2ca81858436a5df32791dbab1e9bf1e67b9c86f28c9ac5b28ab846804"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -324,7 +323,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/select:defs.bzl%toolchain_local_select",
+              "tagName": "@toolchain_utils//toolchain/local/select:defs.bzl%toolchain_local_select",
               "attributeValues": {
                 "map": {
                   "amd64-linux-gnu": "@coreutils-amd64-linux-gnu",
@@ -382,7 +381,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "busybox",
                 "toolchain_type": "//coreutils/toolchain/busybox:type",
@@ -396,7 +395,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "busybox",
                 "name": "which-busybox"
@@ -409,7 +408,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "coreutils",
                 "toolchain_type": "//coreutils/toolchain/coreutils:type",
@@ -423,7 +422,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "coreutils",
                 "name": "which-coreutils"
@@ -436,7 +435,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "arch",
                 "toolchain_type": "//coreutils/toolchain/arch:type",
@@ -450,7 +449,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "arch",
                 "name": "which-arch"
@@ -463,7 +462,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "base64",
                 "toolchain_type": "//coreutils/toolchain/base64:type",
@@ -477,7 +476,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "base64",
                 "name": "which-base64"
@@ -490,7 +489,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "basename",
                 "toolchain_type": "//coreutils/toolchain/basename:type",
@@ -504,7 +503,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "basename",
                 "name": "which-basename"
@@ -517,7 +516,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "cat",
                 "toolchain_type": "//coreutils/toolchain/cat:type",
@@ -531,7 +530,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "cat",
                 "name": "which-cat"
@@ -544,7 +543,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "chmod",
                 "toolchain_type": "//coreutils/toolchain/chmod:type",
@@ -558,7 +557,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "chmod",
                 "name": "which-chmod"
@@ -571,7 +570,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "chown",
                 "toolchain_type": "//coreutils/toolchain/chown:type",
@@ -585,7 +584,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "chown",
                 "name": "which-chown"
@@ -598,7 +597,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "cp",
                 "toolchain_type": "//coreutils/toolchain/cp:type",
@@ -612,7 +611,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "cp",
                 "name": "which-cp"
@@ -625,7 +624,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "cut",
                 "toolchain_type": "//coreutils/toolchain/cut:type",
@@ -639,7 +638,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "cut",
                 "name": "which-cut"
@@ -652,7 +651,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "date",
                 "toolchain_type": "//coreutils/toolchain/date:type",
@@ -666,7 +665,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "date",
                 "name": "which-date"
@@ -679,7 +678,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "dd",
                 "toolchain_type": "//coreutils/toolchain/dd:type",
@@ -693,7 +692,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "dd",
                 "name": "which-dd"
@@ -706,7 +705,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "df",
                 "toolchain_type": "//coreutils/toolchain/df:type",
@@ -720,7 +719,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "df",
                 "name": "which-df"
@@ -733,7 +732,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "dirname",
                 "toolchain_type": "//coreutils/toolchain/dirname:type",
@@ -747,7 +746,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "dirname",
                 "name": "which-dirname"
@@ -760,7 +759,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "du",
                 "toolchain_type": "//coreutils/toolchain/du:type",
@@ -774,7 +773,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "du",
                 "name": "which-du"
@@ -787,7 +786,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "echo",
                 "toolchain_type": "//coreutils/toolchain/echo:type",
@@ -801,7 +800,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "echo",
                 "name": "which-echo"
@@ -814,7 +813,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "env",
                 "toolchain_type": "//coreutils/toolchain/env:type",
@@ -828,7 +827,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "env",
                 "name": "which-env"
@@ -841,7 +840,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "expand",
                 "toolchain_type": "//coreutils/toolchain/expand:type",
@@ -855,7 +854,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "expand",
                 "name": "which-expand"
@@ -868,7 +867,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "expr",
                 "toolchain_type": "//coreutils/toolchain/expr:type",
@@ -882,7 +881,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "expr",
                 "name": "which-expr"
@@ -895,7 +894,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "factor",
                 "toolchain_type": "//coreutils/toolchain/factor:type",
@@ -909,7 +908,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "factor",
                 "name": "which-factor"
@@ -922,7 +921,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "false",
                 "toolchain_type": "//coreutils/toolchain/false:type",
@@ -936,7 +935,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "false",
                 "name": "which-false"
@@ -949,7 +948,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "fold",
                 "toolchain_type": "//coreutils/toolchain/fold:type",
@@ -963,7 +962,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "fold",
                 "name": "which-fold"
@@ -976,7 +975,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "head",
                 "toolchain_type": "//coreutils/toolchain/head:type",
@@ -990,7 +989,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "head",
                 "name": "which-head"
@@ -1003,7 +1002,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "hostname",
                 "toolchain_type": "//coreutils/toolchain/hostname:type",
@@ -1017,7 +1016,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "hostname",
                 "name": "which-hostname"
@@ -1030,7 +1029,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "install",
                 "toolchain_type": "//coreutils/toolchain/install:type",
@@ -1044,7 +1043,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "install",
                 "name": "which-install"
@@ -1057,7 +1056,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "link",
                 "toolchain_type": "//coreutils/toolchain/link:type",
@@ -1071,7 +1070,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "link",
                 "name": "which-link"
@@ -1084,7 +1083,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "ln",
                 "toolchain_type": "//coreutils/toolchain/ln:type",
@@ -1098,7 +1097,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "ln",
                 "name": "which-ln"
@@ -1111,7 +1110,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "ls",
                 "toolchain_type": "//coreutils/toolchain/ls:type",
@@ -1125,7 +1124,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "ls",
                 "name": "which-ls"
@@ -1138,7 +1137,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "md5sum",
                 "toolchain_type": "//coreutils/toolchain/md5sum:type",
@@ -1152,7 +1151,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "md5sum",
                 "name": "which-md5sum"
@@ -1165,7 +1164,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "mkdir",
                 "toolchain_type": "//coreutils/toolchain/mkdir:type",
@@ -1179,7 +1178,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "mkdir",
                 "name": "which-mkdir"
@@ -1192,7 +1191,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "mktemp",
                 "toolchain_type": "//coreutils/toolchain/mktemp:type",
@@ -1206,7 +1205,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "mktemp",
                 "name": "which-mktemp"
@@ -1219,7 +1218,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "more",
                 "toolchain_type": "//coreutils/toolchain/more:type",
@@ -1233,7 +1232,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "more",
                 "name": "which-more"
@@ -1246,7 +1245,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "mv",
                 "toolchain_type": "//coreutils/toolchain/mv:type",
@@ -1260,7 +1259,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "mv",
                 "name": "which-mv"
@@ -1273,7 +1272,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "nl",
                 "toolchain_type": "//coreutils/toolchain/nl:type",
@@ -1287,7 +1286,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "nl",
                 "name": "which-nl"
@@ -1300,7 +1299,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "nproc",
                 "toolchain_type": "//coreutils/toolchain/nproc:type",
@@ -1314,7 +1313,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "nproc",
                 "name": "which-nproc"
@@ -1327,7 +1326,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "od",
                 "toolchain_type": "//coreutils/toolchain/od:type",
@@ -1341,7 +1340,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "od",
                 "name": "which-od"
@@ -1354,7 +1353,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "paste",
                 "toolchain_type": "//coreutils/toolchain/paste:type",
@@ -1368,7 +1367,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "paste",
                 "name": "which-paste"
@@ -1381,7 +1380,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "printf",
                 "toolchain_type": "//coreutils/toolchain/printf:type",
@@ -1395,7 +1394,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "printf",
                 "name": "which-printf"
@@ -1408,7 +1407,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "pwd",
                 "toolchain_type": "//coreutils/toolchain/pwd:type",
@@ -1422,7 +1421,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "pwd",
                 "name": "which-pwd"
@@ -1435,7 +1434,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "readlink",
                 "toolchain_type": "//coreutils/toolchain/readlink:type",
@@ -1449,7 +1448,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "readlink",
                 "name": "which-readlink"
@@ -1462,7 +1461,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "realpath",
                 "toolchain_type": "//coreutils/toolchain/realpath:type",
@@ -1476,7 +1475,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "realpath",
                 "name": "which-realpath"
@@ -1489,7 +1488,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "rm",
                 "toolchain_type": "//coreutils/toolchain/rm:type",
@@ -1503,7 +1502,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "rm",
                 "name": "which-rm"
@@ -1516,7 +1515,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "rmdir",
                 "toolchain_type": "//coreutils/toolchain/rmdir:type",
@@ -1530,7 +1529,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "rmdir",
                 "name": "which-rmdir"
@@ -1543,7 +1542,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "seq",
                 "toolchain_type": "//coreutils/toolchain/seq:type",
@@ -1557,7 +1556,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "seq",
                 "name": "which-seq"
@@ -1570,7 +1569,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "sha1sum",
                 "toolchain_type": "//coreutils/toolchain/sha1sum:type",
@@ -1584,7 +1583,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "sha1sum",
                 "name": "which-sha1sum"
@@ -1597,7 +1596,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "sha256sum",
                 "toolchain_type": "//coreutils/toolchain/sha256sum:type",
@@ -1611,7 +1610,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "sha256sum",
                 "name": "which-sha256sum"
@@ -1624,7 +1623,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "sha3sum",
                 "toolchain_type": "//coreutils/toolchain/sha3sum:type",
@@ -1638,7 +1637,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "sha3sum",
                 "name": "which-sha3sum"
@@ -1651,7 +1650,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "sha512sum",
                 "toolchain_type": "//coreutils/toolchain/sha512sum:type",
@@ -1665,7 +1664,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "sha512sum",
                 "name": "which-sha512sum"
@@ -1678,7 +1677,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "shred",
                 "toolchain_type": "//coreutils/toolchain/shred:type",
@@ -1692,7 +1691,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "shred",
                 "name": "which-shred"
@@ -1705,7 +1704,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "shuf",
                 "toolchain_type": "//coreutils/toolchain/shuf:type",
@@ -1719,7 +1718,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "shuf",
                 "name": "which-shuf"
@@ -1732,7 +1731,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "sleep",
                 "toolchain_type": "//coreutils/toolchain/sleep:type",
@@ -1746,7 +1745,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "sleep",
                 "name": "which-sleep"
@@ -1759,7 +1758,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "sort",
                 "toolchain_type": "//coreutils/toolchain/sort:type",
@@ -1773,7 +1772,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "sort",
                 "name": "which-sort"
@@ -1786,7 +1785,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "sync",
                 "toolchain_type": "//coreutils/toolchain/sync:type",
@@ -1800,7 +1799,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "sync",
                 "name": "which-sync"
@@ -1813,7 +1812,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "tac",
                 "toolchain_type": "//coreutils/toolchain/tac:type",
@@ -1827,7 +1826,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "tac",
                 "name": "which-tac"
@@ -1840,7 +1839,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "tail",
                 "toolchain_type": "//coreutils/toolchain/tail:type",
@@ -1854,7 +1853,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "tail",
                 "name": "which-tail"
@@ -1867,7 +1866,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "tee",
                 "toolchain_type": "//coreutils/toolchain/tee:type",
@@ -1881,7 +1880,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "tee",
                 "name": "which-tee"
@@ -1894,7 +1893,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "test",
                 "toolchain_type": "//coreutils/toolchain/test:type",
@@ -1908,7 +1907,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "test",
                 "name": "which-test"
@@ -1921,7 +1920,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "touch",
                 "toolchain_type": "//coreutils/toolchain/touch:type",
@@ -1935,7 +1934,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "touch",
                 "name": "which-touch"
@@ -1948,7 +1947,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "tr",
                 "toolchain_type": "//coreutils/toolchain/tr:type",
@@ -1962,7 +1961,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "tr",
                 "name": "which-tr"
@@ -1975,7 +1974,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "true",
                 "toolchain_type": "//coreutils/toolchain/true:type",
@@ -1989,7 +1988,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "true",
                 "name": "which-true"
@@ -2002,7 +2001,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "truncate",
                 "toolchain_type": "//coreutils/toolchain/truncate:type",
@@ -2016,7 +2015,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "truncate",
                 "name": "which-truncate"
@@ -2029,7 +2028,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "uname",
                 "toolchain_type": "//coreutils/toolchain/uname:type",
@@ -2043,7 +2042,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "uname",
                 "name": "which-uname"
@@ -2056,7 +2055,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "unexpand",
                 "toolchain_type": "//coreutils/toolchain/unexpand:type",
@@ -2070,7 +2069,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "unexpand",
                 "name": "which-unexpand"
@@ -2083,7 +2082,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "uniq",
                 "toolchain_type": "//coreutils/toolchain/uniq:type",
@@ -2097,7 +2096,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "uniq",
                 "name": "which-uniq"
@@ -2110,7 +2109,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "unlink",
                 "toolchain_type": "//coreutils/toolchain/unlink:type",
@@ -2124,7 +2123,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "unlink",
                 "name": "which-unlink"
@@ -2137,7 +2136,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "wc",
                 "toolchain_type": "//coreutils/toolchain/wc:type",
@@ -2151,7 +2150,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "wc",
                 "name": "which-wc"
@@ -2164,7 +2163,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "whoami",
                 "toolchain_type": "//coreutils/toolchain/whoami:type",
@@ -2178,7 +2177,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "whoami",
                 "name": "which-whoami"
@@ -2191,7 +2190,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
               "attributeValues": {
                 "basename": "yes",
                 "toolchain_type": "//coreutils/toolchain/yes:type",
@@ -2205,7 +2204,7 @@
               }
             },
             {
-              "tagName": "@rules_toolchain//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
               "attributeValues": {
                 "basename": "yes",
                 "name": "which-yes"
@@ -2222,7 +2221,7 @@
           "hasNonDevUseExtension": true
         },
         {
-          "extensionBzlFile": "@rules_toolchain//toolchain/export:defs.bzl",
+          "extensionBzlFile": "@toolchain_utils//toolchain/export:defs.bzl",
           "extensionName": "toolchain_export",
           "usingModule": "rules_coreutils@_",
           "location": {
@@ -2252,7 +2251,7 @@
         }
       ],
       "deps": {
-        "rules_toolchain": "rules_toolchain@1.0.0-alpha.16",
+        "toolchain_utils": "toolchain_utils@1.0.0-beta.1",
         "rules_download": "rules_download@1.0.0-alpha.5",
         "bazel_tools": "bazel_tools@_",
         "local_config_platform": "local_config_platform@_"
@@ -2433,20 +2432,20 @@
         }
       }
     },
-    "rules_toolchain@1.0.0-alpha.16": {
-      "name": "rules_toolchain",
-      "version": "1.0.0-alpha.16",
-      "key": "rules_toolchain@1.0.0-alpha.16",
-      "repoName": "rules_toolchain",
+    "toolchain_utils@1.0.0-beta.1": {
+      "name": "toolchain_utils",
+      "version": "1.0.0-beta.1",
+      "key": "toolchain_utils@1.0.0-beta.1",
+      "repoName": "toolchain_utils",
       "executionPlatformsToRegister": [],
       "toolchainsToRegister": [],
       "extensionUsages": [
         {
           "extensionBzlFile": "//:MODULE.bazel",
           "extensionName": "_repo_rules",
-          "usingModule": "rules_toolchain@1.0.0-alpha.16",
+          "usingModule": "toolchain_utils@1.0.0-beta.1",
           "location": {
-            "file": "https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.16/downloads/modules/rules_toolchain/1.0.0-alpha.16/MODULE.bazel",
+            "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.1/MODULE.bazel",
             "line": 0,
             "column": 0
           },
@@ -2463,7 +2462,7 @@
               },
               "devDependency": false,
               "location": {
-                "file": "https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.16/downloads/modules/rules_toolchain/1.0.0-alpha.16/MODULE.bazel",
+                "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.1/MODULE.bazel",
                 "line": 15,
                 "column": 8
               }
@@ -2475,7 +2474,7 @@
               },
               "devDependency": false,
               "location": {
-                "file": "https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.16/downloads/modules/rules_toolchain/1.0.0-alpha.16/MODULE.bazel",
+                "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.1/MODULE.bazel",
                 "line": 21,
                 "column": 9
               }
@@ -2495,12 +2494,12 @@
         "bzlFile": "@bazel_tools//tools/build_defs/repo:http.bzl",
         "ruleClassName": "http_archive",
         "attributes": {
-          "name": "rules_toolchain~1.0.0-alpha.16",
+          "name": "toolchain_utils~1.0.0-beta.1",
           "urls": [
-            "https://gitlab.arm.com/bazel/rules_toolchain/-/releases/v1.0.0-alpha.16/downloads/src.tar.gz"
+            "https://gitlab.arm.com/bazel/toolchain_utils/-/releases/v1.0.0-beta.1/downloads/src.tar.gz"
           ],
-          "integrity": "sha512-+ne0y+fBP9RSzLJP6LouQIqPPTMmqP6nsUFvVPJZEasqGGbDBCPE5DQw2GHbMAqroMygjtlPbLcpIL4z7lbbkw==",
-          "strip_prefix": "rules_toolchain-v1.0.0-alpha.16",
+          "integrity": "sha512-HLLFtjDIzM5Ir1n8Z/npX8Cpbah0K80n1SYmFASOIi5rjHm3AB4PfITmDLjhietfUhgYofq5EFR6uoigJ6gKCw==",
+          "strip_prefix": "toolchain_utils-v1.0.0-beta.1",
           "remote_patches": {},
           "remote_patch_strip": 0
         }
@@ -2939,12 +2938,13 @@
               "name": "apple_support~1.5.0~apple_cc_configure_extension~local_config_apple_cc_toolchains"
             }
           }
-        }
+        },
+        "recordedRepoMappingEntries": []
       }
     },
     "@@bazel_tools//tools/cpp:cc_configure.bzl%cc_configure_extension": {
       "general": {
-        "bzlTransitiveDigest": "O9sf6ilKWU9Veed02jG9o2HM/xgV/UAyciuFBuxrFRY=",
+        "bzlTransitiveDigest": "mcsWHq3xORJexV5/4eCvNOLxFOQKV6eli3fkr+tEaqE=",
         "accumulatedFileDigests": {},
         "envVariables": {},
         "generatedRepoSpecs": {
@@ -2962,7 +2962,14 @@
               "name": "bazel_tools~cc_configure_extension~local_config_cc_toolchains"
             }
           }
-        }
+        },
+        "recordedRepoMappingEntries": [
+          [
+            "bazel_tools",
+            "bazel_tools",
+            "bazel_tools"
+          ]
+        ]
       }
     },
     "@@bazel_tools//tools/sh:sh_configure.bzl%sh_configure_extension": {
@@ -2978,12 +2985,13 @@
               "name": "bazel_tools~sh_configure_extension~local_config_sh"
             }
           }
-        }
+        },
+        "recordedRepoMappingEntries": []
       }
     },
     "@@rules_coreutils~override//:MODULE.bazel%_repo_rules": {
       "general": {
-        "bzlTransitiveDigest": "1y6o7q0FN+y7uq1uqhfIL6ljT19yjeDygNnGhHOhE7A=",
+        "bzlTransitiveDigest": "2tItvWCWQQsGUix9YjUJBlV3wbTtmF9XLs8ovhcnmi8=",
         "accumulatedFileDigests": {},
         "envVariables": {},
         "generatedRepoSpecs": {
@@ -3060,7 +3068,7 @@
             }
           },
           "coreutils": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/select:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/select:repository.bzl",
             "ruleClassName": "select",
             "attributes": {
               "map": {
@@ -3103,7 +3111,7 @@
             }
           },
           "resolved-busybox": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "busybox",
@@ -3112,7 +3120,7 @@
             }
           },
           "which-busybox": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "busybox",
@@ -3120,7 +3128,7 @@
             }
           },
           "resolved-coreutils": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "coreutils",
@@ -3129,7 +3137,7 @@
             }
           },
           "which-coreutils": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "coreutils",
@@ -3137,7 +3145,7 @@
             }
           },
           "resolved-arch": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "arch",
@@ -3146,7 +3154,7 @@
             }
           },
           "which-arch": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "arch",
@@ -3154,7 +3162,7 @@
             }
           },
           "resolved-base64": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "base64",
@@ -3163,7 +3171,7 @@
             }
           },
           "which-base64": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "base64",
@@ -3171,7 +3179,7 @@
             }
           },
           "resolved-basename": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "basename",
@@ -3180,7 +3188,7 @@
             }
           },
           "which-basename": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "basename",
@@ -3188,7 +3196,7 @@
             }
           },
           "resolved-cat": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "cat",
@@ -3197,7 +3205,7 @@
             }
           },
           "which-cat": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "cat",
@@ -3205,7 +3213,7 @@
             }
           },
           "resolved-chmod": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "chmod",
@@ -3214,7 +3222,7 @@
             }
           },
           "which-chmod": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "chmod",
@@ -3222,7 +3230,7 @@
             }
           },
           "resolved-chown": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "chown",
@@ -3231,7 +3239,7 @@
             }
           },
           "which-chown": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "chown",
@@ -3239,7 +3247,7 @@
             }
           },
           "resolved-cp": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "cp",
@@ -3248,7 +3256,7 @@
             }
           },
           "which-cp": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "cp",
@@ -3256,7 +3264,7 @@
             }
           },
           "resolved-cut": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "cut",
@@ -3265,7 +3273,7 @@
             }
           },
           "which-cut": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "cut",
@@ -3273,7 +3281,7 @@
             }
           },
           "resolved-date": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "date",
@@ -3282,7 +3290,7 @@
             }
           },
           "which-date": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "date",
@@ -3290,7 +3298,7 @@
             }
           },
           "resolved-dd": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "dd",
@@ -3299,7 +3307,7 @@
             }
           },
           "which-dd": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "dd",
@@ -3307,7 +3315,7 @@
             }
           },
           "resolved-df": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "df",
@@ -3316,7 +3324,7 @@
             }
           },
           "which-df": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "df",
@@ -3324,7 +3332,7 @@
             }
           },
           "resolved-dirname": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "dirname",
@@ -3333,7 +3341,7 @@
             }
           },
           "which-dirname": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "dirname",
@@ -3341,7 +3349,7 @@
             }
           },
           "resolved-du": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "du",
@@ -3350,7 +3358,7 @@
             }
           },
           "which-du": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "du",
@@ -3358,7 +3366,7 @@
             }
           },
           "resolved-echo": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "echo",
@@ -3367,7 +3375,7 @@
             }
           },
           "which-echo": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "echo",
@@ -3375,7 +3383,7 @@
             }
           },
           "resolved-env": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "env",
@@ -3384,7 +3392,7 @@
             }
           },
           "which-env": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "env",
@@ -3392,7 +3400,7 @@
             }
           },
           "resolved-expand": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "expand",
@@ -3401,7 +3409,7 @@
             }
           },
           "which-expand": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "expand",
@@ -3409,7 +3417,7 @@
             }
           },
           "resolved-expr": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "expr",
@@ -3418,7 +3426,7 @@
             }
           },
           "which-expr": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "expr",
@@ -3426,7 +3434,7 @@
             }
           },
           "resolved-factor": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "factor",
@@ -3435,7 +3443,7 @@
             }
           },
           "which-factor": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "factor",
@@ -3443,7 +3451,7 @@
             }
           },
           "resolved-false": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "false",
@@ -3452,7 +3460,7 @@
             }
           },
           "which-false": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "false",
@@ -3460,7 +3468,7 @@
             }
           },
           "resolved-fold": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "fold",
@@ -3469,7 +3477,7 @@
             }
           },
           "which-fold": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "fold",
@@ -3477,7 +3485,7 @@
             }
           },
           "resolved-head": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "head",
@@ -3486,7 +3494,7 @@
             }
           },
           "which-head": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "head",
@@ -3494,7 +3502,7 @@
             }
           },
           "resolved-hostname": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "hostname",
@@ -3503,7 +3511,7 @@
             }
           },
           "which-hostname": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "hostname",
@@ -3511,7 +3519,7 @@
             }
           },
           "resolved-install": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "install",
@@ -3520,7 +3528,7 @@
             }
           },
           "which-install": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "install",
@@ -3528,7 +3536,7 @@
             }
           },
           "resolved-link": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "link",
@@ -3537,7 +3545,7 @@
             }
           },
           "which-link": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "link",
@@ -3545,7 +3553,7 @@
             }
           },
           "resolved-ln": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "ln",
@@ -3554,7 +3562,7 @@
             }
           },
           "which-ln": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "ln",
@@ -3562,7 +3570,7 @@
             }
           },
           "resolved-ls": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "ls",
@@ -3571,7 +3579,7 @@
             }
           },
           "which-ls": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "ls",
@@ -3579,7 +3587,7 @@
             }
           },
           "resolved-md5sum": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "md5sum",
@@ -3588,7 +3596,7 @@
             }
           },
           "which-md5sum": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "md5sum",
@@ -3596,7 +3604,7 @@
             }
           },
           "resolved-mkdir": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "mkdir",
@@ -3605,7 +3613,7 @@
             }
           },
           "which-mkdir": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "mkdir",
@@ -3613,7 +3621,7 @@
             }
           },
           "resolved-mktemp": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "mktemp",
@@ -3622,7 +3630,7 @@
             }
           },
           "which-mktemp": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "mktemp",
@@ -3630,7 +3638,7 @@
             }
           },
           "resolved-more": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "more",
@@ -3639,7 +3647,7 @@
             }
           },
           "which-more": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "more",
@@ -3647,7 +3655,7 @@
             }
           },
           "resolved-mv": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "mv",
@@ -3656,7 +3664,7 @@
             }
           },
           "which-mv": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "mv",
@@ -3664,7 +3672,7 @@
             }
           },
           "resolved-nl": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "nl",
@@ -3673,7 +3681,7 @@
             }
           },
           "which-nl": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "nl",
@@ -3681,7 +3689,7 @@
             }
           },
           "resolved-nproc": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "nproc",
@@ -3690,7 +3698,7 @@
             }
           },
           "which-nproc": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "nproc",
@@ -3698,7 +3706,7 @@
             }
           },
           "resolved-od": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "od",
@@ -3707,7 +3715,7 @@
             }
           },
           "which-od": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "od",
@@ -3715,7 +3723,7 @@
             }
           },
           "resolved-paste": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "paste",
@@ -3724,7 +3732,7 @@
             }
           },
           "which-paste": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "paste",
@@ -3732,7 +3740,7 @@
             }
           },
           "resolved-printf": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "printf",
@@ -3741,7 +3749,7 @@
             }
           },
           "which-printf": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "printf",
@@ -3749,7 +3757,7 @@
             }
           },
           "resolved-pwd": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "pwd",
@@ -3758,7 +3766,7 @@
             }
           },
           "which-pwd": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "pwd",
@@ -3766,7 +3774,7 @@
             }
           },
           "resolved-readlink": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "readlink",
@@ -3775,7 +3783,7 @@
             }
           },
           "which-readlink": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "readlink",
@@ -3783,7 +3791,7 @@
             }
           },
           "resolved-realpath": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "realpath",
@@ -3792,7 +3800,7 @@
             }
           },
           "which-realpath": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "realpath",
@@ -3800,7 +3808,7 @@
             }
           },
           "resolved-rm": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "rm",
@@ -3809,7 +3817,7 @@
             }
           },
           "which-rm": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "rm",
@@ -3817,7 +3825,7 @@
             }
           },
           "resolved-rmdir": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "rmdir",
@@ -3826,7 +3834,7 @@
             }
           },
           "which-rmdir": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "rmdir",
@@ -3834,7 +3842,7 @@
             }
           },
           "resolved-seq": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "seq",
@@ -3843,7 +3851,7 @@
             }
           },
           "which-seq": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "seq",
@@ -3851,7 +3859,7 @@
             }
           },
           "resolved-sha1sum": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "sha1sum",
@@ -3860,7 +3868,7 @@
             }
           },
           "which-sha1sum": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "sha1sum",
@@ -3868,7 +3876,7 @@
             }
           },
           "resolved-sha256sum": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "sha256sum",
@@ -3877,7 +3885,7 @@
             }
           },
           "which-sha256sum": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "sha256sum",
@@ -3885,7 +3893,7 @@
             }
           },
           "resolved-sha3sum": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "sha3sum",
@@ -3894,7 +3902,7 @@
             }
           },
           "which-sha3sum": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "sha3sum",
@@ -3902,7 +3910,7 @@
             }
           },
           "resolved-sha512sum": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "sha512sum",
@@ -3911,7 +3919,7 @@
             }
           },
           "which-sha512sum": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "sha512sum",
@@ -3919,7 +3927,7 @@
             }
           },
           "resolved-shred": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "shred",
@@ -3928,7 +3936,7 @@
             }
           },
           "which-shred": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "shred",
@@ -3936,7 +3944,7 @@
             }
           },
           "resolved-shuf": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "shuf",
@@ -3945,7 +3953,7 @@
             }
           },
           "which-shuf": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "shuf",
@@ -3953,7 +3961,7 @@
             }
           },
           "resolved-sleep": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "sleep",
@@ -3962,7 +3970,7 @@
             }
           },
           "which-sleep": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "sleep",
@@ -3970,7 +3978,7 @@
             }
           },
           "resolved-sort": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "sort",
@@ -3979,7 +3987,7 @@
             }
           },
           "which-sort": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "sort",
@@ -3987,7 +3995,7 @@
             }
           },
           "resolved-sync": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "sync",
@@ -3996,7 +4004,7 @@
             }
           },
           "which-sync": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "sync",
@@ -4004,7 +4012,7 @@
             }
           },
           "resolved-tac": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "tac",
@@ -4013,7 +4021,7 @@
             }
           },
           "which-tac": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "tac",
@@ -4021,7 +4029,7 @@
             }
           },
           "resolved-tail": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "tail",
@@ -4030,7 +4038,7 @@
             }
           },
           "which-tail": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "tail",
@@ -4038,7 +4046,7 @@
             }
           },
           "resolved-tee": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "tee",
@@ -4047,7 +4055,7 @@
             }
           },
           "which-tee": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "tee",
@@ -4055,7 +4063,7 @@
             }
           },
           "resolved-test": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "test",
@@ -4064,7 +4072,7 @@
             }
           },
           "which-test": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "test",
@@ -4072,7 +4080,7 @@
             }
           },
           "resolved-touch": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "touch",
@@ -4081,7 +4089,7 @@
             }
           },
           "which-touch": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "touch",
@@ -4089,7 +4097,7 @@
             }
           },
           "resolved-tr": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "tr",
@@ -4098,7 +4106,7 @@
             }
           },
           "which-tr": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "tr",
@@ -4106,7 +4114,7 @@
             }
           },
           "resolved-true": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "true",
@@ -4115,7 +4123,7 @@
             }
           },
           "which-true": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "true",
@@ -4123,7 +4131,7 @@
             }
           },
           "resolved-truncate": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "truncate",
@@ -4132,7 +4140,7 @@
             }
           },
           "which-truncate": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "truncate",
@@ -4140,7 +4148,7 @@
             }
           },
           "resolved-uname": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "uname",
@@ -4149,7 +4157,7 @@
             }
           },
           "which-uname": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "uname",
@@ -4157,7 +4165,7 @@
             }
           },
           "resolved-unexpand": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "unexpand",
@@ -4166,7 +4174,7 @@
             }
           },
           "which-unexpand": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "unexpand",
@@ -4174,7 +4182,7 @@
             }
           },
           "resolved-uniq": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "uniq",
@@ -4183,7 +4191,7 @@
             }
           },
           "which-uniq": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "uniq",
@@ -4191,7 +4199,7 @@
             }
           },
           "resolved-unlink": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "unlink",
@@ -4200,7 +4208,7 @@
             }
           },
           "which-unlink": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "unlink",
@@ -4208,7 +4216,7 @@
             }
           },
           "resolved-wc": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "wc",
@@ -4217,7 +4225,7 @@
             }
           },
           "which-wc": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "wc",
@@ -4225,7 +4233,7 @@
             }
           },
           "resolved-whoami": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "whoami",
@@ -4234,7 +4242,7 @@
             }
           },
           "which-whoami": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "whoami",
@@ -4242,7 +4250,7 @@
             }
           },
           "resolved-yes": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/resolved:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/resolved:repository.bzl",
             "ruleClassName": "resolved",
             "attributes": {
               "basename": "yes",
@@ -4251,19 +4259,20 @@
             }
           },
           "which-yes": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/which:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/which:repository.bzl",
             "ruleClassName": "which",
             "attributes": {
               "basename": "yes",
               "name": "rules_coreutils~override~_repo_rules~which-yes"
             }
           }
-        }
+        },
+        "recordedRepoMappingEntries": []
       }
     },
     "@@rules_java~7.1.0//java:extensions.bzl%toolchains": {
       "general": {
-        "bzlTransitiveDigest": "iUIRqCK7tkhvcDJCAfPPqSd06IHG0a8HQD0xeQyVAqw=",
+        "bzlTransitiveDigest": "D02GmifxnV/IhYgspsJMDZ/aE8HxAjXgek5gi6FSto4=",
         "accumulatedFileDigests": {},
         "envVariables": {},
         "generatedRepoSpecs": {
@@ -4798,30 +4807,43 @@
               "build_file": "\nconfig_setting(\n    name = \"prefix_version_setting\",\n    values = {\"java_runtime_version\": \"remotejdk_21\"},\n    visibility = [\"//visibility:private\"],\n)\nconfig_setting(\n    name = \"version_setting\",\n    values = {\"java_runtime_version\": \"21\"},\n    visibility = [\"//visibility:private\"],\n)\nalias(\n    name = \"version_or_prefix_version_setting\",\n    actual = select({\n        \":version_setting\": \":version_setting\",\n        \"//conditions:default\": \":prefix_version_setting\",\n    }),\n    visibility = [\"//visibility:private\"],\n)\ntoolchain(\n    name = \"toolchain\",\n    target_compatible_with = [\"@platforms//os:windows\", \"@platforms//cpu:x86_64\"],\n    target_settings = [\":version_or_prefix_version_setting\"],\n    toolchain_type = \"@bazel_tools//tools/jdk:runtime_toolchain_type\",\n    toolchain = \"@remotejdk21_win//:jdk\",\n)\ntoolchain(\n    name = \"bootstrap_runtime_toolchain\",\n    # These constraints are not required for correctness, but prevent fetches of remote JDK for\n    # different architectures. As every Java compilation toolchain depends on a bootstrap runtime in\n    # the same configuration, this constraint will not result in toolchain resolution failures.\n    exec_compatible_with = [\"@platforms//os:windows\", \"@platforms//cpu:x86_64\"],\n    target_settings = [\":version_or_prefix_version_setting\"],\n    toolchain_type = \"@bazel_tools//tools/jdk:bootstrap_runtime_toolchain_type\",\n    toolchain = \"@remotejdk21_win//:jdk\",\n)\n"
             }
           }
-        }
+        },
+        "recordedRepoMappingEntries": [
+          [
+            "rules_java~7.1.0",
+            "bazel_tools",
+            "bazel_tools"
+          ],
+          [
+            "rules_java~7.1.0",
+            "remote_java_tools",
+            "rules_java~7.1.0~toolchains~remote_java_tools"
+          ]
+        ]
       }
     },
-    "@@rules_toolchain~1.0.0-alpha.16//:MODULE.bazel%_repo_rules": {
+    "@@toolchain_utils~1.0.0-beta.1//:MODULE.bazel%_repo_rules": {
       "general": {
         "bzlTransitiveDigest": "N8Ehl02dLIrmCn7Ff5iLyKwfbBa0ZnVCw5quAS8d+Yw=",
         "accumulatedFileDigests": {},
         "envVariables": {},
         "generatedRepoSpecs": {
           "local": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/local/triplet:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/local/triplet:repository.bzl",
             "ruleClassName": "triplet",
             "attributes": {
-              "name": "rules_toolchain~1.0.0-alpha.16~_repo_rules~local"
+              "name": "toolchain_utils~1.0.0-beta.1~_repo_rules~local"
             }
           },
           "launcher": {
-            "bzlFile": "@@rules_toolchain~1.0.0-alpha.16//toolchain/launcher:repository.bzl",
+            "bzlFile": "@@toolchain_utils~1.0.0-beta.1//toolchain/launcher:repository.bzl",
             "ruleClassName": "launcher",
             "attributes": {
-              "name": "rules_toolchain~1.0.0-alpha.16~_repo_rules~launcher"
+              "name": "toolchain_utils~1.0.0-beta.1~_repo_rules~launcher"
             }
           }
-        }
+        },
+        "recordedRepoMappingEntries": []
       }
     }
   }

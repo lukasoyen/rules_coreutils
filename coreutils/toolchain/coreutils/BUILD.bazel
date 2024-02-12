@@ -1,4 +1,4 @@
-load("@rules_toolchain//toolchain/test:defs.bzl", "toolchain_test")
+load("@toolchain_utils//toolchain/test:defs.bzl", "toolchain_test")
 load(":toolchains.bzl", "toolchains")
 
 toolchain_type(
