@@ -6,7 +6,7 @@ module(
 )
 
 bazel_dep(name = "toolchain_utils", version = "1.0.0-beta.1")
-bazel_dep(name = "rules_download", version = "1.0.0-alpha.5")
+bazel_dep(name = "rules_download", version = "1.0.0-alpha.8")
 
 archive = use_repo_rule("@rules_download//download/archive:defs.bzl", "download_archive")
 
@@ -15,7 +15,7 @@ archive(
     srcs = ["entrypoint"],
     integrity = "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk=",
     strip_prefix = "coreutils-0.0.23-aarch64-unknown-linux-gnu",
-    symlinks = {
+    links = {
         "coreutils": "entrypoint",
     },
     urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-unknown-linux-gnu.tar.gz"],
@@ -26,7 +26,7 @@ archive(
     srcs = ["entrypoint"],
     integrity = "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g=",
     strip_prefix = "coreutils-0.0.23-x86_64-unknown-linux-gnu",
-    symlinks = {
+    links = {
         "coreutils": "entrypoint",
     },
     urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"],
@@ -37,7 +37,7 @@ archive(
     srcs = ["entrypoint"],
     integrity = "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
     strip_prefix = "coreutils-0.0.23-x86_64-pc-windows-msvc",
-    symlinks = {
+    links = {
         "coreutils.exe": "entrypoint",
     },
     urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"],
@@ -48,7 +48,7 @@ archive(
     srcs = ["entrypoint"],
     integrity = "sha256-KP90sjKxtXDbLC+o5f4+gQnvP3Tr7O0RopME4g9QF5E=",
     strip_prefix = "coreutils-0.0.23-aarch64-apple-darwin",
-    symlinks = {
+    links = {
         "coreutils": "entrypoint",
     },
     urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-apple-darwin.tar.gz"],
