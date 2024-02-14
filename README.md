@@ -40,7 +40,7 @@ export = use_extension("@toolchain_utils//toolchain/export:defs.bzl", "toolchain
 use_repo(export, "coreutils")
 
 some_repo_rule(
-    coreutils = "@coreutils",
+    coreutils = "@coreutils//:entrypoint",
 )
 ```
 
