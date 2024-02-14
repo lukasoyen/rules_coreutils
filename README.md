@@ -44,6 +44,14 @@ some_repo_rule(
 )
 ```
 
+### Runnable Targets
+
+The resolved toolchains are runnable:
+
+```sh
+bazel run -- @rules_coreutils//coreutils/toolchain:resolved
+```
+
 ## Implementations
 
 Various implementations of the core utilties are resolved depending on the platform.
