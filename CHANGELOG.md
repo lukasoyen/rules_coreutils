@@ -1,3 +1,13 @@
+# [1.0.0-alpha.7](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-alpha.6...v1.0.0-alpha.7) (2024-02-14)
+
+### Bug Fixes
+
+- upgrade to `download_utils@1.0.0-beta.1` ([ceb5b12](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/ceb5b12e17a6d03ed7712bb854accadd2c55ad15))
+
+### Features
+
+- add `coreutils-amd64-macos-darwin` download ([e427f1d](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/e427f1dfc87a1e0ba41a4414239bb78d5a4d49c5))
+
 # [1.0.0-alpha.6](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-alpha.5...v1.0.0-alpha.6) (2024-02-12)
 
 ### Bug Fixes
