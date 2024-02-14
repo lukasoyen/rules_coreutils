@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "922ea6752dc9105de5af957f7a99a6933c0a6a712d23df6aad16a9c399f7e787",
-    "rules_coreutils": "09672425453825733cfc8129a1fa990a371c1b9d2054e1767d304838a84da06a"
+    "rules_coreutils": "f5320fa125d0de59f4941cfe919d171a5b6b335e9e7a8baf509867e999692676"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -87,6 +87,7 @@
             "coreutils-amd64-linux-gnu": "coreutils-amd64-linux-gnu",
             "coreutils-amd64-windows-msvc": "coreutils-amd64-windows-msvc",
             "coreutils-arm64-macos-darwin": "coreutils-arm64-macos-darwin",
+            "coreutils-amd64-macos-darwin": "coreutils-amd64-macos-darwin",
             "coreutils": "coreutils",
             "busybox-arm64-linux": "busybox-arm64-linux",
             "busybox-amd64-linux": "busybox-amd64-linux",
@@ -236,10 +237,10 @@
                   "entrypoint"
                 ],
                 "integrity": "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk=",
-                "strip_prefix": "coreutils-0.0.23-aarch64-unknown-linux-gnu",
                 "links": {
                   "coreutils": "entrypoint"
                 },
+                "strip_prefix": "coreutils-0.0.23-aarch64-unknown-linux-gnu",
                 "urls": [
                   "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-unknown-linux-gnu.tar.gz"
                 ],
@@ -259,10 +260,10 @@
                   "entrypoint"
                 ],
                 "integrity": "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g=",
-                "strip_prefix": "coreutils-0.0.23-x86_64-unknown-linux-gnu",
                 "links": {
                   "coreutils": "entrypoint"
                 },
+                "strip_prefix": "coreutils-0.0.23-x86_64-unknown-linux-gnu",
                 "urls": [
                   "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"
                 ],
@@ -282,10 +283,10 @@
                   "entrypoint"
                 ],
                 "integrity": "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
-                "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
                 "links": {
                   "coreutils.exe": "entrypoint"
                 },
+                "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
                 "urls": [
                   "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
                 ],
@@ -305,10 +306,10 @@
                   "entrypoint"
                 ],
                 "integrity": "sha256-KP90sjKxtXDbLC+o5f4+gQnvP3Tr7O0RopME4g9QF5E=",
-                "strip_prefix": "coreutils-0.0.23-aarch64-apple-darwin",
                 "links": {
                   "coreutils": "entrypoint"
                 },
+                "strip_prefix": "coreutils-0.0.23-aarch64-apple-darwin",
                 "urls": [
                   "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-apple-darwin.tar.gz"
                 ],
@@ -322,20 +323,44 @@
               }
             },
             {
+              "tagName": "@download_utils//download/archive:defs.bzl%download_archive",
+              "attributeValues": {
+                "srcs": [
+                  "entrypoint"
+                ],
+                "integrity": "sha256-SswetVAuK/hMK1r9uBvNnKj5JpSgD0bzkbsHTxOabCo=",
+                "links": {
+                  "coreutils": "entrypoint"
+                },
+                "strip_prefix": "coreutils-0.0.23-x86_64-apple-darwin",
+                "urls": [
+                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-apple-darwin.tar.gz"
+                ],
+                "name": "coreutils-amd64-macos-darwin"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~override//:MODULE.bazel",
+                "line": 57,
+                "column": 8
+              }
+            },
+            {
               "tagName": "@toolchain_utils//toolchain/local/select:defs.bzl%toolchain_local_select",
               "attributeValues": {
                 "map": {
                   "amd64-linux-gnu": "@coreutils-amd64-linux-gnu",
                   "arm64-linux-gnu": "@coreutils-arm64-linux-gnu",
                   "amd64-windows": "@coreutils-amd64-windows-msvc",
-                  "arm64-macos-darwin": "@coreutils-arm64-macos-darwin"
+                  "arm64-macos-darwin": "@coreutils-arm64-macos-darwin",
+                  "amd64-macos-darwin": "@coreutils-amd64-macos-darwin"
                 },
                 "name": "coreutils"
               },
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 59,
+                "line": 70,
                 "column": 7
               }
             },
@@ -355,7 +380,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 77,
+                "line": 89,
                 "column": 4
               }
             },
@@ -375,7 +400,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 85,
+                "line": 97,
                 "column": 4
               }
             },
@@ -389,7 +414,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -402,7 +427,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -416,7 +441,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -429,7 +454,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -443,7 +468,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -456,7 +481,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -470,7 +495,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -483,7 +508,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -497,7 +522,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -510,7 +535,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -524,7 +549,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -537,7 +562,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -551,7 +576,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -564,7 +589,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -578,7 +603,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -591,7 +616,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -605,7 +630,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -618,7 +643,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -632,7 +657,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -645,7 +670,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -659,7 +684,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -672,7 +697,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -686,7 +711,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -699,7 +724,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -713,7 +738,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -726,7 +751,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -740,7 +765,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -753,7 +778,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -767,7 +792,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -780,7 +805,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -794,7 +819,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -807,7 +832,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -821,7 +846,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -834,7 +859,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -848,7 +873,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -861,7 +886,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -875,7 +900,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -888,7 +913,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -902,7 +927,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -915,7 +940,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -929,7 +954,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -942,7 +967,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -956,7 +981,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -969,7 +994,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -983,7 +1008,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -996,7 +1021,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1010,7 +1035,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1023,7 +1048,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1037,7 +1062,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1050,7 +1075,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1064,7 +1089,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1077,7 +1102,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1091,7 +1116,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1104,7 +1129,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1118,7 +1143,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1131,7 +1156,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1145,7 +1170,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1158,7 +1183,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1172,7 +1197,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1185,7 +1210,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1199,7 +1224,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1212,7 +1237,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1226,7 +1251,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1239,7 +1264,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1253,7 +1278,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1266,7 +1291,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1280,7 +1305,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1293,7 +1318,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1307,7 +1332,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1320,7 +1345,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1334,7 +1359,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1347,7 +1372,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1361,7 +1386,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1374,7 +1399,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1388,7 +1413,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1401,7 +1426,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1415,7 +1440,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1428,7 +1453,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1442,7 +1467,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1455,7 +1480,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1469,7 +1494,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1482,7 +1507,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1496,7 +1521,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1509,7 +1534,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1523,7 +1548,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1536,7 +1561,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1550,7 +1575,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1563,7 +1588,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1577,7 +1602,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1590,7 +1615,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1604,7 +1629,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1617,7 +1642,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1631,7 +1656,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1644,7 +1669,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1658,7 +1683,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1671,7 +1696,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1685,7 +1710,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1698,7 +1723,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1712,7 +1737,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1725,7 +1750,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1739,7 +1764,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1752,7 +1777,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1766,7 +1791,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1779,7 +1804,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1793,7 +1818,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1806,7 +1831,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1820,7 +1845,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1833,7 +1858,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1847,7 +1872,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1860,7 +1885,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1874,7 +1899,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1887,7 +1912,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1901,7 +1926,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1914,7 +1939,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1928,7 +1953,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1941,7 +1966,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1955,7 +1980,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1968,7 +1993,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -1982,7 +2007,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -1995,7 +2020,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -2009,7 +2034,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -2022,7 +2047,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -2036,7 +2061,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -2049,7 +2074,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -2063,7 +2088,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -2076,7 +2101,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -2090,7 +2115,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -2103,7 +2128,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -2117,7 +2142,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -2130,7 +2155,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -2144,7 +2169,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -2157,7 +2182,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -2171,7 +2196,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -2184,7 +2209,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             },
@@ -2198,7 +2223,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 99,
+                "line": 111,
                 "column": 17
               }
             },
@@ -2211,7 +2236,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 104,
+                "line": 116,
                 "column": 14
               }
             }
@@ -2225,7 +2250,7 @@
           "usingModule": "rules_coreutils@_",
           "location": {
             "file": "@@rules_coreutils~override//:MODULE.bazel",
-            "line": 69,
+            "line": 81,
             "column": 23
           },
           "imports": {},
@@ -2240,7 +2265,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@rules_coreutils~override//:MODULE.bazel",
-                "line": 70,
+                "line": 82,
                 "column": 15
               }
             }
@@ -3008,10 +3033,10 @@
                 "entrypoint"
               ],
               "integrity": "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk=",
-              "strip_prefix": "coreutils-0.0.23-aarch64-unknown-linux-gnu",
               "links": {
                 "coreutils": "entrypoint"
               },
+              "strip_prefix": "coreutils-0.0.23-aarch64-unknown-linux-gnu",
               "urls": [
                 "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-unknown-linux-gnu.tar.gz"
               ],
@@ -3026,10 +3051,10 @@
                 "entrypoint"
               ],
               "integrity": "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g=",
-              "strip_prefix": "coreutils-0.0.23-x86_64-unknown-linux-gnu",
               "links": {
                 "coreutils": "entrypoint"
               },
+              "strip_prefix": "coreutils-0.0.23-x86_64-unknown-linux-gnu",
               "urls": [
                 "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"
               ],
@@ -3044,10 +3069,10 @@
                 "entrypoint"
               ],
               "integrity": "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
-              "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
               "links": {
                 "coreutils.exe": "entrypoint"
               },
+              "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
               "urls": [
                 "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
               ],
@@ -3062,14 +3087,32 @@
                 "entrypoint"
               ],
               "integrity": "sha256-KP90sjKxtXDbLC+o5f4+gQnvP3Tr7O0RopME4g9QF5E=",
-              "strip_prefix": "coreutils-0.0.23-aarch64-apple-darwin",
               "links": {
                 "coreutils": "entrypoint"
               },
+              "strip_prefix": "coreutils-0.0.23-aarch64-apple-darwin",
               "urls": [
                 "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-apple-darwin.tar.gz"
               ],
               "name": "rules_coreutils~override~_repo_rules~coreutils-arm64-macos-darwin"
+            }
+          },
+          "coreutils-amd64-macos-darwin": {
+            "bzlFile": "@@download_utils~1.0.0-beta.1//download/archive:repository.bzl",
+            "ruleClassName": "archive",
+            "attributes": {
+              "srcs": [
+                "entrypoint"
+              ],
+              "integrity": "sha256-SswetVAuK/hMK1r9uBvNnKj5JpSgD0bzkbsHTxOabCo=",
+              "links": {
+                "coreutils": "entrypoint"
+              },
+              "strip_prefix": "coreutils-0.0.23-x86_64-apple-darwin",
+              "urls": [
+                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-apple-darwin.tar.gz"
+              ],
+              "name": "rules_coreutils~override~_repo_rules~coreutils-amd64-macos-darwin"
             }
           },
           "coreutils": {
@@ -3080,7 +3123,8 @@
                 "amd64-linux-gnu": "@coreutils-amd64-linux-gnu",
                 "arm64-linux-gnu": "@coreutils-arm64-linux-gnu",
                 "amd64-windows": "@coreutils-amd64-windows-msvc",
-                "arm64-macos-darwin": "@coreutils-arm64-macos-darwin"
+                "arm64-macos-darwin": "@coreutils-arm64-macos-darwin",
+                "amd64-macos-darwin": "@coreutils-amd64-macos-darwin"
               },
               "name": "rules_coreutils~override~_repo_rules~coreutils"
             }
