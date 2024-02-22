@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 3,
-  "moduleFileHash": "f5320fa125d0de59f4941cfe919d171a5b6b335e9e7a8baf509867e999692676",
+  "moduleFileHash": "fb582d50528da78e8ea8948261e3968fde86f234b26c6596ce9e140a3e93b39a",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build/"
@@ -202,8 +202,8 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 13,
-                "column": 8
+                "line": 14,
+                "column": 12
               }
             },
             {
@@ -225,8 +225,8 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 24,
-                "column": 8
+                "line": 14,
+                "column": 12
               }
             },
             {
@@ -237,19 +237,19 @@
                 ],
                 "integrity": "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
                 "links": {
-                  "coreutils.exe": "entrypoint"
+                  "coreutils": "entrypoint"
                 },
                 "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
                 "urls": [
-                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
+                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.tar.gz"
                 ],
                 "name": "coreutils-amd64-windows-msvc"
               },
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 35,
-                "column": 8
+                "line": 14,
+                "column": 12
               }
             },
             {
@@ -271,8 +271,8 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 46,
-                "column": 8
+                "line": 14,
+                "column": 12
               }
             },
             {
@@ -294,8 +294,8 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 57,
-                "column": 8
+                "line": 14,
+                "column": 12
               }
             },
             {
@@ -313,7 +313,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 70,
+                "line": 35,
                 "column": 7
               }
             },
@@ -333,7 +333,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 89,
+                "line": 54,
                 "column": 4
               }
             },
@@ -353,7 +353,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 97,
+                "line": 62,
                 "column": 4
               }
             },
@@ -367,7 +367,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -380,7 +380,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -394,7 +394,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -407,7 +407,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -421,7 +421,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -434,7 +434,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -448,7 +448,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -461,7 +461,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -475,7 +475,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -488,7 +488,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -502,7 +502,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -515,7 +515,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -529,7 +529,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -542,7 +542,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -556,7 +556,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -569,7 +569,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -583,7 +583,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -596,7 +596,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -610,7 +610,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -623,7 +623,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -637,7 +637,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -650,7 +650,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -664,7 +664,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -677,7 +677,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -691,7 +691,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -704,7 +704,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -718,7 +718,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -731,7 +731,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -745,7 +745,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -758,7 +758,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -772,7 +772,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -785,7 +785,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -799,7 +799,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -812,7 +812,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -826,7 +826,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -839,7 +839,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -853,7 +853,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -866,7 +866,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -880,7 +880,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -893,7 +893,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -907,7 +907,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -920,7 +920,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -934,7 +934,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -947,7 +947,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -961,7 +961,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -974,7 +974,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -988,7 +988,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1001,7 +1001,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1015,7 +1015,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1028,7 +1028,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1042,7 +1042,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1055,7 +1055,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1069,7 +1069,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1082,7 +1082,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1096,7 +1096,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1109,7 +1109,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1123,7 +1123,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1136,7 +1136,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1150,7 +1150,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1163,7 +1163,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1177,7 +1177,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1190,7 +1190,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1204,7 +1204,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1217,7 +1217,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1231,7 +1231,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1244,7 +1244,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1258,7 +1258,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1271,7 +1271,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1285,7 +1285,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1298,7 +1298,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1312,7 +1312,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1325,7 +1325,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1339,7 +1339,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1352,7 +1352,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1366,7 +1366,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1379,7 +1379,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1393,7 +1393,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1406,7 +1406,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1420,7 +1420,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1433,7 +1433,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1447,7 +1447,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1460,7 +1460,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1474,7 +1474,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1487,7 +1487,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1501,7 +1501,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1514,7 +1514,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1528,7 +1528,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1541,7 +1541,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1555,7 +1555,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1568,7 +1568,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1582,7 +1582,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1595,7 +1595,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1609,7 +1609,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1622,7 +1622,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1636,7 +1636,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1649,7 +1649,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1663,7 +1663,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1676,7 +1676,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1690,7 +1690,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1703,7 +1703,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1717,7 +1717,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1730,7 +1730,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1744,7 +1744,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1757,7 +1757,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1771,7 +1771,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1784,7 +1784,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1798,7 +1798,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1811,7 +1811,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1825,7 +1825,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1838,7 +1838,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1852,7 +1852,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1865,7 +1865,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1879,7 +1879,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1892,7 +1892,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1906,7 +1906,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1919,7 +1919,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1933,7 +1933,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1946,7 +1946,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1960,7 +1960,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -1973,7 +1973,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -1987,7 +1987,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -2000,7 +2000,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -2014,7 +2014,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -2027,7 +2027,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -2041,7 +2041,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -2054,7 +2054,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -2068,7 +2068,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -2081,7 +2081,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -2095,7 +2095,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -2108,7 +2108,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -2122,7 +2122,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -2135,7 +2135,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -2149,7 +2149,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -2162,7 +2162,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             },
@@ -2176,7 +2176,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 111,
+                "line": 76,
                 "column": 17
               }
             },
@@ -2189,7 +2189,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 116,
+                "line": 81,
                 "column": 14
               }
             }
@@ -2203,7 +2203,7 @@
           "usingModule": "<root>",
           "location": {
             "file": "@@//:MODULE.bazel",
-            "line": 81,
+            "line": 46,
             "column": 23
           },
           "imports": {},
@@ -2218,7 +2218,7 @@
               "devDependency": false,
               "location": {
                 "file": "@@//:MODULE.bazel",
-                "line": 82,
+                "line": 47,
                 "column": 15
               }
             }
@@ -2977,11 +2977,11 @@
               ],
               "integrity": "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
               "links": {
-                "coreutils.exe": "entrypoint"
+                "coreutils": "entrypoint"
               },
               "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
               "urls": [
-                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
+                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.tar.gz"
               ],
               "name": "_main~_repo_rules~coreutils-amd64-windows-msvc"
             }
