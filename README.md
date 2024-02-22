@@ -52,6 +52,10 @@ The resolved toolchains are runnable:
 bazel run -- @rules_coreutils//coreutils/toolchain:resolved
 ```
 
+## Hermeticity
+
+The module is fully hermetic. No Bash is required on Windows.
+
 ## Implementations
 
 Various implementations of the core utilties are resolved depending on the platform.
