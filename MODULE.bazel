@@ -16,7 +16,7 @@ archive = use_repo_rule("@download_utils//download/archive:defs.bzl", "download_
         srcs = ["entrypoint"],
         integrity = integrity,
         links = {
-            "coreutils": "entrypoint",
+            "coreutils.exe" if "windows" in triplet else "coreutils": "entrypoint",
         },
         strip_prefix = "coreutils-0.0.23-{}".format(slug),
         urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-{}.tar.gz".format(slug)],
