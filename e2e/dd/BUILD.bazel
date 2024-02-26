@@ -1,4 +1,4 @@
-load("@bazel_skylib//rules:diff_test.bzl", "diff_test")
+load("@rules_diff//diff/file/test:defs.bzl", "diff_file_test")
 load("@rules_coreutils//coreutils/dd:defs.bzl", dd = "coreutils_dd")
 
 dd(
@@ -6,9 +6,9 @@ dd(
     src = "fixture.txt",
 )
 
-diff_test(
+diff_file_test(
     name = "diff",
     size = "small",
-    file1 = ":fixture",
-    file2 = ":fixture.txt",
+    a = ":fixture",
+    b = ":fixture.txt",
 )
