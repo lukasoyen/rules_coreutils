@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "922ea6752dc9105de5af957f7a99a6933c0a6a712d23df6aad16a9c399f7e787",
-    "rules_coreutils": "fb582d50528da78e8ea8948261e3968fde86f234b26c6596ce9e140a3e93b39a"
+    "rules_coreutils": "3a67645428d2746b96581ba0872fcb08f44616f1ed8870c084fc7d2a18ca637e"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -284,11 +284,11 @@
                 ],
                 "integrity": "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
                 "links": {
-                  "coreutils": "entrypoint"
+                  "coreutils.exe": "entrypoint"
                 },
                 "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
                 "urls": [
-                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.tar.gz"
+                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
                 ],
                 "name": "coreutils-amd64-windows-msvc"
               },
@@ -3070,11 +3070,11 @@
               ],
               "integrity": "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
               "links": {
-                "coreutils": "entrypoint"
+                "coreutils.exe": "entrypoint"
               },
               "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
               "urls": [
-                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.tar.gz"
+                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
               ],
               "name": "rules_coreutils~override~_repo_rules~coreutils-amd64-windows-msvc"
             }

@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 3,
-  "moduleFileHash": "fb582d50528da78e8ea8948261e3968fde86f234b26c6596ce9e140a3e93b39a",
+  "moduleFileHash": "3a67645428d2746b96581ba0872fcb08f44616f1ed8870c084fc7d2a18ca637e",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build/"
@@ -237,11 +237,11 @@
                 ],
                 "integrity": "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
                 "links": {
-                  "coreutils": "entrypoint"
+                  "coreutils.exe": "entrypoint"
                 },
                 "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
                 "urls": [
-                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.tar.gz"
+                  "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
                 ],
                 "name": "coreutils-amd64-windows-msvc"
               },
@@ -2977,11 +2977,11 @@
               ],
               "integrity": "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
               "links": {
-                "coreutils": "entrypoint"
+                "coreutils.exe": "entrypoint"
               },
               "strip_prefix": "coreutils-0.0.23-x86_64-pc-windows-msvc",
               "urls": [
-                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.tar.gz"
+                "https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"
               ],
               "name": "_main~_repo_rules~coreutils-amd64-windows-msvc"
             }
