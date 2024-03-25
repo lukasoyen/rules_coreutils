@@ -6,7 +6,6 @@ module(
 )
 
 bazel_dep(name = "rules_diff", version = "1.0.0-alpha.3")
-
 bazel_dep(name = "rules_coreutils", version = "0.0.0")
 local_path_override(
     module_name = "rules_coreutils",

@@ -19,7 +19,10 @@ archive = use_repo_rule("@download_utils//download/archive:defs.bzl", "download_
             "coreutils.exe" if "windows" in triplet else "coreutils": "entrypoint",
         },
         strip_prefix = "coreutils-0.0.23-{}".format(slug),
-        urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-{}.{}".format(slug, "zip" if "windows" in triplet else "tar.gz")],
+        urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-{}.{}".format(
+            slug,
+            "zip" if "windows" in triplet else "tar.gz",
+        )],
     )
     for triplet, slug, integrity in (
         ("arm64-linux-gnu", "aarch64-unknown-linux-gnu", "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk="),
