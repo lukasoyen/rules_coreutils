@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 6,
-  "moduleFileHash": "3c7a64c29a9d9cfa20e4565468dadfc6dc7ff68a427ce20cd4f7bfeef251d1c2",
+  "moduleFileHash": "8e6543c2dbcc869403a9de81e6897f803a01d6b0f1097a468a4a421fcb542322",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build/"
@@ -26,10 +26,83 @@
       "toolchainsToRegister": [],
       "extensionUsages": [],
       "deps": {
+        "toolchain_utils": "toolchain_utils@1.0.0-beta.1",
         "rules_diff": "rules_diff@1.0.0-alpha.3",
         "rules_coreutils": "rules_coreutils@_",
         "bazel_tools": "bazel_tools@_",
         "local_config_platform": "local_config_platform@_"
+      }
+    },
+    "toolchain_utils@1.0.0-beta.1": {
+      "name": "toolchain_utils",
+      "version": "1.0.0-beta.1",
+      "key": "toolchain_utils@1.0.0-beta.1",
+      "repoName": "toolchain_utils",
+      "executionPlatformsToRegister": [],
+      "toolchainsToRegister": [],
+      "extensionUsages": [
+        {
+          "extensionBzlFile": "//:MODULE.bazel",
+          "extensionName": "_repo_rules",
+          "usingModule": "toolchain_utils@1.0.0-beta.1",
+          "location": {
+            "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.1/MODULE.bazel",
+            "line": 0,
+            "column": 0
+          },
+          "imports": {
+            "local": "local",
+            "launcher": "launcher"
+          },
+          "devImports": [],
+          "tags": [
+            {
+              "tagName": "//toolchain/local/triplet:defs.bzl%toolchain_local_triplet",
+              "attributeValues": {
+                "name": "local"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.1/MODULE.bazel",
+                "line": 15,
+                "column": 8
+              }
+            },
+            {
+              "tagName": "//toolchain/launcher:repository.bzl%launcher",
+              "attributeValues": {
+                "name": "launcher"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.1/MODULE.bazel",
+                "line": 21,
+                "column": 9
+              }
+            }
+          ],
+          "hasDevUseExtension": false,
+          "hasNonDevUseExtension": true
+        }
+      ],
+      "deps": {
+        "bazel_skylib": "bazel_skylib@1.4.2",
+        "platforms": "platforms@0.0.7",
+        "bazel_tools": "bazel_tools@_",
+        "local_config_platform": "local_config_platform@_"
+      },
+      "repoSpec": {
+        "bzlFile": "@@bazel_tools//tools/build_defs/repo:http.bzl",
+        "ruleClassName": "http_archive",
+        "attributes": {
+          "urls": [
+            "https://gitlab.arm.com/bazel/toolchain_utils/-/releases/v1.0.0-beta.1/downloads/src.tar.gz"
+          ],
+          "integrity": "sha512-HLLFtjDIzM5Ir1n8Z/npX8Cpbah0K80n1SYmFASOIi5rjHm3AB4PfITmDLjhietfUhgYofq5EFR6uoigJ6gKCw==",
+          "strip_prefix": "toolchain_utils-v1.0.0-beta.1",
+          "remote_patches": {},
+          "remote_patch_strip": 0
+        }
       }
     },
     "rules_diff@1.0.0-alpha.3": {
@@ -2596,60 +2669,18 @@
         "bazel_tools": "bazel_tools@_"
       }
     },
-    "toolchain_utils@1.0.0-beta.1": {
-      "name": "toolchain_utils",
-      "version": "1.0.0-beta.1",
-      "key": "toolchain_utils@1.0.0-beta.1",
-      "repoName": "toolchain_utils",
+    "bazel_skylib@1.4.2": {
+      "name": "bazel_skylib",
+      "version": "1.4.2",
+      "key": "bazel_skylib@1.4.2",
+      "repoName": "bazel_skylib",
       "executionPlatformsToRegister": [],
-      "toolchainsToRegister": [],
-      "extensionUsages": [
-        {
-          "extensionBzlFile": "//:MODULE.bazel",
-          "extensionName": "_repo_rules",
-          "usingModule": "toolchain_utils@1.0.0-beta.1",
-          "location": {
-            "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.1/MODULE.bazel",
-            "line": 0,
-            "column": 0
-          },
-          "imports": {
-            "local": "local",
-            "launcher": "launcher"
-          },
-          "devImports": [],
-          "tags": [
-            {
-              "tagName": "//toolchain/local/triplet:defs.bzl%toolchain_local_triplet",
-              "attributeValues": {
-                "name": "local"
-              },
-              "devDependency": false,
-              "location": {
-                "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.1/MODULE.bazel",
-                "line": 15,
-                "column": 8
-              }
-            },
-            {
-              "tagName": "//toolchain/launcher:repository.bzl%launcher",
-              "attributeValues": {
-                "name": "launcher"
-              },
-              "devDependency": false,
-              "location": {
-                "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.1/MODULE.bazel",
-                "line": 21,
-                "column": 9
-              }
-            }
-          ],
-          "hasDevUseExtension": false,
-          "hasNonDevUseExtension": true
-        }
+      "toolchainsToRegister": [
+        "//toolchains/unittest:cmd_toolchain",
+        "//toolchains/unittest:bash_toolchain"
       ],
+      "extensionUsages": [],
       "deps": {
-        "bazel_skylib": "bazel_skylib@1.4.2",
         "platforms": "platforms@0.0.7",
         "bazel_tools": "bazel_tools@_",
         "local_config_platform": "local_config_platform@_"
@@ -2659,10 +2690,37 @@
         "ruleClassName": "http_archive",
         "attributes": {
           "urls": [
-            "https://gitlab.arm.com/bazel/toolchain_utils/-/releases/v1.0.0-beta.1/downloads/src.tar.gz"
+            "https://github.com/bazelbuild/bazel-skylib/releases/download/1.4.2/bazel-skylib-1.4.2.tar.gz"
           ],
-          "integrity": "sha512-HLLFtjDIzM5Ir1n8Z/npX8Cpbah0K80n1SYmFASOIi5rjHm3AB4PfITmDLjhietfUhgYofq5EFR6uoigJ6gKCw==",
-          "strip_prefix": "toolchain_utils-v1.0.0-beta.1",
+          "integrity": "sha256-Zv/ZMVZlv6r8lrUiePV8fi3Qn17eJ56m05sr5HHn46o=",
+          "strip_prefix": "",
+          "remote_patches": {},
+          "remote_patch_strip": 0
+        }
+      }
+    },
+    "platforms@0.0.7": {
+      "name": "platforms",
+      "version": "0.0.7",
+      "key": "platforms@0.0.7",
+      "repoName": "platforms",
+      "executionPlatformsToRegister": [],
+      "toolchainsToRegister": [],
+      "extensionUsages": [],
+      "deps": {
+        "rules_license": "rules_license@0.0.7",
+        "bazel_tools": "bazel_tools@_",
+        "local_config_platform": "local_config_platform@_"
+      },
+      "repoSpec": {
+        "bzlFile": "@@bazel_tools//tools/build_defs/repo:http.bzl",
+        "ruleClassName": "http_archive",
+        "attributes": {
+          "urls": [
+            "https://github.com/bazelbuild/platforms/releases/download/0.0.7/platforms-0.0.7.tar.gz"
+          ],
+          "integrity": "sha256-OlYcmee9vpFzqmU/1Xn+hJ8djWc5V4CrR3Cx84FDHVE=",
+          "strip_prefix": "",
           "remote_patches": {},
           "remote_patch_strip": 0
         }
@@ -10232,33 +10290,6 @@
         }
       }
     },
-    "platforms@0.0.7": {
-      "name": "platforms",
-      "version": "0.0.7",
-      "key": "platforms@0.0.7",
-      "repoName": "platforms",
-      "executionPlatformsToRegister": [],
-      "toolchainsToRegister": [],
-      "extensionUsages": [],
-      "deps": {
-        "rules_license": "rules_license@0.0.7",
-        "bazel_tools": "bazel_tools@_",
-        "local_config_platform": "local_config_platform@_"
-      },
-      "repoSpec": {
-        "bzlFile": "@@bazel_tools//tools/build_defs/repo:http.bzl",
-        "ruleClassName": "http_archive",
-        "attributes": {
-          "urls": [
-            "https://github.com/bazelbuild/platforms/releases/download/0.0.7/platforms-0.0.7.tar.gz"
-          ],
-          "integrity": "sha256-OlYcmee9vpFzqmU/1Xn+hJ8djWc5V4CrR3Cx84FDHVE=",
-          "strip_prefix": "",
-          "remote_patches": {},
-          "remote_patch_strip": 0
-        }
-      }
-    },
     "protobuf@21.7": {
       "name": "protobuf",
       "version": "21.7",
@@ -10417,36 +10448,6 @@
             "https://github.com/bazelbuild/apple_support/releases/download/1.5.0/apple_support.1.5.0.tar.gz"
           ],
           "integrity": "sha256-miM41vja0yRPgj8txghKA+TQ+7J8qJLclw5okNW0gYQ=",
-          "strip_prefix": "",
-          "remote_patches": {},
-          "remote_patch_strip": 0
-        }
-      }
-    },
-    "bazel_skylib@1.4.2": {
-      "name": "bazel_skylib",
-      "version": "1.4.2",
-      "key": "bazel_skylib@1.4.2",
-      "repoName": "bazel_skylib",
-      "executionPlatformsToRegister": [],
-      "toolchainsToRegister": [
-        "//toolchains/unittest:cmd_toolchain",
-        "//toolchains/unittest:bash_toolchain"
-      ],
-      "extensionUsages": [],
-      "deps": {
-        "platforms": "platforms@0.0.7",
-        "bazel_tools": "bazel_tools@_",
-        "local_config_platform": "local_config_platform@_"
-      },
-      "repoSpec": {
-        "bzlFile": "@@bazel_tools//tools/build_defs/repo:http.bzl",
-        "ruleClassName": "http_archive",
-        "attributes": {
-          "urls": [
-            "https://github.com/bazelbuild/bazel-skylib/releases/download/1.4.2/bazel-skylib-1.4.2.tar.gz"
-          ],
-          "integrity": "sha256-Zv/ZMVZlv6r8lrUiePV8fi3Qn17eJ56m05sr5HHn46o=",
           "strip_prefix": "",
           "remote_patches": {},
           "remote_patch_strip": 0
