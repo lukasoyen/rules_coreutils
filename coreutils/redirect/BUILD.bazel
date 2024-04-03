@@ -3,7 +3,7 @@ exports_files(
         "stdout.tmpl.sh",
         "stdout.tmpl.bat",
     ],
-    visibility = ["//:__subpackages__"],
+    visibility = ["//visibility:public"],
 )
 
 alias(
@@ -12,5 +12,5 @@ alias(
         "@toolchain_utils//toolchain/constraint/os:windows": "stdout.tmpl.bat",
         "//conditions:default": "stdout.tmpl.sh",
     }),
-    visibility = ["//:__subpackages__"],
+    visibility = ["//visibility:public"],
 )
