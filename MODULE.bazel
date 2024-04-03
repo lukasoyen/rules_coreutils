@@ -12,60 +12,28 @@ bazel_dep(name = "download_utils", version = "1.0.0-beta.1")
 
 archive = use_repo_rule("@download_utils//download/archive:defs.bzl", "download_archive")
 
-archive(
-    name = "coreutils-arm64-linux-gnu",
-    srcs = ["entrypoint"],
-    integrity = "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk=",
-    links = {
-        "coreutils": "entrypoint",
-    },
-    strip_prefix = "coreutils-0.0.23-aarch64-unknown-linux-gnu",
-    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-unknown-linux-gnu.tar.gz"],
-)
-
-archive(
-    name = "coreutils-amd64-linux-gnu",
-    srcs = ["entrypoint"],
-    integrity = "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g=",
-    links = {
-        "coreutils": "entrypoint",
-    },
-    strip_prefix = "coreutils-0.0.23-x86_64-unknown-linux-gnu",
-    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-unknown-linux-gnu.tar.gz"],
-)
-
-archive(
-    name = "coreutils-amd64-windows-msvc",
-    srcs = ["entrypoint"],
-    integrity = "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4=",
-    links = {
-        "coreutils.exe": "entrypoint",
-    },
-    strip_prefix = "coreutils-0.0.23-x86_64-pc-windows-msvc",
-    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-pc-windows-msvc.zip"],
-)
-
-archive(
-    name = "coreutils-arm64-macos-darwin",
-    srcs = ["entrypoint"],
-    integrity = "sha256-KP90sjKxtXDbLC+o5f4+gQnvP3Tr7O0RopME4g9QF5E=",
-    links = {
-        "coreutils": "entrypoint",
-    },
-    strip_prefix = "coreutils-0.0.23-aarch64-apple-darwin",
-    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-aarch64-apple-darwin.tar.gz"],
-)
-
-archive(
-    name = "coreutils-amd64-macos-darwin",
-    srcs = ["entrypoint"],
-    integrity = "sha256-SswetVAuK/hMK1r9uBvNnKj5JpSgD0bzkbsHTxOabCo=",
-    links = {
-        "coreutils": "entrypoint",
-    },
-    strip_prefix = "coreutils-0.0.23-x86_64-apple-darwin",
-    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-apple-darwin.tar.gz"],
-)
+[
+    archive(
+        name = "coreutils-{}".format(triplet),
+        srcs = ["entrypoint"],
+        integrity = integrity,
+        links = {
+            "coreutils.exe" if "windows" in triplet else "coreutils": "entrypoint",
+        },
+        strip_prefix = "coreutils-0.0.23-{}".format(slug),
+        urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-{}.{}".format(
+            slug,
+            "zip" if "windows" in triplet else "tar.gz",
+        )],
+    )
+    for triplet, slug, integrity in (
+        ("arm64-linux-gnu", "aarch64-unknown-linux-gnu", "sha256-8wMVMgAgf8JQ2+2LdoewkyDo416VEsf9RlMJl4jiBjk="),
+        ("amd64-linux-gnu", "x86_64-unknown-linux-gnu", "sha256-u7OMW43Y46aXRRIKULfKdfUW51WJn6G70s5Xxwb6/1g="),
+        ("amd64-windows-msvc", "x86_64-pc-windows-msvc", "sha256-aglIj5JvFGLm2ABwRzWAsZRTTD3X444V3GxHM9pGJS4="),
+        ("arm64-macos-darwin", "aarch64-apple-darwin", "sha256-KP90sjKxtXDbLC+o5f4+gQnvP3Tr7O0RopME4g9QF5E="),
+        ("amd64-macos-darwin", "x86_64-apple-darwin", "sha256-SswetVAuK/hMK1r9uBvNnKj5JpSgD0bzkbsHTxOabCo="),
+    )
+]
 
 select = use_repo_rule("@toolchain_utils//toolchain/local/select:defs.bzl", "toolchain_local_select")
 

@@ -40,7 +40,7 @@ export = use_extension("@toolchain_utils//toolchain/export:defs.bzl", "toolchain
 use_repo(export, "coreutils")
 
 some_repo_rule(
-    coreutils = "@coreutils",
+    coreutils = "@coreutils//:entrypoint",
 )
 ```
 
@@ -51,6 +51,10 @@ The resolved toolchains are runnable:
 ```sh
 bazel run -- @rules_coreutils//coreutils/toolchain:resolved
 ```
+
+## Hermeticity
+
+The module is fully hermetic. No Bash is required on Windows.
 
 ## Implementations
 

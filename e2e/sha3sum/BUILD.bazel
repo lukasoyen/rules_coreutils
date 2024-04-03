@@ -1,0 +1,18 @@
+load("@rules_diff//diff/file/test:defs.bzl", "diff_file_test")
+load("@rules_coreutils//coreutils/sha3sum:defs.bzl", "coreutils_sha3sum")
+
+coreutils_sha3sum(
+    name = "fixture",
+    srcs = ["fixture.txt"],
+)
+
+diff_file_test(
+    name = "diff",
+    size = "small",
+    a = ":fixture",
+    b = ":fixture.sha3sum",
+    # TODO: `sha3sum` defaults to binary on NT
+    target_compatible_with = [
+        "@toolchain_utils//toolchain/constraint/os:linux",
+    ],
+)

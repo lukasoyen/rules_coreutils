@@ -1,0 +1,16 @@
+exports_files(
+    [
+        "stdout.tmpl.sh",
+        "stdout.tmpl.bat",
+    ],
+    visibility = ["//visibility:public"],
+)
+
+alias(
+    name = "stdout",
+    actual = select({
+        "@toolchain_utils//toolchain/constraint/os:windows": "stdout.tmpl.bat",
+        "//conditions:default": "stdout.tmpl.sh",
+    }),
+    visibility = ["//visibility:public"],
+)
