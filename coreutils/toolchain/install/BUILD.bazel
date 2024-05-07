@@ -1,5 +1,6 @@
 load("@toolchain_utils//toolchain/test:defs.bzl", "toolchain_test")
 load("//coreutils/toolchain/coreutils:toolchains.bzl", coreutils = "toolchains")
+load("@ape//ape/toolchain:defs.bzl", ape = "ape_toolchain")
 
 toolchain_type(
     name = "type",
@@ -14,6 +15,12 @@ toolchain(
 
 coreutils(
     basename = "install",
+    toolchain_type = ":type",
+)
+
+ape(
+    name = "ape",
+    toolchain = "@ape//:install",
     toolchain_type = ":type",
 )
 

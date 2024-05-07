@@ -34,7 +34,7 @@ def implementation(ctx):
 
     ctx.actions.run(
         inputs = ctx.files.srcs,
-        tools = [toolchain.executable],
+        tools = [toolchain.run],
         executable = rendered,
         arguments = [args],
         outputs = [output],
