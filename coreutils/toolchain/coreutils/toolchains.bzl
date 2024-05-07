@@ -35,7 +35,7 @@ def toolchains(*, basename, toolchain_type, variable = None):
                 ],
                 toolchain = "coreutils-{}-{}-{}-info".format(cpu, os, libc),
                 toolchain_type = toolchain_type,
-            )
+            ),
         )
         for cpu, os, libc in (
             ("amd64", "linux", "gnu"),

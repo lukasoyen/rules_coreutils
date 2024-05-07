@@ -35,7 +35,7 @@ def toolchains(*, basename, toolchain_type, variable = None):
                 ],
                 toolchain = "busybox-{}-{}-info".format(cpu, os),
                 toolchain_type = toolchain_type,
-            )
+            ),
         )
         for cpu, os in (
             ("amd64", "linux"),
