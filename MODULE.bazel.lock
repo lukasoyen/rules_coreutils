@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 6,
-  "moduleFileHash": "73ac4aceb5793c8a072ffd1136bb47b25cf7977ca19e312dfe9f1c13b51e0232",
+  "moduleFileHash": "0ff5e0006972c66d2e37210b0e4de9af8cb8c8d8716b54ad9eda13d2e9334769",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build/"
@@ -2228,16 +2228,16 @@
         }
       ],
       "deps": {
-        "toolchain_utils": "toolchain_utils@1.0.0-beta.1",
-        "download_utils": "download_utils@1.0.0-beta.1",
+        "toolchain_utils": "toolchain_utils@1.0.0-beta.9",
+        "download_utils": "download_utils@1.0.0-beta.2",
         "bazel_tools": "bazel_tools@_",
         "local_config_platform": "local_config_platform@_"
       }
     },
-    "toolchain_utils@1.0.0-beta.1": {
+    "toolchain_utils@1.0.0-beta.9": {
       "name": "toolchain_utils",
-      "version": "1.0.0-beta.1",
-      "key": "toolchain_utils@1.0.0-beta.1",
+      "version": "1.0.0-beta.9",
+      "key": "toolchain_utils@1.0.0-beta.9",
       "repoName": "toolchain_utils",
       "executionPlatformsToRegister": [],
       "toolchainsToRegister": [],
@@ -2245,9 +2245,9 @@
         {
           "extensionBzlFile": "//:MODULE.bazel",
           "extensionName": "_repo_rules",
-          "usingModule": "toolchain_utils@1.0.0-beta.1",
+          "usingModule": "toolchain_utils@1.0.0-beta.9",
           "location": {
-            "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.1/MODULE.bazel",
+            "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.9/MODULE.bazel",
             "line": 0,
             "column": 0
           },
@@ -2264,7 +2264,7 @@
               },
               "devDependency": false,
               "location": {
-                "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.1/MODULE.bazel",
+                "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.9/MODULE.bazel",
                 "line": 15,
                 "column": 8
               }
@@ -2276,7 +2276,7 @@
               },
               "devDependency": false,
               "location": {
-                "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.1/MODULE.bazel",
+                "file": "https://bcr.bazel.build/modules/toolchain_utils/1.0.0-beta.9/MODULE.bazel",
                 "line": 21,
                 "column": 9
               }
@@ -2297,19 +2297,19 @@
         "ruleClassName": "http_archive",
         "attributes": {
           "urls": [
-            "https://gitlab.arm.com/bazel/toolchain_utils/-/releases/v1.0.0-beta.1/downloads/src.tar.gz"
+            "https://gitlab.arm.com/bazel/toolchain_utils/-/releases/v1.0.0-beta.9/downloads/src.tar.gz"
           ],
-          "integrity": "sha512-HLLFtjDIzM5Ir1n8Z/npX8Cpbah0K80n1SYmFASOIi5rjHm3AB4PfITmDLjhietfUhgYofq5EFR6uoigJ6gKCw==",
-          "strip_prefix": "toolchain_utils-v1.0.0-beta.1",
+          "integrity": "sha512-H48NSkoptDhNCzbWw/IRThAGL0z+iL6xP1Q+kw6uxsbT8CNXNyBcYuihQCpRuJC8tgBOXyOIXbSu7df6BRYz7w==",
+          "strip_prefix": "toolchain_utils-v1.0.0-beta.9",
           "remote_patches": {},
           "remote_patch_strip": 0
         }
       }
     },
-    "download_utils@1.0.0-beta.1": {
+    "download_utils@1.0.0-beta.2": {
       "name": "download_utils",
-      "version": "1.0.0-beta.1",
-      "key": "download_utils@1.0.0-beta.1",
+      "version": "1.0.0-beta.2",
+      "key": "download_utils@1.0.0-beta.2",
       "repoName": "download_utils",
       "executionPlatformsToRegister": [],
       "toolchainsToRegister": [],
@@ -2323,10 +2323,10 @@
         "ruleClassName": "http_archive",
         "attributes": {
           "urls": [
-            "https://gitlab.arm.com/bazel/download_utils/-/releases/v1.0.0-beta.1/downloads/src.tar.gz"
+            "https://gitlab.arm.com/bazel/download_utils/-/releases/v1.0.0-beta.2/downloads/src.tar.gz"
           ],
-          "integrity": "sha512-MGz3+3iDOc8wod5Qhc1uiQTM34QS64cVlSR4RSzCFV6yCRkrWZR555IuxHzOsvpths80rYe42C2JdwmXtKSFnw==",
-          "strip_prefix": "download_utils-v1.0.0-beta.1",
+          "integrity": "sha512-n7eahkJiCgZaF5gGrgBIxUq0qBRMlnvklYOiATGU+sXGGEPDG1C8N/sjtCUHVes8x5GFy8ZLjcaJWiebFf2D6g==",
+          "strip_prefix": "download_utils-v1.0.0-beta.2",
           "remote_patches": {},
           "remote_patch_strip": 0
         }
