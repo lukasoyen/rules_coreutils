@@ -1,0 +1,14 @@
+load("//diff/file/test:defs.bzl", "diff_file_test")
+load("@rules_coreutils//coreutils/dd:defs.bzl", dd = "coreutils_dd")
+
+dd(
+    name = "fixture",
+    src = "fixture.txt",
+)
+
+diff_file_test(
+    name = "diff",
+    size = "small",
+    a = ":fixture",
+    b = ":fixture.txt",
+)
