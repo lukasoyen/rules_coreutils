@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "f3b754142fd008a9c721ca2038c8095c8d6d51d19e15d34dc08b22433a4c1412"
+    "rules_coreutils": "3f857e2916fc4f2bb48f5f1312e00a583ee37f8ad156c23871a439275234e37d"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -138,6 +138,8 @@
             "which-coreutils": "which-coreutils",
             "resolved-arch": "resolved-arch",
             "which-arch": "which-arch",
+            "resolved-b2sum": "resolved-b2sum",
+            "which-b2sum": "which-b2sum",
             "resolved-base64": "resolved-base64",
             "which-base64": "which-base64",
             "resolved-basename": "resolved-basename",
@@ -518,6 +520,33 @@
               "attributeValues": {
                 "basename": "arch",
                 "name": "which-arch"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "b2sum",
+                "toolchain_type": "//coreutils/toolchain/b2sum:type",
+                "name": "resolved-b2sum"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "b2sum",
+                "name": "which-b2sum"
               },
               "devDependency": false,
               "location": {

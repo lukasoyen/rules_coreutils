@@ -96,6 +96,7 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
         "busybox",
         "coreutils",
         "arch",
+        "b2sum",
         "base64",
         "basename",
         "cat",
