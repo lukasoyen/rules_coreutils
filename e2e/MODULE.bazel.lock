@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "a1d9dcd9dbe83ccb2e476b20a88b95f20431477cbb12d2afd98fb72fe071ff92"
+    "rules_coreutils": "3b599b320381d7f5a3c0544eb4450ec3a145dcf87c9b8b8b66d3e32c299828d6"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -254,6 +254,8 @@
             "which-pinky": "which-pinky",
             "resolved-pr": "resolved-pr",
             "which-pr": "which-pr",
+            "resolved-printenv": "resolved-printenv",
+            "which-printenv": "which-printenv",
             "resolved-printf": "resolved-printf",
             "which-printf": "which-printf",
             "resolved-pwd": "resolved-pwd",
@@ -2132,6 +2134,33 @@
               "attributeValues": {
                 "basename": "pr",
                 "name": "which-pr"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "printenv",
+                "toolchain_type": "//coreutils/toolchain/printenv:type",
+                "name": "resolved-printenv"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "printenv",
+                "name": "which-printenv"
               },
               "devDependency": false,
               "location": {
