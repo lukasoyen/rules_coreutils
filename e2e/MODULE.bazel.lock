@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "bff5c981bcce7c6d584ad7ec5a462ceba11762d638201c7a86ff0f96d7a914dd"
+    "rules_coreutils": "5378e7ad8f74aa82c3f33ec53f9c18ee629e5c5c1c8b07beabec3160b49f09bd"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -206,6 +206,8 @@
             "which-hostname": "which-hostname",
             "resolved-hostid": "resolved-hostid",
             "which-hostid": "which-hostid",
+            "resolved-id": "resolved-id",
+            "which-id": "which-id",
             "resolved-install": "resolved-install",
             "which-install": "which-install",
             "resolved-link": "resolved-link",
@@ -1462,6 +1464,33 @@
               "attributeValues": {
                 "basename": "hostid",
                 "name": "which-hostid"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "id",
+                "toolchain_type": "//coreutils/toolchain/id:type",
+                "name": "resolved-id"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "id",
+                "name": "which-id"
               },
               "devDependency": false,
               "location": {
