@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 6,
-  "moduleFileHash": "36295b63a004d0bab321c9b84fa66cba46bc9c85e0474f24e6243e24211cbc91",
+  "moduleFileHash": "aa5f9c8387ff1905ef811c3854404e71e1d9c5418f68b2e0af795ea88b3c137a",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build/"
@@ -70,6 +70,8 @@
             "which-chmod": "which-chmod",
             "resolved-chown": "resolved-chown",
             "which-chown": "which-chown",
+            "resolved-chroot": "resolved-chroot",
+            "which-chroot": "which-chroot",
             "resolved-cp": "resolved-cp",
             "which-cp": "which-cp",
             "resolved-cut": "resolved-cut",
@@ -710,6 +712,33 @@
               "attributeValues": {
                 "basename": "chown",
                 "name": "which-chown"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "chroot",
+                "toolchain_type": "//coreutils/toolchain/chroot:type",
+                "name": "resolved-chroot"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "chroot",
+                "name": "which-chroot"
               },
               "devDependency": false,
               "location": {
