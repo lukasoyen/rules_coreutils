@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "8ff6817f55fb693cfb1baa1ba25297ca81d92b49cd5864145a94ba1965aa345a"
+    "rules_coreutils": "8b960318e312f8a1ec7562a488e0efe0261048ca60149397bafd66ec048f2dfc"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -242,6 +242,8 @@
             "which-nohup": "which-nohup",
             "resolved-nproc": "resolved-nproc",
             "which-nproc": "which-nproc",
+            "resolved-numfmt": "resolved-numfmt",
+            "which-numfmt": "which-numfmt",
             "resolved-od": "resolved-od",
             "which-od": "which-od",
             "resolved-paste": "resolved-paste",
@@ -1962,6 +1964,33 @@
               "attributeValues": {
                 "basename": "nproc",
                 "name": "which-nproc"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "numfmt",
+                "toolchain_type": "//coreutils/toolchain/numfmt:type",
+                "name": "resolved-numfmt"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "numfmt",
+                "name": "which-numfmt"
               },
               "devDependency": false,
               "location": {

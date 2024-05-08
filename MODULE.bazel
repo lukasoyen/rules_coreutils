@@ -148,6 +148,7 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
         "nl",
         "nohup",
         "nproc",
+        "numfmt",
         "od",
         "paste",
         "printf",
