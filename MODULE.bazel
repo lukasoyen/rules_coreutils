@@ -129,6 +129,7 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
         "fold",
         "head",
         "hostname",
+        "hostid",
         "install",
         "link",
         "ln",
