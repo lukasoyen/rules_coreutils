@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "8084bed2e8bf18d59756ae2543f9669f5a0bb803ffd12b6a6a646a180de8e923"
+    "rules_coreutils": "9b451e2165ccd89046a33939b937eafc12eb7335d403ba8966d6af378836e994"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -338,6 +338,8 @@
             "which-vdir": "which-vdir",
             "resolved-wc": "resolved-wc",
             "which-wc": "which-wc",
+            "resolved-who": "resolved-who",
+            "which-who": "which-who",
             "resolved-whoami": "resolved-whoami",
             "which-whoami": "which-whoami",
             "resolved-yes": "resolved-yes",
@@ -3292,6 +3294,33 @@
               "attributeValues": {
                 "basename": "wc",
                 "name": "which-wc"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "who",
+                "toolchain_type": "//coreutils/toolchain/who:type",
+                "name": "resolved-who"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "who",
+                "name": "which-who"
               },
               "devDependency": false,
               "location": {
