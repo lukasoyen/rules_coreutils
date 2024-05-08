@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "f5cd462a36712c1634f75bc0bc550d0a24f18b68a0cf6505c6f52cc647bd1985"
+    "rules_coreutils": "8ff6817f55fb693cfb1baa1ba25297ca81d92b49cd5864145a94ba1965aa345a"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -238,6 +238,8 @@
             "which-nice": "which-nice",
             "resolved-nl": "resolved-nl",
             "which-nl": "which-nl",
+            "resolved-nohup": "resolved-nohup",
+            "which-nohup": "which-nohup",
             "resolved-nproc": "resolved-nproc",
             "which-nproc": "which-nproc",
             "resolved-od": "resolved-od",
@@ -1906,6 +1908,33 @@
               "attributeValues": {
                 "basename": "nl",
                 "name": "which-nl"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "nohup",
+                "toolchain_type": "//coreutils/toolchain/nohup:type",
+                "name": "resolved-nohup"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "nohup",
+                "name": "which-nohup"
               },
               "devDependency": false,
               "location": {

@@ -146,6 +146,7 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
         "mv",
         "nice",
         "nl",
+        "nohup",
         "nproc",
         "od",
         "paste",
