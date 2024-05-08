@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 6,
-  "moduleFileHash": "3b599b320381d7f5a3c0544eb4450ec3a145dcf87c9b8b8b66d3e32c299828d6",
+  "moduleFileHash": "5017a956d426bc4b99ce1f02fda0952998c0283e4d122cd0bc80a35772981a77",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build/"
@@ -170,6 +170,8 @@
             "which-printenv": "which-printenv",
             "resolved-printf": "resolved-printf",
             "which-printf": "which-printf",
+            "resolved-ptx": "resolved-ptx",
+            "which-ptx": "which-ptx",
             "resolved-pwd": "resolved-pwd",
             "which-pwd": "which-pwd",
             "resolved-readlink": "resolved-readlink",
@@ -2100,6 +2102,33 @@
               "attributeValues": {
                 "basename": "printf",
                 "name": "which-printf"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "ptx",
+                "toolchain_type": "//coreutils/toolchain/ptx:type",
+                "name": "resolved-ptx"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "ptx",
+                "name": "which-ptx"
               },
               "devDependency": false,
               "location": {
