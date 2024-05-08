@@ -168,6 +168,7 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
         "sha224sum",
         "sha256sum",
         "sha3sum",
+        "sha384sum",
         "sha512sum",
         "shred",
         "shuf",

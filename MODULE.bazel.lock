@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 6,
-  "moduleFileHash": "b8c1ec71b5f5766112b43456e76f21ea223d356fe6a231b6571a03816eba7399",
+  "moduleFileHash": "d6ba1c7ac3b098fcbbd10bc9477c8a61f7d83b71af2c7256c3f3e982657fa2d6",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build/"
@@ -194,6 +194,8 @@
             "which-sha256sum": "which-sha256sum",
             "resolved-sha3sum": "resolved-sha3sum",
             "which-sha3sum": "which-sha3sum",
+            "resolved-sha384sum": "resolved-sha384sum",
+            "which-sha384sum": "which-sha384sum",
             "resolved-sha512sum": "resolved-sha512sum",
             "which-sha512sum": "which-sha512sum",
             "resolved-shred": "resolved-shred",
@@ -2430,6 +2432,33 @@
               "attributeValues": {
                 "basename": "sha3sum",
                 "name": "which-sha3sum"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "sha384sum",
+                "toolchain_type": "//coreutils/toolchain/sha384sum:type",
+                "name": "resolved-sha384sum"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "sha384sum",
+                "name": "which-sha384sum"
               },
               "devDependency": false,
               "location": {
