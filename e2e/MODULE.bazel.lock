@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "43bff2ed0cb52050671305a4afbf221dc01c1d33c26107a607ce0c210a5c872a"
+    "rules_coreutils": "f221b41751ba67df1b67860d9a423e80e37dc8e03a2b7df4ff3ecc1d4fa0bb61"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -176,6 +176,8 @@
             "which-dd": "which-dd",
             "resolved-df": "resolved-df",
             "which-df": "which-df",
+            "resolved-dir": "resolved-dir",
+            "which-dir": "which-dir",
             "resolved-dirname": "resolved-dirname",
             "which-dirname": "which-dirname",
             "resolved-du": "resolved-du",
@@ -1049,6 +1051,33 @@
               "attributeValues": {
                 "basename": "df",
                 "name": "which-df"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "dir",
+                "toolchain_type": "//coreutils/toolchain/dir:type",
+                "name": "resolved-dir"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "dir",
+                "name": "which-dir"
               },
               "devDependency": false,
               "location": {
