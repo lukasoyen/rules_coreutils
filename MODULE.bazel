@@ -108,6 +108,7 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
         "chown",
         "chroot",
         "cksum",
+        "comm",
         "cp",
         "cut",
         "date",
