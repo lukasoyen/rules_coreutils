@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "e43723a2b17a41f802f659d66d840a68aa26af661fee65c4b18278cea4d5d7cb"
+    "rules_coreutils": "b9a20a74cc6fdf82e77cfcd4dff214e076932097b778962caeeb01d86cebef0c"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -300,6 +300,8 @@
             "which-stat": "which-stat",
             "resolved-stdbuf": "resolved-stdbuf",
             "which-stdbuf": "which-stdbuf",
+            "resolved-stty": "resolved-stty",
+            "which-stty": "which-stty",
             "resolved-sync": "resolved-sync",
             "which-sync": "which-sync",
             "resolved-tac": "resolved-tac",
@@ -2769,6 +2771,33 @@
               "attributeValues": {
                 "basename": "stdbuf",
                 "name": "which-stdbuf"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "stty",
+                "toolchain_type": "//coreutils/toolchain/stty:type",
+                "name": "resolved-stty"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "stty",
+                "name": "which-stty"
               },
               "devDependency": false,
               "location": {
