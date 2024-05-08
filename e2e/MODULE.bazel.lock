@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "a98130cb5734601e3f472e877ec4c91a97d1b6cfeeb7a4fd00ff9f9bb4e9b942"
+    "rules_coreutils": "ac650cfcf82c669ce6132f9b3c3f65fcfb400212dcbf252bcd64c20645cdd661"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -226,6 +226,8 @@
             "which-mkdir": "which-mkdir",
             "resolved-mkfifo": "resolved-mkfifo",
             "which-mkfifo": "which-mkfifo",
+            "resolved-mknod": "resolved-mknod",
+            "which-mknod": "which-mknod",
             "resolved-mktemp": "resolved-mktemp",
             "which-mktemp": "which-mktemp",
             "resolved-more": "resolved-more",
@@ -1740,6 +1742,33 @@
               "attributeValues": {
                 "basename": "mkfifo",
                 "name": "which-mkfifo"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "mknod",
+                "toolchain_type": "//coreutils/toolchain/mknod:type",
+                "name": "resolved-mknod"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "mknod",
+                "name": "which-mknod"
               },
               "devDependency": false,
               "location": {
