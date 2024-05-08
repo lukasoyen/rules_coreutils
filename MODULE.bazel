@@ -102,6 +102,7 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
         "basename",
         "basenc",
         "cat",
+        "chcon",
         "chmod",
         "chown",
         "cp",
