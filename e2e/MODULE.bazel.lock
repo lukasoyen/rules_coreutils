@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "48a9c8098497356d7e4741d2208d13a1f8e86a71833563930c70734e5daa50c9"
+    "rules_coreutils": "a98130cb5734601e3f472e877ec4c91a97d1b6cfeeb7a4fd00ff9f9bb4e9b942"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -224,6 +224,8 @@
             "which-md5sum": "which-md5sum",
             "resolved-mkdir": "resolved-mkdir",
             "which-mkdir": "which-mkdir",
+            "resolved-mkfifo": "resolved-mkfifo",
+            "which-mkfifo": "which-mkfifo",
             "resolved-mktemp": "resolved-mktemp",
             "which-mktemp": "which-mktemp",
             "resolved-more": "resolved-more",
@@ -1711,6 +1713,33 @@
               "attributeValues": {
                 "basename": "mkdir",
                 "name": "which-mkdir"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "mkfifo",
+                "toolchain_type": "//coreutils/toolchain/mkfifo:type",
+                "name": "resolved-mkfifo"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "mkfifo",
+                "name": "which-mkfifo"
               },
               "devDependency": false,
               "location": {
