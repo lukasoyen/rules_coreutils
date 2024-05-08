@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "5378e7ad8f74aa82c3f33ec53f9c18ee629e5c5c1c8b07beabec3160b49f09bd"
+    "rules_coreutils": "86fab91a6d6d9eb55f3bb8c105d1f796459105c5285b03a8961395e007a18457"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -210,6 +210,8 @@
             "which-id": "which-id",
             "resolved-install": "resolved-install",
             "which-install": "which-install",
+            "resolved-join": "resolved-join",
+            "which-join": "which-join",
             "resolved-link": "resolved-link",
             "which-link": "which-link",
             "resolved-ln": "resolved-ln",
@@ -1518,6 +1520,33 @@
               "attributeValues": {
                 "basename": "install",
                 "name": "which-install"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "join",
+                "toolchain_type": "//coreutils/toolchain/join:type",
+                "name": "resolved-join"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "join",
+                "name": "which-join"
               },
               "devDependency": false,
               "location": {
