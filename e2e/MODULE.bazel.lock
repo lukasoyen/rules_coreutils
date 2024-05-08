@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "d6ba1c7ac3b098fcbbd10bc9477c8a61f7d83b71af2c7256c3f3e982657fa2d6"
+    "rules_coreutils": "cb4044e567a06c4af096556d29481008073379d04ae396ae79ba8f2f8a3a161a"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -294,6 +294,8 @@
             "which-sleep": "which-sleep",
             "resolved-sort": "resolved-sort",
             "which-sort": "which-sort",
+            "resolved-stat": "resolved-stat",
+            "which-stat": "which-stat",
             "resolved-sync": "resolved-sync",
             "which-sync": "which-sync",
             "resolved-tac": "resolved-tac",
@@ -2682,6 +2684,33 @@
               "attributeValues": {
                 "basename": "sort",
                 "name": "which-sort"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "stat",
+                "toolchain_type": "//coreutils/toolchain/stat:type",
+                "name": "resolved-stat"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "stat",
+                "name": "which-stat"
               },
               "devDependency": false,
               "location": {
