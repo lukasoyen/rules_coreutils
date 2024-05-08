@@ -178,6 +178,7 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
         "stat",
         "stdbuf",
         "stty",
+        "sum",
         "sync",
         "tac",
         "tail",

@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 6,
-  "moduleFileHash": "b9a20a74cc6fdf82e77cfcd4dff214e076932097b778962caeeb01d86cebef0c",
+  "moduleFileHash": "db95590ac760f508a33f9eb9385db7c700e1987ed181c4fbe1305754c3968083",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build/"
@@ -214,6 +214,8 @@
             "which-stdbuf": "which-stdbuf",
             "resolved-stty": "resolved-stty",
             "which-stty": "which-stty",
+            "resolved-sum": "resolved-sum",
+            "which-sum": "which-sum",
             "resolved-sync": "resolved-sync",
             "which-sync": "which-sync",
             "resolved-tac": "resolved-tac",
@@ -2710,6 +2712,33 @@
               "attributeValues": {
                 "basename": "stty",
                 "name": "which-stty"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "sum",
+                "toolchain_type": "//coreutils/toolchain/sum:type",
+                "name": "resolved-sum"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "sum",
+                "name": "which-sum"
               },
               "devDependency": false,
               "location": {
