@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 6,
-  "moduleFileHash": "26ae9f99838e064a9f25171ffc0cbd9144fe1062a08af2881b592337661cb927",
+  "moduleFileHash": "8084bed2e8bf18d59756ae2543f9669f5a0bb803ffd12b6a6a646a180de8e923",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build/"
@@ -246,6 +246,8 @@
             "which-unlink": "which-unlink",
             "resolved-users": "resolved-users",
             "which-users": "which-users",
+            "resolved-vdir": "resolved-vdir",
+            "which-vdir": "which-vdir",
             "resolved-wc": "resolved-wc",
             "which-wc": "which-wc",
             "resolved-whoami": "resolved-whoami",
@@ -3148,6 +3150,33 @@
               "attributeValues": {
                 "basename": "users",
                 "name": "which-users"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "vdir",
+                "toolchain_type": "//coreutils/toolchain/vdir:type",
+                "name": "resolved-vdir"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "vdir",
+                "name": "which-vdir"
               },
               "devDependency": false,
               "location": {
