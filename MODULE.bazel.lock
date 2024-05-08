@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 6,
-  "moduleFileHash": "86fab91a6d6d9eb55f3bb8c105d1f796459105c5285b03a8961395e007a18457",
+  "moduleFileHash": "48a9c8098497356d7e4741d2208d13a1f8e86a71833563930c70734e5daa50c9",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build/"
@@ -128,6 +128,8 @@
             "which-link": "which-link",
             "resolved-ln": "resolved-ln",
             "which-ln": "which-ln",
+            "resolved-logname": "resolved-logname",
+            "which-logname": "which-logname",
             "resolved-ls": "resolved-ls",
             "which-ls": "which-ls",
             "resolved-md5sum": "resolved-md5sum",
@@ -1513,6 +1515,33 @@
               "attributeValues": {
                 "basename": "ln",
                 "name": "which-ln"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "logname",
+                "toolchain_type": "//coreutils/toolchain/logname:type",
+                "name": "resolved-logname"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "logname",
+                "name": "which-logname"
               },
               "devDependency": false,
               "location": {
