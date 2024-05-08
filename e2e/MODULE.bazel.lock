@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "0730f0b5236d3189e61564b7225951774ebed9fbee471beca7e8280355b24d5e"
+    "rules_coreutils": "26ae9f99838e064a9f25171ffc0cbd9144fe1062a08af2881b592337661cb927"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -332,6 +332,8 @@
             "which-uniq": "which-uniq",
             "resolved-unlink": "resolved-unlink",
             "which-unlink": "which-unlink",
+            "resolved-users": "resolved-users",
+            "which-users": "which-users",
             "resolved-wc": "resolved-wc",
             "which-wc": "which-wc",
             "resolved-whoami": "resolved-whoami",
@@ -3207,6 +3209,33 @@
               "attributeValues": {
                 "basename": "unlink",
                 "name": "which-unlink"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "users",
+                "toolchain_type": "//coreutils/toolchain/users:type",
+                "name": "resolved-users"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "users",
+                "name": "which-users"
               },
               "devDependency": false,
               "location": {
