@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "5017a956d426bc4b99ce1f02fda0952998c0283e4d122cd0bc80a35772981a77"
+    "rules_coreutils": "55cc2585c475f825183db2e307566fc74c6e9b498e06d128b18dcdb58226dd2d"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -270,6 +270,8 @@
             "which-rm": "which-rm",
             "resolved-rmdir": "resolved-rmdir",
             "which-rmdir": "which-rmdir",
+            "resolved-runcon": "resolved-runcon",
+            "which-runcon": "which-runcon",
             "resolved-seq": "resolved-seq",
             "which-seq": "which-seq",
             "resolved-sha1sum": "resolved-sha1sum",
@@ -2352,6 +2354,33 @@
               "attributeValues": {
                 "basename": "rmdir",
                 "name": "which-rmdir"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "runcon",
+                "toolchain_type": "//coreutils/toolchain/runcon:type",
+                "name": "resolved-runcon"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "runcon",
+                "name": "which-runcon"
               },
               "devDependency": false,
               "location": {

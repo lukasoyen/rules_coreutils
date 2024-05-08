@@ -162,6 +162,7 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
         "realpath",
         "rm",
         "rmdir",
+        "runcon",
         "seq",
         "sha1sum",
         "sha256sum",
