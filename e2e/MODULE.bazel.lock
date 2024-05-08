@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "db95590ac760f508a33f9eb9385db7c700e1987ed181c4fbe1305754c3968083"
+    "rules_coreutils": "0730f0b5236d3189e61564b7225951774ebed9fbee471beca7e8280355b24d5e"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -314,6 +314,8 @@
             "which-tee": "which-tee",
             "resolved-test": "resolved-test",
             "which-test": "which-test",
+            "resolved-timeout": "resolved-timeout",
+            "which-timeout": "which-timeout",
             "resolved-touch": "resolved-touch",
             "which-touch": "which-touch",
             "resolved-tr": "resolved-tr",
@@ -2962,6 +2964,33 @@
               "attributeValues": {
                 "basename": "test",
                 "name": "which-test"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "timeout",
+                "toolchain_type": "//coreutils/toolchain/timeout:type",
+                "name": "resolved-timeout"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "timeout",
+                "name": "which-timeout"
               },
               "devDependency": false,
               "location": {
