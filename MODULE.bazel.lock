@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 6,
-  "moduleFileHash": "55cc2585c475f825183db2e307566fc74c6e9b498e06d128b18dcdb58226dd2d",
+  "moduleFileHash": "b8c1ec71b5f5766112b43456e76f21ea223d356fe6a231b6571a03816eba7399",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build/"
@@ -188,6 +188,8 @@
             "which-seq": "which-seq",
             "resolved-sha1sum": "resolved-sha1sum",
             "which-sha1sum": "which-sha1sum",
+            "resolved-sha224sum": "resolved-sha224sum",
+            "which-sha224sum": "which-sha224sum",
             "resolved-sha256sum": "resolved-sha256sum",
             "which-sha256sum": "which-sha256sum",
             "resolved-sha3sum": "resolved-sha3sum",
@@ -2347,6 +2349,33 @@
               "attributeValues": {
                 "basename": "sha1sum",
                 "name": "which-sha1sum"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "sha224sum",
+                "toolchain_type": "//coreutils/toolchain/sha224sum:type",
+                "name": "resolved-sha224sum"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "sha224sum",
+                "name": "which-sha224sum"
               },
               "devDependency": false,
               "location": {

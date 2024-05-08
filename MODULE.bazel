@@ -165,6 +165,7 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
         "runcon",
         "seq",
         "sha1sum",
+        "sha224sum",
         "sha256sum",
         "sha3sum",
         "sha512sum",
