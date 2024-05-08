@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "3f857e2916fc4f2bb48f5f1312e00a583ee37f8ad156c23871a439275234e37d"
+    "rules_coreutils": "f93612f861a4e1d8ff29aee2539a4b975c61a8bea7c6527b514c6d7f1f71bd06"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -140,6 +140,8 @@
             "which-arch": "which-arch",
             "resolved-b2sum": "resolved-b2sum",
             "which-b2sum": "which-b2sum",
+            "resolved-base32": "resolved-base32",
+            "which-base32": "which-base32",
             "resolved-base64": "resolved-base64",
             "which-base64": "which-base64",
             "resolved-basename": "resolved-basename",
@@ -547,6 +549,33 @@
               "attributeValues": {
                 "basename": "b2sum",
                 "name": "which-b2sum"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "base32",
+                "toolchain_type": "//coreutils/toolchain/base32:type",
+                "name": "resolved-base32"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "base32",
+                "name": "which-base32"
               },
               "devDependency": false,
               "location": {
