@@ -125,6 +125,7 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
         "expr",
         "factor",
         "false",
+        "fmt",
         "fold",
         "head",
         "hostname",
