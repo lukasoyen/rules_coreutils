@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "b9da301eedfa3a7459a40b961d45d635de2f772b07f47c03c87b4feab09468b7"
+    "rules_coreutils": "736115fd77b51d5b32c752e90f290d4dd46926c4d890974f925ef445ab8ff44f"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -250,6 +250,8 @@
             "which-paste": "which-paste",
             "resolved-pathchk": "resolved-pathchk",
             "which-pathchk": "which-pathchk",
+            "resolved-pinky": "resolved-pinky",
+            "which-pinky": "which-pinky",
             "resolved-printf": "resolved-printf",
             "which-printf": "which-printf",
             "resolved-pwd": "resolved-pwd",
@@ -2074,6 +2076,33 @@
               "attributeValues": {
                 "basename": "pathchk",
                 "name": "which-pathchk"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "pinky",
+                "toolchain_type": "//coreutils/toolchain/pinky:type",
+                "name": "resolved-pinky"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "pinky",
+                "name": "which-pinky"
               },
               "devDependency": false,
               "location": {
