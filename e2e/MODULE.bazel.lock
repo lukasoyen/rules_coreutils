@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "2837b066913159dc952160a1f5991231886af5251a252dcfc292a8aae25cc134"
+    "rules_coreutils": "e43723a2b17a41f802f659d66d840a68aa26af661fee65c4b18278cea4d5d7cb"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -298,6 +298,8 @@
             "which-split": "which-split",
             "resolved-stat": "resolved-stat",
             "which-stat": "which-stat",
+            "resolved-stdbuf": "resolved-stdbuf",
+            "which-stdbuf": "which-stdbuf",
             "resolved-sync": "resolved-sync",
             "which-sync": "which-sync",
             "resolved-tac": "resolved-tac",
@@ -2740,6 +2742,33 @@
               "attributeValues": {
                 "basename": "stat",
                 "name": "which-stat"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "stdbuf",
+                "toolchain_type": "//coreutils/toolchain/stdbuf:type",
+                "name": "resolved-stdbuf"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "stdbuf",
+                "name": "which-stdbuf"
               },
               "devDependency": false,
               "location": {

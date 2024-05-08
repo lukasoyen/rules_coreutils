@@ -176,6 +176,7 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
         "sort",
         "split",
         "stat",
+        "stdbuf",
         "sync",
         "tac",
         "tail",
