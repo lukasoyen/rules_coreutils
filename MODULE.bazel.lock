@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 6,
-  "moduleFileHash": "25e437ab70ad8efc874dae2c48e00f7a70e6996f69b1f4c2962800786cab22c6",
+  "moduleFileHash": "36295b63a004d0bab321c9b84fa66cba46bc9c85e0474f24e6243e24211cbc91",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build/"
@@ -64,6 +64,8 @@
             "which-cat": "which-cat",
             "resolved-chcon": "resolved-chcon",
             "which-chcon": "which-chcon",
+            "resolved-chgrp": "resolved-chgrp",
+            "which-chgrp": "which-chgrp",
             "resolved-chmod": "resolved-chmod",
             "which-chmod": "which-chmod",
             "resolved-chown": "resolved-chown",
@@ -627,6 +629,33 @@
               "attributeValues": {
                 "basename": "chcon",
                 "name": "which-chcon"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "chgrp",
+                "toolchain_type": "//coreutils/toolchain/chgrp:type",
+                "name": "resolved-chgrp"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "chgrp",
+                "name": "which-chgrp"
               },
               "devDependency": false,
               "location": {
