@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "b1db73f9f7f2fe2b39380714a338fee0ee515552c03df967f08544613dff7553"
+    "rules_coreutils": "43bff2ed0cb52050671305a4afbf221dc01c1d33c26107a607ce0c210a5c872a"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -166,6 +166,8 @@
             "which-comm": "which-comm",
             "resolved-cp": "resolved-cp",
             "which-cp": "which-cp",
+            "resolved-csplit": "resolved-csplit",
+            "which-csplit": "which-csplit",
             "resolved-cut": "resolved-cut",
             "which-cut": "which-cut",
             "resolved-date": "resolved-date",
@@ -912,6 +914,33 @@
               "attributeValues": {
                 "basename": "cp",
                 "name": "which-cp"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "csplit",
+                "toolchain_type": "//coreutils/toolchain/csplit:type",
+                "name": "resolved-csplit"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "csplit",
+                "name": "which-csplit"
               },
               "devDependency": false,
               "location": {
