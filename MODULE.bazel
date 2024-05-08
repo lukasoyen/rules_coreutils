@@ -151,6 +151,7 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
         "numfmt",
         "od",
         "paste",
+        "pathchk",
         "printf",
         "pwd",
         "readlink",

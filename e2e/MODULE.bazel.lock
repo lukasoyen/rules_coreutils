@@ -14,7 +14,7 @@
   },
   "localOverrideHashes": {
     "bazel_tools": "1ae69322ac3823527337acf02016e8ee95813d8d356f47060255b8956fa642f0",
-    "rules_coreutils": "8b960318e312f8a1ec7562a488e0efe0261048ca60149397bafd66ec048f2dfc"
+    "rules_coreutils": "b9da301eedfa3a7459a40b961d45d635de2f772b07f47c03c87b4feab09468b7"
   },
   "moduleDepGraph": {
     "<root>": {
@@ -248,6 +248,8 @@
             "which-od": "which-od",
             "resolved-paste": "resolved-paste",
             "which-paste": "which-paste",
+            "resolved-pathchk": "resolved-pathchk",
+            "which-pathchk": "which-pathchk",
             "resolved-printf": "resolved-printf",
             "which-printf": "which-printf",
             "resolved-pwd": "resolved-pwd",
@@ -2045,6 +2047,33 @@
               "attributeValues": {
                 "basename": "paste",
                 "name": "which-paste"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "pathchk",
+                "toolchain_type": "//coreutils/toolchain/pathchk:type",
+                "name": "resolved-pathchk"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@rules_coreutils~//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "pathchk",
+                "name": "which-pathchk"
               },
               "devDependency": false,
               "location": {
