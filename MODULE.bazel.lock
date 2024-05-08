@@ -1,6 +1,6 @@
 {
   "lockFileVersion": 6,
-  "moduleFileHash": "aa5f9c8387ff1905ef811c3854404e71e1d9c5418f68b2e0af795ea88b3c137a",
+  "moduleFileHash": "8dd1c766b60fe075e550160efca7bac732c22a000ae04c4e8857c32da6d448e8",
   "flags": {
     "cmdRegistries": [
       "https://bcr.bazel.build/"
@@ -72,6 +72,8 @@
             "which-chown": "which-chown",
             "resolved-chroot": "resolved-chroot",
             "which-chroot": "which-chroot",
+            "resolved-cksum": "resolved-cksum",
+            "which-cksum": "which-cksum",
             "resolved-cp": "resolved-cp",
             "which-cp": "which-cp",
             "resolved-cut": "resolved-cut",
@@ -739,6 +741,33 @@
               "attributeValues": {
                 "basename": "chroot",
                 "name": "which-chroot"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 90,
+                "column": 14
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/resolved:defs.bzl%toolchain_resolved",
+              "attributeValues": {
+                "basename": "cksum",
+                "toolchain_type": "//coreutils/toolchain/cksum:type",
+                "name": "resolved-cksum"
+              },
+              "devDependency": false,
+              "location": {
+                "file": "@@//:MODULE.bazel",
+                "line": 85,
+                "column": 17
+              }
+            },
+            {
+              "tagName": "@toolchain_utils//toolchain/local/which:defs.bzl%toolchain_local_which",
+              "attributeValues": {
+                "basename": "cksum",
+                "name": "which-cksum"
               },
               "devDependency": false,
               "location": {
