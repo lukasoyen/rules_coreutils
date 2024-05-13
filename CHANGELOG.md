@@ -1,3 +1,50 @@
+# [1.0.0-beta.2](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-beta.1...v1.0.0-beta.2) (2024-05-13)
+
+### Bug Fixes
+
+- bump to `coreutils@0.0.26` ([822a720](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/822a720e1c122e984a45cdc7aea3b09067608bd7))
+
+### Features
+
+- add `b2sum` toolchain ([602415d](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/602415ddc89bdf5db8366bc406ace9b6fdd74337))
+- add `base32` toolchain ([9d81d4d](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/9d81d4df74b36735f6251b8018f9ad9d84b22057))
+- add `basenc` toolchain ([62f2278](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/62f22782e627c011cf8b84aa7093c77d9a3441f1))
+- add `chcon` toolchain ([e17569c](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/e17569cdc7bb08e95f3a0c83794b5781c7b4a74a))
+- add `chgrp` toolchain ([2c90e89](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/2c90e890381b6731a60679e472c24a121d68a629))
+- add `chroot` toolchain ([69dc169](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/69dc169b170d823fad71b18247d0a6bbef73ed15))
+- add `cksum` toolchain ([98acf46](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/98acf4694189dbe0a30a06adebcb5c1c4c0325df))
+- add `comm` toolchain ([5c7cf53](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/5c7cf5331e2d4b208732aab92e2b276e5c98d373))
+- add `csplit` toolchain ([5e8b224](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/5e8b22454f7ec2d9629f7f0cd45e9dd61054eda4))
+- add `dir` toolchain ([9174d63](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/9174d63e2aedda3d9fc118f6a6093e4e43011c8e))
+- add `dircolors` toolchain ([9e27a42](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/9e27a425798c9b8411d24a5a9677a1d53b3b4f7c))
+- add `fmt` toolchain ([0d327bd](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/0d327bd76aff75565ad8086208489479d217f36b))
+- add `hostid` toolchain ([834db41](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/834db4197e0c85f2cd0eeee463f2eafd2df55251))
+- add `id` toolchain ([fce3990](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/fce3990ca2fc6b66669f7b86e86d8c6032416520))
+- add `join` toolchain ([9bd3add](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/9bd3addf5f8133fa1c9d15603bfe14a7f093ff6a))
+- add `logname` toolchain ([4251294](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/42512944b0dbfc55f6fd71e6cfeeedde451f8596))
+- add `mkfifo` toolchain ([df6afd6](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/df6afd6e0e5a97d4b3abc5dd5a5a56d44206a367))
+- add `mknod` toolchain ([5e0058e](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/5e0058e3ce48585adb49bb79771e9ff5a7e96470))
+- add `nice` toolchain ([22d83b5](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/22d83b513fe93021f540a9481c944d460e957628))
+- add `nohup` toolchain ([9d2035a](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/9d2035a0edd98a9303314707e9d82f54d798c187))
+- add `numfmt` toolchain ([d6c12e3](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/d6c12e3a8efd566ddbe64d326f9eefbdbaf98df5))
+- add `pathchk` toolchain ([732fca6](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/732fca6eb30413e3e0e2b82a2805be09a60def90))
+- add `pinky` toolchain ([3790b52](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/3790b521750237ef4bb65253fd5f15a9ff5269ce))
+- add `pr` toolchain ([41bd1b5](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/41bd1b59b7d4f5bf8f991ff65bf4b64d09605809))
+- add `printenv` toolchain ([52dc197](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/52dc197999dad4183a652c1ac05dbda88421c112))
+- add `ptx` toolchain ([4c73a82](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/4c73a82b9ac5bc857ad29545e871946bdfc95bb3))
+- add `runcon` toolchain ([57bbd0b](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/57bbd0b7edae2e095d6a8c631d44a0e356e97aec))
+- add `sha224sum` toolchain ([caae771](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/caae7713df8c6b98e7ee792fb4d83d351154fcac))
+- add `sha384sum` toolchain ([0de7d3b](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/0de7d3b23525b4acae7835c3d13593b9f665b5fa))
+- add `split` toolchain ([31c944d](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/31c944d1d3eaa25ee38b953f9245ae94026030df))
+- add `stat` toolchain ([6b50e66](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/6b50e66e0e93e7d54ed5212fd7e78565fc31cb11))
+- add `stdbuf` toolchain ([90eb48a](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/90eb48a9ef8e332b53a813a4d8248d6c16f446b2))
+- add `stty` toolchain ([2a7831a](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/2a7831a738887818d82cdbad3e0b0340d532c2c7))
+- add `sum` toolchain ([20985db](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/20985db7526d9b5ee9627707492c34a417c372a2))
+- add `timeout` toolchain ([4fb4ebc](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/4fb4ebc984854621625246ddd1c8e27b92a690c3))
+- add `users` toolchain ([c276d1a](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/c276d1a94e8967960d6407d0cc168ad01aa665c1))
+- add `vdir` toolchain ([abd8ed7](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/abd8ed7e5254d26fbacde8ed29eec3f62be1f0fb))
+- add `who` toolchain ([a293fff](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/a293fffb5f9352a869f98b9ec7d119e8f3538994))
+
 # 1.0.0-beta.1 (2024-05-07)
 
 ### Bug Fixes
