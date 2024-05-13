@@ -1,6 +1,7 @@
 load("@toolchain_utils//toolchain/test:defs.bzl", "toolchain_test")
 load("//coreutils/toolchain/busybox:toolchains.bzl", busybox = "toolchains")
 load("//coreutils/toolchain/coreutils:toolchains.bzl", coreutils = "toolchains")
+load("@ape//ape/toolchain:defs.bzl", ape = "ape_toolchain")
 
 toolchain_type(
     name = "type",
@@ -20,6 +21,12 @@ coreutils(
 
 busybox(
     basename = "dirname",
+    toolchain_type = ":type",
+)
+
+ape(
+    name = "ape",
+    toolchain = "@ape//:dirname",
     toolchain_type = ":type",
 )
 

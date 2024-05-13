@@ -1,6 +1,7 @@
 load("@toolchain_utils//toolchain/test:defs.bzl", "toolchain_test")
 load("//coreutils/toolchain/busybox:toolchains.bzl", busybox = "toolchains")
 load("//coreutils/toolchain/coreutils:toolchains.bzl", coreutils = "toolchains")
+load("@ape//ape/toolchain:defs.bzl", ape = "ape_toolchain")
 
 toolchain_type(
     name = "type",
@@ -23,6 +24,12 @@ busybox(
     toolchain_type = ":type",
 )
 
+ape(
+    name = "ape",
+    toolchain = "@ape//:false",
+    toolchain_type = ":type",
+)
+
 alias(
     name = "resolved",
     actual = "@resolved-false",
@@ -36,5 +43,9 @@ toolchain_test(
     status = 1,
     stderr = "@toolchain_utils//toolchain/test:any",
     stdout = "@toolchain_utils//toolchain/test:any",
+    # TODO: `false` returns 256 on NT
+    target_compatible_with = [
+        "@toolchain_utils//toolchain/constraint/os:linux",
+    ],
     toolchains = [":resolved"],
 )

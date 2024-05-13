@@ -1,0 +1,46 @@
+load("@toolchain_utils//toolchain/test:defs.bzl", "toolchain_test")
+load("//coreutils/toolchain/busybox:toolchains.bzl", busybox = "toolchains")
+load("//coreutils/toolchain/coreutils:toolchains.bzl", coreutils = "toolchains")
+load("@ape//ape/toolchain:defs.bzl", ape = "ape_toolchain")
+
+toolchain_type(
+    name = "type",
+    visibility = ["//visibility:public"],
+)
+
+toolchain(
+    name = "local",
+    toolchain = "@which-timeout",
+    toolchain_type = ":type",
+)
+
+coreutils(
+    basename = "timeout",
+    toolchain_type = ":type",
+)
+
+busybox(
+    basename = "timeout",
+    toolchain_type = ":type",
+)
+
+ape(
+    name = "ape",
+    toolchain = "@ape//:timeout",
+    toolchain_type = ":type",
+)
+
+alias(
+    name = "resolved",
+    actual = "@resolved-timeout",
+    visibility = ["//visibility:public"],
+)
+
+toolchain_test(
+    name = "test",
+    size = "small",
+    args = ["--help"],
+    stderr = "@toolchain_utils//toolchain/test:any",
+    stdout = "@toolchain_utils//toolchain/test:any",
+    toolchains = [":resolved"],
+)

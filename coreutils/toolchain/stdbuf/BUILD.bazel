@@ -1,0 +1,33 @@
+load("@toolchain_utils//toolchain/test:defs.bzl", "toolchain_test")
+load("//coreutils/toolchain/coreutils:toolchains.bzl", coreutils = "toolchains")
+
+toolchain_type(
+    name = "type",
+    visibility = ["//visibility:public"],
+)
+
+toolchain(
+    name = "local",
+    toolchain = "@which-stdbuf",
+    toolchain_type = ":type",
+)
+
+coreutils(
+    basename = "stdbuf",
+    toolchain_type = ":type",
+)
+
+alias(
+    name = "resolved",
+    actual = "@resolved-stdbuf",
+    visibility = ["//visibility:public"],
+)
+
+toolchain_test(
+    name = "test",
+    size = "small",
+    args = ["--help"],
+    stderr = "@toolchain_utils//toolchain/test:any",
+    stdout = "@toolchain_utils//toolchain/test:any",
+    toolchains = [":resolved"],
+)
