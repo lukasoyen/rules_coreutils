@@ -38,8 +38,8 @@ def toolchains(*, basename, toolchain_type, variable = None):
             ),
         )
         for cpu, os, libc in (
-            ("amd64", "linux", "gnu"),
-            ("arm64", "linux", "gnu"),
+            ("amd64", "linux", "musl"),
+            ("arm64", "linux", "musl"),
             ("amd64", "windows", "msvc"),
             ("amd64", "macos", "darwin"),
             ("arm64", "macos", "darwin"),
