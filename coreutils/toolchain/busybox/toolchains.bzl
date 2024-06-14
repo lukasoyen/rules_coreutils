@@ -13,19 +13,13 @@ def toolchains(*, basename, toolchain_type, variable = None):
                 name = "busybox-{}-{}-tool".format(cpu, os),
                 target = "@busybox-{}-{}//:busybox".format(cpu, os),
                 basename = basename,
-                target_compatible_with = [
-                    "@toolchain_utils//toolchain/constraint/cpu:{}".format(cpu),
-                    "@toolchain_utils//toolchain/constraint/os:{}".format(os),
-                ],
+                tags = ["manual"],
             ),
             toolchain_info(
                 name = "busybox-{}-{}-info".format(cpu, os),
                 target = ":busybox-{}-{}-tool".format(cpu, os),
                 variable = variable,
-                target_compatible_with = [
-                    "@toolchain_utils//toolchain/constraint/cpu:{}".format(cpu),
-                    "@toolchain_utils//toolchain/constraint/os:{}".format(os),
-                ],
+                tags = ["manual"],
             ),
             native.toolchain(
                 name = "busybox-{}-{}".format(cpu, os),
