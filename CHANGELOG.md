@@ -1,3 +1,9 @@
+# [1.0.0-beta.3](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-beta.2...v1.0.0-beta.3) (2024-06-14)
+
+### Bug Fixes
+
+- switch to statically linked `coreutils-*-linux-musl` ([152de25](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/152de25d776b6bdd808be77aaba6a2d7a7948f3b))
+
 # [1.0.0-beta.2](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-beta.1...v1.0.0-beta.2) (2024-05-13)
 
 ### Bug Fixes
