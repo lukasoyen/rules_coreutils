@@ -20,6 +20,7 @@ toolchains(
 alias(
     name = "resolved",
     actual = "@resolved-busybox",
+    tags = ["manual"],
     visibility = ["//visibility:public"],
 )
 

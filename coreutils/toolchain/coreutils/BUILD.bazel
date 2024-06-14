@@ -20,6 +20,7 @@ toolchains(
 alias(
     name = "resolved",
     actual = "@resolved-coreutils",
+    tags = ["manual"],
     visibility = ["//visibility:public"],
 )
 

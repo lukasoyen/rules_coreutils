@@ -20,6 +20,7 @@ coreutils(
 alias(
     name = "resolved",
     actual = "@resolved-stdbuf",
+    tags = ["manual"],
     visibility = ["//visibility:public"],
 )
 
