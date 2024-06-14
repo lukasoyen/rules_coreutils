@@ -33,6 +33,7 @@ ape(
 alias(
     name = "resolved",
     actual = "@resolved-false",
+    tags = ["manual"],
     visibility = ["//visibility:public"],
 )
 

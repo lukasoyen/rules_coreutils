@@ -27,6 +27,7 @@ ape(
 alias(
     name = "resolved",
     actual = "@resolved-dircolors",
+    tags = ["manual"],
     visibility = ["//visibility:public"],
 )
 

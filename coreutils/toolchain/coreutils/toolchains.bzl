@@ -13,19 +13,13 @@ def toolchains(*, basename, toolchain_type, variable = None):
                 name = "coreutils-{}-{}-{}-tool".format(cpu, os, libc),
                 target = "@coreutils-{}-{}-{}//:entrypoint".format(cpu, os, libc),
                 basename = basename,
-                target_compatible_with = [
-                    "@toolchain_utils//toolchain/constraint/cpu:{}".format(cpu),
-                    "@toolchain_utils//toolchain/constraint/os:{}".format(os),
-                ],
+                tags = ["manual"],
             ),
             toolchain_info(
                 name = "coreutils-{}-{}-{}-info".format(cpu, os, libc),
                 target = ":coreutils-{}-{}-{}-tool".format(cpu, os, libc),
                 variable = variable,
-                target_compatible_with = [
-                    "@toolchain_utils//toolchain/constraint/cpu:{}".format(cpu),
-                    "@toolchain_utils//toolchain/constraint/os:{}".format(os),
-                ],
+                tags = ["manual"],
             ),
             native.toolchain(
                 name = "coreutils-{}-{}-{}".format(cpu, os, libc),

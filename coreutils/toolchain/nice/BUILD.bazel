@@ -27,6 +27,7 @@ ape(
 alias(
     name = "resolved",
     actual = "@resolved-nice",
+    tags = ["manual"],
     visibility = ["//visibility:public"],
 )
 

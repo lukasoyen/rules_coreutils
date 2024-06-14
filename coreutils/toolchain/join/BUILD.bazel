@@ -27,6 +27,7 @@ ape(
 alias(
     name = "resolved",
     actual = "@resolved-join",
+    tags = ["manual"],
     visibility = ["//visibility:public"],
 )
 

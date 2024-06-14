@@ -26,6 +26,7 @@ busybox(
 alias(
     name = "resolved",
     actual = "@resolved-arch",
+    tags = ["manual"],
     visibility = ["//visibility:public"],
 )
 

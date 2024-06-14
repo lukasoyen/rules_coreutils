@@ -27,6 +27,7 @@ ape(
 alias(
     name = "resolved",
     actual = "@resolved-pathchk",
+    tags = ["manual"],
     visibility = ["//visibility:public"],
 )
 

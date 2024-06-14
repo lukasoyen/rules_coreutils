@@ -27,6 +27,7 @@ ape(
 alias(
     name = "resolved",
     actual = "@resolved-sha224sum",
+    tags = ["manual"],
     visibility = ["//visibility:public"],
 )
 
