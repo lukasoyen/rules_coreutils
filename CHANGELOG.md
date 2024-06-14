@@ -1,3 +1,10 @@
+# [1.0.0-beta.4](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-beta.3...v1.0.0-beta.4) (2024-06-14)
+
+### Bug Fixes
+
+- **busybox:** make intermediate targets `manual` ([89cf14f](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/89cf14faab7684416efc84149e9cc195a06c8e8e))
+- **coreutils:** make intermediate targets `manual` ([4c87459](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/4c8745970c8a81a62ba3cf9135da94f611678be3))
+
 # [1.0.0-beta.3](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-beta.2...v1.0.0-beta.3) (2024-06-14)
 
 ### Bug Fixes
