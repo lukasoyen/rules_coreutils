@@ -1,3 +1,9 @@
+# [1.0.0-beta.5](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-beta.4...v1.0.0-beta.5) (2024-06-21)
+
+### Bug Fixes
+
+- update to `ape@v1.0.0-beta.11` ([aef20ac](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/aef20acb65e376584c49cda16cd662ecb1827343))
+
 # [1.0.0-beta.4](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-beta.3...v1.0.0-beta.4) (2024-06-14)
 
 ### Bug Fixes
