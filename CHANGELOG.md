@@ -1,3 +1,9 @@
+# [1.0.0-beta.6](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-beta.5...v1.0.0-beta.6) (2024-07-31)
+
+### Bug Fixes
+
+- **ape:** switch to `@ape//ape/toolchain/info:*` ([f360188](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/f360188ee8bbe77780cef03db694e63f9496d3bb))
+
 # [1.0.0-beta.5](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-beta.4...v1.0.0-beta.5) (2024-06-21)
 
 ### Bug Fixes
