@@ -20,7 +20,7 @@ coreutils(
 
 ape(
     name = "ape",
-    toolchain = "@ape//:cksum",
+    toolchain = "@ape//ape/toolchain/info:cksum",
     toolchain_type = ":type",
 )
 

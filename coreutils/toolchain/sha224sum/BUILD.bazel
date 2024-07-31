@@ -20,7 +20,7 @@ coreutils(
 
 ape(
     name = "ape",
-    toolchain = "@ape//:sha224sum",
+    toolchain = "@ape//ape/toolchain/info:sha224sum",
     toolchain_type = ":type",
 )
 

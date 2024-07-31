@@ -14,7 +14,7 @@ toolchain(
 
 ape(
     name = "ape",
-    toolchain = "@ape//:runcon",
+    toolchain = "@ape//ape/toolchain/info:runcon",
     toolchain_type = ":type",
 )
 

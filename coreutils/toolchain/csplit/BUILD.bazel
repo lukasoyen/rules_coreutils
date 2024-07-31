@@ -20,7 +20,7 @@ coreutils(
 
 ape(
     name = "ape",
-    toolchain = "@ape//:csplit",
+    toolchain = "@ape//ape/toolchain/info:csplit",
     toolchain_type = ":type",
 )
 
