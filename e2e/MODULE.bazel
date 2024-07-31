@@ -5,8 +5,8 @@ module(
     ],
 )
 
-bazel_dep(name = "toolchain_utils", version = "1.0.0-beta.9")
-bazel_dep(name = "rules_coreutils", version = "0.0.0")
+bazel_dep(name = "toolchain_utils", version = "1.0.0-beta.12")
+bazel_dep(name = "rules_coreutils")
 local_path_override(
     module_name = "rules_coreutils",
     path = "..",

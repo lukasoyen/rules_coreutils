@@ -20,7 +20,7 @@ coreutils(
 
 ape(
     name = "ape",
-    toolchain = "@ape//:comm",
+    toolchain = "@ape//ape/toolchain/info:comm",
     toolchain_type = ":type",
 )
 

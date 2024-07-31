@@ -26,7 +26,7 @@ busybox(
 
 ape(
     name = "ape",
-    toolchain = "@ape//:chroot",
+    toolchain = "@ape//ape/toolchain/info:chroot",
     toolchain_type = ":type",
 )
 

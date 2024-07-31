@@ -20,7 +20,7 @@ coreutils(
 
 ape(
     name = "ape",
-    toolchain = "@ape//:printenv",
+    toolchain = "@ape//ape/toolchain/info:printenv",
     toolchain_type = ":type",
 )
 

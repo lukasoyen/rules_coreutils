@@ -26,7 +26,7 @@ busybox(
 
 ape(
     name = "ape",
-    toolchain = "@ape//:timeout",
+    toolchain = "@ape//ape/toolchain/info:timeout",
     toolchain_type = ":type",
 )
 

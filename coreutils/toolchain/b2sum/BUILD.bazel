@@ -20,7 +20,7 @@ coreutils(
 
 ape(
     name = "ape",
-    toolchain = "@ape//:b2sum",
+    toolchain = "@ape//ape/toolchain/info:b2sum",
     toolchain_type = ":type",
 )
 
