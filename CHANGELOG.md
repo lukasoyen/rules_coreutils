@@ -1,3 +1,9 @@
+# [1.0.0-beta.7](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-beta.6...v1.0.0-beta.7) (2024-10-30)
+
+### Bug Fixes
+
+- upgrade dependencies to get Bazel 8 support ([a0c9008](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/a0c9008a98639ed80119b86c5257ec3ea7449c26))
+
 # [1.0.0-beta.6](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-beta.5...v1.0.0-beta.6) (2024-07-31)
 
 ### Bug Fixes
