@@ -1,4 +1,29 @@
-* @bazel
+* @matthew.clarkson
+
+# TODO: update sections with relevant people
+
+[Shell] @matthew.clarkson
+*.sh
+
+[Batch] @matthew.clarkson
+*.bat
+
+[JavaScript] @matthew.clarkson
+*.js
+*.mjs
+
+[C] @matthew.clarkson
+*.c
+*.h
+
+[C++] @matthew.clarkson
+*.cpp
+*.hpp
+*.cc
+*.hh
+
+[Rust] @matthew.clarkson
+*.rs
 
 [Documentation] @matthew.clarkson
 *.md
