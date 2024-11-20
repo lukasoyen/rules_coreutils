@@ -19,27 +19,19 @@ archive = use_repo_rule("@download_utils//download/archive:defs.bzl", "download_
         links = {
             "coreutils.exe" if "windows" in basename else "coreutils": "entrypoint",
         },
-        strip_prefix = "coreutils-0.0.26-{}".format(basename.partition(".")[0]),
-        urls = ["https://github.com/uutils/coreutils/releases/download/0.0.26/coreutils-0.0.26-{}".format(basename)],
+        strip_prefix = "coreutils-0.0.28-{}".format(basename.partition(".")[0]),
+        urls = ["https://github.com/uutils/coreutils/releases/download/0.0.28/coreutils-0.0.28-{}".format(basename)],
     )
     for triplet, basename, integrity in (
-        ("arm64-linux-gnu", "aarch64-unknown-linux-gnu.tar.gz", "sha256-hYfQ6ZLx9pwP4GMBYAH42kvJnETjIAV7X/zdpCk2QUI="),
-        ("amd64-linux-gnu", "x86_64-unknown-linux-gnu.tar.gz", "sha256-ZKgqe7xNZcCjrvVsEnyW+GJ5zf0k+hVsTq9pXLAKvz4="),
-        ("arm64-linux-musl", "aarch64-unknown-linux-musl.tar.gz", "sha256-9zGLFOMDjUDbraDY/hrE5zFJ0O+QYrvx2wHk3Gw3q/A="),
-        ("amd64-linux-musl", "x86_64-unknown-linux-musl.tar.gz", "sha256-QpGVp3wmHqpt5Brd/bdj7pyMQNftcihOtaRI8z2uhp0="),
-        ("amd64-windows-msvc", "x86_64-pc-windows-msvc.zip", "sha256-6qPkqxQZM4XBBBJ80t1uvzfZiz0gBeT/zoCdfqOO3uk="),
-        ("arm64-macos-darwin", "aarch64-apple-darwin.tar.gz", "sha256-/A6CNYWmvOwPW443pH+wO+VtzDFgussN1hRGuANnFOU="),
+        ("arm64-linux-gnu", "aarch64-unknown-linux-gnu.tar.gz", "sha256-cm3iCgrKu1HauNH3PQpx06A3d4Jy0SmeVPY7MhMRNro="),
+        ("amd64-linux-gnu", "x86_64-unknown-linux-gnu.tar.gz", "sha256-4ipKkXm73mZ4ZZF9wTmeRoahgVnaNb5sG3hYLFKjc6I="),
+        ("arm64-linux-musl", "aarch64-unknown-linux-musl.tar.gz", "sha256-AMJriqQM9uC7g3OEbpPiQmCMMRVWCfVz5tTZ0pYcMKg="),
+        ("amd64-linux-musl", "x86_64-unknown-linux-musl.tar.gz", "sha256-TTUsIpXa8imHQfzQVlzU4H1T3ltjUpcvJHMYHvid7Gw="),
+        ("amd64-windows-msvc", "x86_64-pc-windows-msvc.zip", "sha256-NPrwPoVQtSOsdGaK1l+xJzCTDGNjcPgoWAMJpCa6k+I="),
+        ("arm64-macos-darwin", "aarch64-apple-darwin.tar.gz", "sha256-u9m5f8OLnohB/rk7VoTzWHr7PWUaHMkeRtALGwvPKPY="),
+        ("amd64-macos-darwin", "x86_64-apple-darwin.tar.gz", "sha256-o+LUnVjUaIzjU3WOk2xbILc5pBbURs76Ojjo+Mhu5vA="),
     )
 ]
-
-archive(
-    name = "coreutils-amd64-macos-darwin",
-    srcs = ["entrypoint"],
-    integrity = "sha256-SswetVAuK/hMK1r9uBvNnKj5JpSgD0bzkbsHTxOabCo=",
-    links = {"coreutils": "entrypoint"},
-    strip_prefix = "coreutils-0.0.23-x86_64-apple-darwin",
-    urls = ["https://github.com/uutils/coreutils/releases/download/0.0.23/coreutils-0.0.23-x86_64-apple-darwin.tar.gz"],
-)
 
 select = use_repo_rule("@toolchain_utils//toolchain/local/select:defs.bzl", "toolchain_local_select")
 
