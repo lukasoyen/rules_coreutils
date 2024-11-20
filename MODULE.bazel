@@ -5,7 +5,7 @@ module(
     ],
 )
 
-bazel_dep(name = "toolchain_utils", version = "1.0.0-beta.17")
+bazel_dep(name = "toolchain_utils", version = "1.0.0-beta.18")
 bazel_dep(name = "download_utils", version = "1.0.0-beta.2")
 bazel_dep(name = "ape", version = "1.0.0-beta.14")
 
@@ -46,11 +46,11 @@ select = use_repo_rule("@toolchain_utils//toolchain/local/select:defs.bzl", "too
 select(
     name = "coreutils",
     map = {
-        "amd64-linux": "@coreutils-amd64-linux-musl",
-        "arm64-linux": "@coreutils-arm64-linux-musl",
-        "amd64-windows": "@coreutils-amd64-windows-msvc",
-        "arm64-macos-darwin": "@coreutils-arm64-macos-darwin",
-        "amd64-macos-darwin": "@coreutils-amd64-macos-darwin",
+        "@coreutils-amd64-linux-musl": "amd64-linux",
+        "@coreutils-arm64-linux-musl": "arm64-linux",
+        "@coreutils-amd64-windows-msvc": "amd64-windows",
+        "@coreutils-arm64-macos-darwin": "arm64-macos-darwin",
+        "@coreutils-amd64-macos-darwin": "amd64-macos-darwin",
     },
 )
 
