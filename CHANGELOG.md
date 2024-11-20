@@ -1,3 +1,13 @@
+# [1.0.0-beta.8](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-beta.7...v1.0.0-beta.8) (2024-11-20)
+
+### Bug Fixes
+
+- switch `toolchain_local_select#map` to lazily fetch labels ([f8c3f3c](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/f8c3f3c64b4d96fa0284d62e53150596df2ddeaa))
+
+### Features
+
+- upgrade to `coreutils` `0.0.28` ([19d14af](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/19d14afbd5a76be85e932eb76abc598d681715ea))
+
 # [1.0.0-beta.7](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0-beta.6...v1.0.0-beta.7) (2024-10-30)
 
 ### Bug Fixes
