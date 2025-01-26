@@ -29,8 +29,7 @@
 *.md
 
 [Licensing] @matthew.clarkson
-/.reuse/dep5
-/LICENSES/*
+LICENSE.md
 
 [Configuration] @matthew.clarkson
 .editorconfig
