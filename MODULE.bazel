@@ -7,9 +7,10 @@ module(
     compatibility_level = 1,
 )
 
-bazel_dep(name = "toolchain_utils", version = "1.0.0-beta.18")
-bazel_dep(name = "download_utils", version = "1.0.0-beta.2")
-bazel_dep(name = "ape", version = "1.0.0-beta.14")
+bazel_dep(name = "toolchain_utils", version = "1.0.1")
+bazel_dep(name = "download_utils", version = "1.0.0")
+bazel_dep(name = "ape", version = "1.0.0")
+bazel_dep(name = "rules_license", version = "1.0.0")
 
 archive = use_repo_rule("@download_utils//download/archive:defs.bzl", "download_archive")
 
@@ -54,22 +55,24 @@ export.symlink(
     target = "@coreutils",
 )
 
+# TODO: switch to `@rules_distroless//apt:extensions.bzl` when hermetic
+# https://github.com/GoogleContainerTools/rules_distroless/pull/143
 deb = use_repo_rule("@download_utils//download/deb:defs.bzl", "download_deb")
 
 deb(
     name = "busybox-arm64-linux",
     srcs = ["busybox"],
-    integrity = "sha256-C0+0zi0/0Woc11BTX5d1ugxC2GOeE9ZjUka6g6DUvc8=",
-    strip_prefix = "bin",
-    urls = ["http://ftp.uk.debian.org/debian/pool/main/b/busybox/busybox-static_1.35.0-4+b3_arm64.deb"],
+    integrity = "sha256-duA3KPNdzGO0CtUuUnPIiP/Y7tJUwMn4cdW04xpIUVA=",
+    strip_prefix = "usr/bin",
+    urls = ["https://snapshot-cloudflare.debian.org/archive/debian/20240210T223313Z/pool/main/b/busybox/busybox-static_1.36.1-6_arm64.deb"],
 )
 
 deb(
     name = "busybox-amd64-linux",
     srcs = ["busybox"],
-    integrity = "sha256-rMRMIHKVuGEU2kiV71Ouvxhr8839wmmloaCer6xqYNs=",
-    strip_prefix = "bin",
-    urls = ["http://ftp.uk.debian.org/debian/pool/main/b/busybox/busybox-static_1.35.0-4+b3_amd64.deb"],
+    integrity = "sha256-0WHNcR/PDSGlPde5ZlkzRj3p+mo3cY54/+5NdzLh4Co=",
+    strip_prefix = "usr/bin",
+    urls = ["https://snapshot-cloudflare.debian.org/archive/debian/20240210T223313Z/pool/main/b/busybox/busybox-static_1.36.1-6_amd64.deb"],
 )
 
 resolved = use_repo_rule("@toolchain_utils//toolchain/resolved:defs.bzl", "toolchain_resolved")
@@ -80,7 +83,6 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
     (
         resolved(
             name = "resolved-{}".format(tool),
-            basename = tool,
             toolchain_type = "//coreutils/toolchain/{}:type".format(tool),
         ),
         which(
