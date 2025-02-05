@@ -1,6 +1,9 @@
 # Build cache
 build --experimental_guard_against_concurrent_changes
 
+# Disable `WORKSPACE`
+build --noenable_workspace
+
 # Prevent `PATH` and `LD_LIBRARY_PATH` leaking into action enviroment
 build --incompatible_strict_action_env
 
