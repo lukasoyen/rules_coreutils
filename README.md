@@ -18,7 +18,7 @@ Each core utility is split into a toolchain, specify the toolchain on the rule:
 def implementation(ctx):
     cp = ctx.toolchains["@rules_coreutils//coreutils/toolchain/cp:type"]
     ctx.actions.run(
-        tools = [cp.executable],
+        tools = [cp.run],
     )
 
 something = rule(
