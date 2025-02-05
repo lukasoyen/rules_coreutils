@@ -1,12 +1,13 @@
 module(
     name = "e2e",
     bazel_compatibility = [
-        ">=6.4.0",
+        ">=7.0.0",
     ],
 )
 
-bazel_dep(name = "rules_placeholder", version = "0.0.0")
+bazel_dep(name = "toolchain_utils", version = "1.0.0-beta.18")
+bazel_dep(name = "rules_coreutils")
 local_path_override(
-    module_name = "rules_placeholder",
+    module_name = "rules_coreutils",
     path = "..",
 )

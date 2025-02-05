@@ -1,0 +1,35 @@
+load("@toolchain_utils//toolchain/test:defs.bzl", "toolchain_test")
+load("@ape//ape/toolchain:defs.bzl", ape = "ape_toolchain")
+
+toolchain_type(
+    name = "type",
+    visibility = ["//visibility:public"],
+)
+
+toolchain(
+    name = "local",
+    toolchain = "@which-chcon",
+    toolchain_type = ":type",
+)
+
+ape(
+    name = "ape",
+    toolchain = "@ape//ape/toolchain/info:chcon",
+    toolchain_type = ":type",
+)
+
+alias(
+    name = "resolved",
+    actual = "@resolved-chcon",
+    tags = ["manual"],
+    visibility = ["//visibility:public"],
+)
+
+toolchain_test(
+    name = "test",
+    size = "small",
+    args = ["--help"],
+    stderr = "@toolchain_utils//toolchain/test:any",
+    stdout = "@toolchain_utils//toolchain/test:any",
+    toolchains = [":resolved"],
+)

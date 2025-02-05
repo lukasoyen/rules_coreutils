@@ -1,0 +1,32 @@
+load("@toolchain_utils//toolchain/test:defs.bzl", "toolchain_test")
+load(":toolchains.bzl", "toolchains")
+
+toolchain_type(
+    name = "type",
+    visibility = ["//visibility:public"],
+)
+
+toolchain(
+    name = "local",
+    toolchain = "@which-coreutils",
+    toolchain_type = ":type",
+)
+
+toolchains(
+    basename = "coreutils",
+    toolchain_type = ":type",
+)
+
+alias(
+    name = "resolved",
+    actual = "@resolved-coreutils",
+    tags = ["manual"],
+    visibility = ["//visibility:public"],
+)
+
+toolchain_test(
+    name = "test",
+    size = "small",
+    args = ["--help"],
+    toolchains = [":resolved"],
+)
