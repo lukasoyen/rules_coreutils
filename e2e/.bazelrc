@@ -1,3 +1,9 @@
+# Use pre-release registry. Remove when available in BCR
+common --registry https://bcr.bazel.build
+common --registry=https://gitlab.arm.com/bazel/toolchain_utils/-/releases/v1.0.1/downloads
+common --registry=https://gitlab.arm.com/bazel/download_utils/-/releases/v1.0.0/downloads
+common --registry=https://gitlab.arm.com/bazel/ape/-/releases/v1.0.0/downloads
+
 # Build cache
 build --experimental_guard_against_concurrent_changes
 
