@@ -1,3 +1,9 @@
+## [1.0.1](https://git.gitlab.arm.com/bazel/rules_coreutils/compare/v1.0.0...v1.0.1) (2025-02-12)
+
+### Bug Fixes
+
+- bump to fixed stable dependencies ([6160873](https://git.gitlab.arm.com/bazel/rules_coreutils/commit/61608738bf04b1ec6881419a3d78f494b20910eb))
+
 # 1.0.0 (2025-02-05)
 
 ### Bug Fixes
