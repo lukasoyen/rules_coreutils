@@ -1,15 +1,5 @@
 include:
-  - component: "${CI_SERVER_HOST}/ci/component/bazelisk/ruleset@v1.2.0"
-    inputs:
-      oses:
-        - linux
-        - windows
-        - macos
-      versions:
-        - 7.4.0
-        - 7.x
-        - 8.x
-        - last_rc
+  - component: "${CI_SERVER_HOST}/ci/component/bazelisk/ruleset@v1.2.1"
 
 default:
   tags:
