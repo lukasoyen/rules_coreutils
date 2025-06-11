@@ -10,6 +10,27 @@ bazel_dep(name = "download_utils", version = "1.0.1")
 bazel_dep(name = "ape", version = "1.0.1")
 bazel_dep(name = "rules_license", version = "1.0.0")
 
+bazel_dep(name = "rules_python", version = "1.0.0", dev_dependency = True)
+bazel_dep(name = "hermetic_cc_toolchain", version = "4.0.1", dev_dependency = True)
+bazel_dep(name = "pre-commit", version = "1.0.7", dev_dependency = True)
+bazel_dep(name = "pre-commit-hooks", version = "1.1.0", dev_dependency = True)
+
+zig = use_extension("@hermetic_cc_toolchain//toolchain:ext.bzl", "toolchains", dev_dependency = True)
+use_repo(zig, zig = "zig_sdk")
+
+register_toolchains(
+    "@zig//toolchain/...",
+    dev_dependency = True,
+)
+
+python = use_extension("@rules_python//python/extensions:python.bzl", "python", dev_dependency = True)
+python.toolchain(
+    # TODO: remove this when `ignore_root_user_error` is hermetic
+    # https://github.com/bazelbuild/rules_python/issues/2016
+    ignore_root_user_error = True,
+    python_version = "3.13",
+)
+
 archive = use_repo_rule("@download_utils//download/archive:defs.bzl", "download_archive")
 
 [

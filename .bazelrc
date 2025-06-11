@@ -1,3 +1,12 @@
+# Use pre-release registry. Remove when available in BCR
+common --registry https://bcr.bazel.build
+common --registry=https://gitlab.arm.com/bazel/pre-commit/-/releases/v1.0.7/downloads
+common --registry=https://gitlab.arm.com/bazel/pre-commit/-/releases/v1.0.4/downloads
+common --registry=https://gitlab.arm.com/bazel/pre-commit-hooks/-/releases/v1.1.0/downloads
+
+# Enable hermetic `rules_python`
+common --@rules_python//python/config_settings:bootstrap_impl=script
+
 # Build cache
 build --experimental_guard_against_concurrent_changes
 
@@ -18,6 +27,10 @@ common --attempt_to_print_relative_paths
 
 # Disable warning transitive module versions
 common --check_direct_dependencies=off
+
+# Disable output for `pre-commit` hooks
+common:pre-commit --ui_event_filters=-info,-stdout,-stderr
+common:pre-commit --noshow_progress
 
 # User-specific .bazelrc
 try-import %workspace%/.bazelrc.user

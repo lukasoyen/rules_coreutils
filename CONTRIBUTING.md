@@ -4,12 +4,20 @@
 
 [Install][bazelisk-install] `bazelisk` and run the tests:
 
-```sh
+```console
 $ bazelisk test //...
 $ (cd e2e; bazelisk test //...)
 ```
 
 [bazelisk-install]: https://github.com/bazelbuild/bazelisk?tab=readme-ov-file#installation
+
+# Hooks
+
+Install the `git` hooks with:
+
+```console
+$ bazelisk run hooks:install
+```
 
 # Workflow
 
