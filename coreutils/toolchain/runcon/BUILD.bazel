@@ -1,5 +1,5 @@
-load("@toolchain_utils//toolchain/test:defs.bzl", "toolchain_test")
 load("@ape//ape/toolchain:defs.bzl", ape = "ape_toolchain")
+load("@toolchain_utils//toolchain/test:defs.bzl", "toolchain_test")
 
 toolchain_type(
     name = "type",

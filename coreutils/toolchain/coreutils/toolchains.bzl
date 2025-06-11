@@ -1,5 +1,5 @@
-load("@toolchain_utils//toolchain/symlink/target:defs.bzl", "toolchain_symlink_target")
 load("@toolchain_utils//toolchain/info:defs.bzl", "toolchain_info")
+load("@toolchain_utils//toolchain/symlink/target:defs.bzl", "toolchain_symlink_target")
 
 visibility("//coreutils/...")
 

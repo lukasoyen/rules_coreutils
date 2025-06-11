@@ -1,5 +1,5 @@
-load("//diff/file/test:defs.bzl", "diff_file_test")
 load("@rules_coreutils//coreutils/sha512sum:defs.bzl", "coreutils_sha512sum")
+load("//diff/file/test:defs.bzl", "diff_file_test")
 
 coreutils_sha512sum(
     name = "fixture",
