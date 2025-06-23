@@ -1,5 +1,11 @@
 include:
   - component: "${CI_SERVER_HOST}/ci/component/bazelisk/ruleset@v1.2.1"
+    inputs:
+      # TODO: remove this and enable Bazel `last_rc`
+      versions:
+        - 7.4.0
+        - 7.x
+        - 8.x
 
 default:
   tags:
