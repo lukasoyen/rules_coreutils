@@ -13,7 +13,7 @@ toolchain(
 )
 
 ape(
-    name = "ape",
+    name = "cosmopolitan",
     toolchain = "@ape//ape/toolchain/info:runcon",
     toolchain_type = ":type",
 )

@@ -19,7 +19,7 @@ coreutils(
 )
 
 ape(
-    name = "ape",
+    name = "cosmopolitan",
     toolchain = "@ape//ape/toolchain/info:printenv",
     toolchain_type = ":type",
 )
