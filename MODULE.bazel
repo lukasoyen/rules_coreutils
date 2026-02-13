@@ -98,6 +98,480 @@ resolved = use_repo_rule("@toolchain_utils//toolchain/resolved:defs.bzl", "toolc
 
 which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolchain_local_which")
 
+TOOL_PROVIDERS = {
+    "arch": [
+        "busybox",
+        "coreutils",
+    ],
+    "b2sum": [
+        "coreutils",
+        "ape",
+    ],
+    "base32": [
+        "coreutils",
+        "ape",
+    ],
+    "base64": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "basename": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "basenc": [
+        "coreutils",
+        "ape",
+    ],
+    "busybox": ["busybox"],
+    "cat": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "chcon": ["ape"],
+    "chgrp": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "chmod": [
+        "busybox",
+        "coreutils",
+    ],
+    "chown": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "chroot": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "cksum": [
+        "coreutils",
+        "ape",
+    ],
+    "comm": [
+        "coreutils",
+        "ape",
+    ],
+    "coreutils": ["coreutils"],
+    "cp": [
+        "busybox",
+        "coreutils",
+    ],
+    "csplit": [
+        "coreutils",
+        "ape",
+    ],
+    "cut": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "date": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "dd": [
+        "busybox",
+        "coreutils",
+    ],
+    "df": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "dir": [
+        "coreutils",
+        "ape",
+    ],
+    "dircolors": [
+        "coreutils",
+        "ape",
+    ],
+    "dirname": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "du": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "echo": [
+        "busybox",
+        "coreutils",
+    ],
+    "env": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "expand": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "expr": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "factor": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "false": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "fmt": [
+        "coreutils",
+        "ape",
+    ],
+    "fold": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "head": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "hostid": [
+        "busybox",
+        "coreutils",
+    ],
+    "hostname": [
+        "busybox",
+        "coreutils",
+    ],
+    "id": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "install": [
+        "coreutils",
+        "ape",
+    ],
+    "join": [
+        "coreutils",
+        "ape",
+    ],
+    "link": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "ln": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "logname": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "ls": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "md5sum": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "mkdir": [
+        "busybox",
+        "coreutils",
+    ],
+    "mkfifo": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "mknod": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "mktemp": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "more": [
+        "busybox",
+        "coreutils",
+    ],
+    "mv": [
+        "busybox",
+        "coreutils",
+    ],
+    "nice": [
+        "coreutils",
+        "ape",
+    ],
+    "nl": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "nohup": [
+        "coreutils",
+        "ape",
+    ],
+    "nproc": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "numfmt": [
+        "coreutils",
+        "ape",
+    ],
+    "od": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "paste": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "pathchk": [
+        "coreutils",
+        "ape",
+    ],
+    "pinky": [
+        "coreutils",
+        "ape",
+    ],
+    "pr": [
+        "coreutils",
+        "ape",
+    ],
+    "printenv": [
+        "coreutils",
+        "ape",
+    ],
+    "printf": [
+        "busybox",
+        "coreutils",
+    ],
+    "ptx": [
+        "coreutils",
+        "ape",
+    ],
+    "pwd": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "readlink": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "realpath": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "rm": [
+        "busybox",
+        "coreutils",
+    ],
+    "rmdir": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "runcon": ["ape"],
+    "seq": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "sha1sum": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "sha224sum": [
+        "coreutils",
+        "ape",
+    ],
+    "sha256sum": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "sha384sum": [
+        "coreutils",
+        "ape",
+    ],
+    "sha3sum": [
+        "busybox",
+        "coreutils",
+    ],
+    "sha512sum": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "shred": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "shuf": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "sleep": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "sort": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "split": [
+        "coreutils",
+        "ape",
+    ],
+    "stat": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "stdbuf": ["coreutils"],
+    "stty": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "sum": [
+        "coreutils",
+        "ape",
+    ],
+    "sync": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "tac": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "tail": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "tee": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "test": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "timeout": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "touch": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "tr": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "true": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "truncate": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "uname": [
+        "busybox",
+        "coreutils",
+    ],
+    "unexpand": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "uniq": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "unlink": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "users": [
+        "coreutils",
+        "ape",
+    ],
+    "vdir": [
+        "coreutils",
+        "ape",
+    ],
+    "wc": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "who": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "whoami": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+    "yes": [
+        "busybox",
+        "coreutils",
+        "ape",
+    ],
+}
+
 [
     (
         resolved(
@@ -109,114 +583,57 @@ which = use_repo_rule("@toolchain_utils//toolchain/local/which:defs.bzl", "toolc
             basename = tool,
         ),
     )
-    for tool in (
-        "busybox",
-        "coreutils",
-        "arch",
-        "b2sum",
-        "base32",
-        "base64",
-        "basename",
-        "basenc",
-        "cat",
-        "chcon",
-        "chgrp",
-        "chmod",
-        "chown",
-        "chroot",
-        "cksum",
-        "comm",
-        "cp",
-        "csplit",
-        "cut",
-        "date",
-        "dd",
-        "df",
-        "dir",
-        "dircolors",
-        "dirname",
-        "du",
-        "echo",
-        "env",
-        "expand",
-        "expr",
-        "factor",
-        "false",
-        "fmt",
-        "fold",
-        "head",
-        "hostname",
-        "hostid",
-        "id",
-        "install",
-        "join",
-        "link",
-        "ln",
-        "logname",
-        "ls",
-        "md5sum",
-        "mkdir",
-        "mkfifo",
-        "mknod",
-        "mktemp",
-        "more",
-        "mv",
-        "nice",
-        "nl",
-        "nohup",
-        "nproc",
-        "numfmt",
-        "od",
-        "paste",
-        "pathchk",
-        "pinky",
-        "pr",
-        "printenv",
-        "printf",
-        "ptx",
-        "pwd",
-        "readlink",
-        "realpath",
-        "rm",
-        "rmdir",
-        "runcon",
-        "seq",
-        "sha1sum",
-        "sha224sum",
-        "sha256sum",
-        "sha3sum",
-        "sha384sum",
-        "sha512sum",
-        "shred",
-        "shuf",
-        "sleep",
-        "sort",
-        "split",
-        "stat",
-        "stdbuf",
-        "stty",
-        "sum",
-        "sync",
-        "tac",
-        "tail",
-        "tee",
-        "test",
-        "timeout",
-        "touch",
-        "tr",
-        "true",
-        "truncate",
-        "uname",
-        "unexpand",
-        "uniq",
-        "unlink",
-        "users",
-        "vdir",
-        "wc",
-        "who",
-        "whoami",
-        "yes",
-    )
+    for tool in TOOL_PROVIDERS
 ]
 
-register_toolchains("//coreutils/toolchain/...")
+COREUTILS_TRIPLETS = [
+    ("amd64", "linux", "musl"),
+    ("arm64", "linux", "musl"),
+    ("amd64", "windows", "msvc"),
+    ("amd64", "macos", "darwin"),
+    ("arm64", "macos", "darwin"),
+]
+
+BUSYBOX_PAIRS = [
+    ("amd64", "linux"),
+    ("arm64", "linux"),
+]
+
+APE_PAIRS = [
+    ("amd64", "linux"),
+    ("amd64", "windows"),
+    ("amd64", "macos"),
+    ("amd64", "openbsd"),
+    ("amd64", "netbsd"),
+    ("amd64", "freebsd"),
+    ("arm64", "linux"),
+    ("arm64", "macos"),
+    ("arm64", "freebsd"),
+]
+
+REGISTERED_TOOLCHAINS = (
+    [
+        "//coreutils/toolchain/{}:busybox-{}-{}".format(tool, cpu, os)
+        for tool in TOOL_PROVIDERS
+        if "busybox" in TOOL_PROVIDERS[tool]
+        for cpu, os in BUSYBOX_PAIRS
+    ] +
+    [
+        "//coreutils/toolchain/{}:coreutils-{}-{}-{}".format(tool, cpu, os, libc)
+        for tool in TOOL_PROVIDERS
+        if "coreutils" in TOOL_PROVIDERS[tool]
+        for cpu, os, libc in COREUTILS_TRIPLETS
+    ] +
+    [
+        "//coreutils/toolchain/{}:ape-{}-{}".format(tool, cpu, os)
+        for tool in TOOL_PROVIDERS
+        if "ape" in TOOL_PROVIDERS[tool]
+        for cpu, os in APE_PAIRS
+    ] +
+    [
+        "//coreutils/toolchain/{}:local".format(tool)
+        for tool in TOOL_PROVIDERS
+    ]
+)
+
+[register_toolchains(toolchain) for toolchain in REGISTERED_TOOLCHAINS]
